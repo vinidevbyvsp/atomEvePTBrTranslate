@@ -1,0 +1,950 @@
+ns	key	target
+	05D2B33248573BC5C408F5A6CC106AB7	Escola: apartei uma briga e consegui distrair a Sra. Hiles. Nem todo herói usa capa — pelo menos não na escola.
+	0C2ED1124D02D2EA992B578B1752AE45	Investiguei um galpão. Alguém — ou alguma coisa — bem grande arrancou um painel elétrico. Por quê?
+	0F2AF06C44EF0790CD4DA58C09DF852C	Um cara chamado Arte Marcial estava causando confusão no shopping. Ele acabou transmitindo nossa luta ao vivo — duvido que ver ele levar uma surra vá ajudar a ganhar inscritos.
+	145FB0154B804B88A88BE381E01BFA66	Passei mais tempo com a Kate hoje. Talvez ela esteja começando a ir com a minha cara.
+	15B894264416469275CC8EBBB93843BA	O Rex pareceu bravo porque faltei ao café da manhã com ele antes da aula. A gente só tinha dito "talvez"!
+	19B4A0924DCD20FF198B30A12E8602AA	O Robô avistou um cara grandalhão, o Mauler, roubando tecnologia do shopping. Bate com as pistas que encontramos.
+	1B50DCFD410F4145EA1EDBB0965593D0	Vi de relance a mulher verde da luta de novo — e logo depois ela sumiu. O Rex fez um comentário nojento mesmo sem ter visto ela. Por que somos amigos mesmo? Brincadeira.
+	1B5D781F4EA272552C3E749902C05328	Minha mãe ficou acordada me esperando que nem uma stalker. E ela é FÃ DEMAIS do Rex. Que estranho.
+	2C18B54347ADF343C040A9A0F15BAE94	Dei um rolê na lanchonete com o Rex.
+	3567B3644600399E7666A99018F9D683	O Rex veio aqui <3 <3 <3
+	3770D33B445EB5678245E080668F3062	Vi de relance a mulher verde da luta de novo — e logo depois ela sumiu. A Kate acha que eu vejo ela "em todo lugar". Vejo nada.
+	3BE4039445694C99D7E2A8A9C9911BF1	Consegui sair de casa sem briga. Peguei um muffin para deixar minha mãe feliz.
+	4FD19DF041FDD93BC3D795B20F008EA1	A Kate e o Rex foram para a lanchonete enquanto eu tentava preencher minhas inscrições para a faculdade. Eu trocaria ler essa chatice por um hambúrguer de café da manhã em qualquer dia.
+	514D81434E59A55EBF9B4FA63C1313B7	Muffin de Mirtilo
+	5578DDFF4186A7A670A7639ACFBE05E7	Minha mãe ficou acordada me esperando que nem uma stalker. E disse que o Rex esteve lá me procurando IGUALMENTE QUE NEM UM STALKER. Quem sabe os dois não namoram entre si. Eca. Preciso muito dormir.
+	5E0F7D654EB686193C6F9F988EFBC2EA	Sobrevivi ao meu primeiro dia do último ano! A Hiles liberou a gente mais cedo. A energia não para de cair.
+	6716DF49492994E9FE132D9DD1E38286	O Rex e eu vamos investigar uns roubos de tecnologia que estão preocupando o Robô.
+	68D1A932438C98CC416D79A2708D8364	Esse novo super-herói, o Invencível, entrou na minha luta contra o Mauler — ou os Mauler, acho. Tinha pelo menos dois deles. O Invencível... não parecia lá tão super de cueca samba-canção.
+	6BF31BF4495343ABAF8983ACB4891B77	Esses dois se merecem. De qualquer forma, eu deveria manter a discrição na escola.
+	74EE2A424C1B9E135E5C3D89E62FAE10	Verifiquei a loja de celulares. Alguém cortou a cerca e deixou o alicate para trás. Então estamos procurando alguém que a) é descuidado e b) não voa.
+	79643A0C48EB5C877D9F2AAD9EAF1CA3	Conhecendo a Kate um pouco melhor — mais ou menos? Será que a Equipe Jovem é tudo o que temos em comum?
+	847FFD3149E3FB79C4539EB01A0974DB	Apartei uma briga. Provavelmente não devia usar meus poderes na escola, mas não resisti. A cara do Todd quando o armário dele virou confete valeu a pena.
+	9C0FB1BD42F07CFB1B06E79553E66216	Consegui sair de casa sem briga. Meu pai já está no meu pé por causa da faculdade.
+	9C9966054A9663E1C8388D89A230A912	Escola: apartei uma briga e fiz o Todd levar bronca da Hiles. O William não ficou muito feliz comigo.
+	9DCA7F684992DD3D5FF0F69F626FE56F	Vi a mulher verde da luta de novo. Acho que a Kate não viu.
+	9E06354F49F6DA9EBA1E18973307B5CB	Vi de relance a mulher verde da luta de novo — e logo depois ela sumiu. O Rex não viu nem ouviu nada. Estou ficando meio preocupada com a audição dele.
+	A068A4AC4AECFBA274CEA288DACDCB86	Lutei contra o Mauler — ou os Mauler, acho. Tinha pelo menos dois deles. E conhecemos um garoto novo. Invencível? O uniforme dele era um pijama.
+	A3F2D026423D7DF5799F8894EFF933B0	Minha mãe ficou acordada me esperando que nem uma stalker. Preciso começar a trancar a porta por dentro.
+	C15B07084B68FDA01FE8479291EE483C	Encontrei o Rex para tomar café da manhã antes da aula. O clima esquentou um pouquinho.
+	C585AFA54C97802C179601B5A1920A5C	Mexi nas minhas inscrições para a faculdade. Que tédio. Que sono...
+	C6A5AF374CF0553C3A01EBBF748EC732	A Dupli-Kate e eu vamos investigar uns roubos de tecnologia que estão preocupando o Robô.
+	D4258F144EBB654A3C24E0BED56FE95C	Vi de relance a mulher verde da luta de novo — e logo depois ela sumiu. O Rex fez um comentário nojento mesmo sem ter visto ela. Por que estou com ele mesmo? Brincadeira.
+	E02_MapScreen_AfterGruntFight010_0030_Description	O Robô tem um conjunto de pistas para investigarmos.
+	E02_MapScreen_AfterGruntFight010_0030_Name	Warehaus-9
+	E02_MapScreen_AfterGruntFight010_0040_Description	O Robô quer que a gente investigue um arrombamento.
+	E02_MapScreen_AfterGruntFight010_0040_Name	PhonTown
+	E02_MapScreen_AfterMaulerFight010_0030_Description	O Rex ainda topa um café da manhã o dia todo.
+	E02_MapScreen_AfterMaulerFight010_0030_Name	Chez Eatz
+	E02_MapScreen_AfterMaulerFight010_0040_Description	Dormir seria uma boa.
+	E02_MapScreen_AfterMaulerFight010_0040_Name	Casa
+	E02_MapScreen_AfterMeeting010_0030_Description	Na teoria, eu poderia trabalhar nas minhas inscrições da faculdade.
+	E02_MapScreen_AfterMeeting010_0030_Name	Inscrições da Faculdade
+	E02_MapScreen_Choicesaftermuffinsc010_0020_Description	O Rex quer tomar café da manhã.
+	E02_MapScreen_Choicesaftermuffinsc010_0020_Name	Chez Eatz
+	E02_MapScreen_Choicesaftermuffinsc010_0030_Description	Primeiro Dia de Aula, Eba!
+	E02_MapScreen_Choicesaftermuffinsc010_0030_Name	Colégio RVJ
+	E02_MapScreen_Choicesaftermuffinsc010_0040_Description	O ROBÔ DISSE QUE OUVIU "UIVOS Estrondosos" vindo da área comercial?
+	E02_MapScreen_Choicesaftermuffinsc010_0040_Name	FIRST E MAIN
+	E02_MapScreen_HideoutOnly010_0020_Description	O Robô convocou uma reunião urgente.
+	E02_MapScreen_HideoutOnly010_0020_Name	Esconderijo da Equipe Jovem
+	E02_MapScreen_MaulerFight010_0020_Description	O Mauler tá roubando tecnologia. A Equipe Jovem foi chamada pra detê-lo.
+	E02_MapScreen_MaulerFight010_0020_Name	Shopping Midtown
+	E02_Scene001_Br010_0020	Eu me troco e vou para o Esconderijo da Equipe Jovem.
+	E02_Scene010_Br010_0010	Bom dia, Sam! Primeiro dia de aula!!! Animada?
+	E02_Scene010_Br010_0020	Animada? Pra ir pra escola?
+	E02_Scene010_Br010_0030	É... claro... acho que sim.
+	E02_Scene010_Br010_0040	Ah, não fique nervosa, querida.
+	E02_Scene010_Br010_0050	Eu adorei o meu último ano! Só quero que você se divirta tanto quanto eu.
+	E02_Scene010_Br010_0060	E é bom você levar a sério este ano.
+	E02_Scene010_Br010_0070	Adam—
+	E02_Scene010_Br010_0080	É sério. Não quero receber nenhuma ligação da escola.
+	E02_Scene010_Br010_0090	A faculdade já está chegando. Já começou a fazer suas inscrições?
+	E02_Scene010_Br010_0100	. . .
+	E02_Scene010_Br010_0110	Certo, vamos ter uma manhã agradável. Eu fiz muffins!
+	E02_Scene010_Br010_0120	São de mirtilo — os seus favoritos!
+	E02_Scene010_Br010_0121	Os poderes da Eve Atômica queimam calorias, então é uma boa ideia ter sempre um lanche por perto.
+	E02_Scene010_Br010_0130	Comer eu sempre topo.
+	E02_Scene010_Br010_0140	Pego uns muffins da cesta. Sei que ela vai ficar feliz.
+	E02_Scene010_Br010_0150	Vou me atrasar. Tenho que ir.
+	E02_Scene010_Br010_0160	As luzes piscam.
+	E02_Scene010_Br010_0170	O que deu nas luzes?
+	E02_Scene010_Br010_0180	Droga de companhia elétrica inútil. O que é que eu pago todo mês? Eu juro—
+	E02_Scene010_Br010_0190	É a minha chance.
+	E02_Scene010_Br010_0200	Tenho que ir! Tchau!
+	E02_Scene010_Br010_0210	Já estou na calçada antes mesmo que eles percebam que eu saí.
+	E02_Scene010_Br020_0030	Não.
+	E02_Scene010_Br020_0040	Ah, espero que não esteja falando sério.
+	E02_Scene010_Br030_0030	Mais do que eu saberia expressar.
+	E02_Scene010_Br030_0040	Eu nunca sei se você está falando sério.
+	E02_Scene010_Br040_0130	O Rex quer se encontrar pro café da manhã.
+	E02_Scene010_Br040_0140	Ah! Mande um oi pra ele por mim.
+	E02_Scene010_Br050_0130	Nossa, alguém acordou cedo!
+	E02_Scene010_Br050_0140	Pego uns muffins da cesta e ela abre um sorrisão.
+	E02_Scene010_Br050_0150	É bom ver você dando valor à sua mãe, pra variar.
+	E02_Scene010_Br050_0151	Acho que todos nós vamos ter um ano maravilhoso!
+	E02_Scene015_Br010_0012	Vou até a lanchonete.
+	E02_Scene015_Br010_0020	O Rex está me esperando numa cabine.
+	E02_Scene015_Br010_0030	Bom dia, Eve! Peguei um café pra você.
+	E02_Scene015_Br010_0040	. . .
+	E02_Scene015_Br010_0050	Oi, Rex!
+	E02_Scene015_Br010_0060	Dou um beijinho rápido de bom dia nele.
+	E02_Scene015_Br0160_0030	Ora, vejam só o que o vento trouxe!
+	E02_Scene015_Br0160_0040	Desabo no banco com um suspiro de alívio.
+	E02_Scene015_Br0160_0050	Que dia, viu.
+	E02_Scene015_Br0160_0060	Nem me fale.
+	E02_Scene015_Br0170_0030	Gata, finalmente você chegou!
+	E02_Scene015_Br020_0030	Bom dia, gata! Peguei um café pra você.
+	E02_Scene015_Br030_0030	Eve! Você veio mesmo!
+	E02_Scene015_Br030_0040	A gente disse que <i>talvez</i> se encontrasse.
+	E02_Scene015_Br030_0050	Foi um dia corrido.
+	E02_Scene015_Br030_0060	Eu meio que viajei na aula de química.
+	E02_Scene015_Br030_0070	Não faço a menor ideia de como é isso.
+	E02_Scene015_Br040_0030	Gata! Achei que você não ia aparecer nunca!
+	E02_Scene015_Br050_0050	Oi, café!
+	E02_Scene015_Br050_0060	Bom, já sei em que lugar do ranking eu fico.
+	E02_Scene015_Br060_0050	O que tem no cardápio?
+	E02_Scene015_Br060_0060	O de sempre. O atendimento tá meio lento hoje.
+	E02_Scene015_Br060_0070	Lembro do muffin de hoje de manhã que ainda tá na minha mochila.
+	E02_Scene015_Br060_0080	Toma. Minha mãe fez muffins. Tá meio velho, mas—
+	E02_Scene015_Br060_0090	De mirtilo?
+	E02_Scene015_Br070_0070	Lembro do muffin na minha mochila.
+	E02_Scene015_Br070_0080	Trouxe uma coisa pra você!
+	E02_Scene015_Br070_0090	*Ofega* O famoso de mirtilo da Betsy?!
+	E02_Scene015_Br070_0100	Ele tenta enfiar o muffin inteiro na boca de uma vez.
+	E02_Scene015_Br070_0170	Opa, espera— quer um pedaço?
+	E02_Scene015_Br070_0180	Não, é todo seu.
+	E02_Scene015_Br070_0190	Não precisa recarregar as energias pra escola?
+	E02_Scene015_Br070_0200	Hã... é exatamente por isso que tô aqui na lanchonete.
+	E02_Scene015_Br070_0210	E eu achando que era pela minha personalidade irresistível.
+	E02_Scene015_Br080_0080	Olho em volta. Não é a melhor lanchonete—
+	E02_Scene015_Br080_0090	Mas a gente vem aqui porque o café é refil à vontade, e eles nunca parecem se importar com o tempo que ficamos por aqui.
+	E02_Scene015_Br080_0100	Dou um bocejo discreto.
+	E02_Scene015_Br080_0110	Não tá com fome depois da aula?
+	E02_Scene015_Br080_0120	Tô guardando espaço pro bacon com ovos.
+	E02_Scene015_Br080_0130	Mas quase nem teve aula. Queda de energia—
+	E02_Scene015_Br080_0220	Quem atende chega com pratos gigantes de café da manhã.
+	E02_Scene015_Br080_0230	Comemos quase em silêncio.
+	E02_Scene015_Br080_0240	Eve? Ainda tá aí?
+	E02_Scene015_Br100_0100	Olho em volta procurando quem tá atendendo.
+	E02_Scene015_Br100_0110	Com fome?
+	E02_Scene015_Br100_0120	Antes não tava, mas agora que cheguei aqui... acho melhor me abastecer. O dia hoje vai ser longo.
+	E02_Scene015_Br100_0130	Por sorte, alguém aparece com pratos enormes de café da manhã.
+	E02_Scene015_Br100_0140	Comemos à vontade em um silêncio confortável. Sinto minha energia voltando.
+	E02_Scene015_Br100_0150	Comer é a "nossa" parada?
+	E02_Scene015_Br100_0160	Não, espera. Não responde. Todo mundo come.
+	E02_Scene015_Br100_0170	Ignoro ele, mastigando meu bacon crocante.
+	E02_Scene015_Br100_0180	A segunda melhor coisa.
+	E02_Scene015_Br100_0190	Ah, não, espera— terceira. Esqueci de lutar. Com certeza terceira.
+	E02_Scene015_Br110_0110	Precisa reabastecer depois daquela luta?
+	E02_Scene015_Br110_0120	Eu sempre preciso reabastecer.
+	E02_Scene015_Br110_0130	Mesmo com a cueca samba-canção à prova de balas fazendo o trabalho todo?
+	E02_Scene015_Br110_0140	Engraçadinho.
+	E02_Scene015_Br110_0150	O nome dele é Invencível.
+	E02_Scene015_Br110_0160	Bem, aquele pijama me pareceu bem vencível.
+	E02_Scene015_Br120_0110	Ela sabe que você adora.
+	E02_Scene015_Br120_0120	Você e minha mãe são íntimos demais.
+	E02_Scene015_Br120_0130	Eu sou charmoso!
+	E02_Scene015_Br120_0140	Como é que isso pode ser ruim?
+	E02_Scene015_Br130_0120	Ela não sabe do que eu gosto.
+	E02_Scene015_Br130_0130	É, mas você nunca diz em voz alta o que prefere.
+	E02_Scene015_Br130_0140	Você só faz o que quer pra você mesma.
+	E02_Scene015_Br130_0150	. . .
+	E02_Scene015_Br130_0160	Ah, é verdade. Você provavelmente quer que a gente pergunte, ou tipo... repare ou algo assim.
+	E02_Scene015_Br150_0150	Tipo você deixando a Kate e o Robô resolverem a sua luta?
+	E02_Scene015_Br150_0160	Ai!
+	E02_Scene015_Br150_0170	É, tá bom. Essa eu mereci.
+	E02_Scene016_Br010_0020	Só pensando...
+	E02_Scene016_Br010_0030	A luz caiu aí pra você também hoje de manhã?
+	E02_Scene016_Br010_0040	Sim. Seu pai gritou?
+	E02_Scene016_Br010_0050	Sim, mas acho que isso distraiu ele de me dar um sermão sobre a faculdade.
+	E02_Scene016_Br010_0060	Ponto pra você!
+	E02_Scene016_Br010_0070	Você entende.
+	E02_Scene016_Br010_0080	Tomara que ele já tenha esquecido até eu voltar pra casa.
+	E02_Scene016_Br010_0110	Ninguém disse que você tem que ir pra casa.
+	E02_Scene016_Br010_0140	Você sempre pode passar a noite no esconderijo comigo.
+	E02_Scene016_Br010_0150	Não sei se a gente dormiria muito.
+	E02_Scene016_Br010_0160	Por mim, tudo bem.
+	E02_Scene016_Br020_0030	Faz um tempinho que não temos notícias do Robô.
+	E02_Scene016_Br020_0040	Nem todo dia pode ser uma emergência.
+	E02_Scene016_Br020_0050	Isso é uma coisa boa.
+	E02_Scene016_Br020_0060	Acho que minha cabeça ia explodir se eu tivesse mais coisa pra resolver.
+	E02_Scene016_Br020_0070	Sou o cara certo pra uma boa explosão.
+	E02_Scene016_Br030_0030	Quantos bolinhos de batata você consegue comer de uma vez?
+	E02_Scene016_Br030_0040	Doze.
+	E02_Scene016_Br030_0050	Espera! Isso é uma pegadinha?
+	E02_Scene016_Br030_0060	Você vai fazer alguma coisa esquisita com seus poderes?
+	E02_Scene016_Br030_0070	Pego um monte dos bolinhos de batata dele.
+	E02_Scene016_Br030_0080	Não. A pegadinha é que eu tô comendo os seus bolinhos de batata.
+	E02_Scene016_Br030_0090	Caí nessa de novo.
+	E02_Scene016_Br030_0100	Já fizemos essa piada umas cem vezes.
+	E02_Scene016_Br030_0110	Adoro termos tanta história juntos.
+	E02_Scene016_Br030_0120	Quase tanto quanto adoro como a bunda dele fica nessa calça jeans.
+	E02_Scene016_Br030_0140	Sorrio pra ele e como todos os bolinhos de batata dele.
+	E02_Scene016_Br040_0030	Qual você acha que é a do Invencível?
+	E02_Scene016_Br040_0040	Argh. Pra começo de conversa, eu não fico pensando no Invencível.
+	E02_Scene016_Br040_0050	Quais são os poderes dele, afinal? <i>Todos eles</>?
+	E02_Scene016_Br040_0060	Ainda não vimos ele debaixo d'água.
+	E02_Scene016_Br040_0070	Vai ver ele precisa usar boias de braço.
+	E02_Scene016_Br040_0080	Só tô dizendo que heróis novos são interessantes.
+	E02_Scene016_Br040_0090	Não vejo nada de interessante nele.
+	E02_Scene016_Br040_0100	Muda de assunto, por favor.
+	E02_Scene016_Br040_0180	Às vezes penso no meu relacionamento com o Rex.
+	E02_Scene016_Br040_0190	Ele é um bom amigo.
+	E02_Scene016_Br040_0200	Temos tanta história juntos. Está sempre presente entre nós, mesmo quando não dizemos.
+	E02_Scene016_Br040_0210	Quem mais eu conheço que <i>fugiu do governo?</i>
+	E02_Scene016_Br040_0220	Fiz um monte de sanduíches escondidos pra ele naquela época.
+	E02_Scene016_Br050_0050	Tem certeza? Às vezes parece que sim.
+	E02_Scene016_Br060_0050	Disse o Rei das Explosões Inesperadas.
+	E02_Scene016_Br060_0060	Às vezes é preciso criar a própria emoção!
+	E02_Scene016_Br060_0061	Eu não tenho tempo pra <i>mais</i> emoção.
+	E02_Scene016_Br060_0090	O que você tinha em mente?
+	E02_Scene016_Br060_0100	Vamos pra algum lugar! Sair da cidade por uns dias!
+	E02_Scene016_Br060_0110	Rex...
+	E02_Scene016_Br060_0120	Seria um sonho lindo.
+	E02_Scene016_Br060_0130	É uma ideia muito fofa, mas...
+	E02_Scene016_Br070_0060	O quê, tá com ciúme?
+	E02_Scene016_Br070_0070	De um cara de pijama? Faça-me o favor.
+	E02_Scene016_Br080_0070	Claro que você <i>diria</i> isso. Você tem alergia à ideia de faculdade.
+	E02_Scene016_Br080_0080	Ei, eu não tenho alergia! Só sou burro demais pra estudar.
+	E02_Scene016_Br080_0090	Você não é burro!
+	E02_Scene016_Br080_0100	Heh. Só burro de escola mesmo. Mas tenho muita malandragem de rua.
+	E02_Scene016_Br090_0070	Parece que você tá precisando desestressar um pouco.
+	E02_Scene016_Br100_0090	Tipo aquela vez que você quase botou fogo na ACM?
+	E02_Scene016_Br100_0100	Eu começo um incêndio pra desviar a atenção de um erro seu e é assim que você me agradece?
+	E02_Scene016_Br100_0110	Tá bom, nessa você me pegou.
+	E02_Scene016_Br100_0120	Isso! Um ponto!
+	E02_Scene016_Br100_0130	Ele se levanta e anuncia pra lanchonete inteira.
+	E02_Scene016_Br100_0140	Eve, dez milhões; Rex, UM, pessoal! Ainda tô no jogo.
+	E02_Scene016_Br100_0160	. . .
+	E02_Scene016_Br110_0090	Eu não tenho tempo pra desestressar.
+	E02_Scene016_Br110_0100	Ah, eu entendo.
+	E02_Scene016_Br110_0110	O único horário em que a gente se vê é entre a meia-noite e as 7 da manhã.
+	E02_Scene016_Br110_0120	E você sabe onde vai o resto do meu tempo!
+	E02_Scene016_Br110_0140	Tenho escola, pais e inscrições da faculdade.
+	E02_Scene016_Br110_0150	Sem falar na Equipe Jovem.
+	E02_Scene016_Br120_0090	Mas você tem muitas outras grandes qualidades.
+	E02_Scene016_Br120_0100	É? Tipo o quê?
+	E02_Scene016_Br120_0110	Você está sempre presente quando preciso.
+	E02_Scene016_Br120_0120	É verdade. Sou o melhor. E a gente se dá muito bem juntos.
+	E02_Scene016_Br120_0130	Se seu pai ficar pegando no seu pé, você não precisa ir pra casa.
+	E02_Scene016_Br130_0150	Podemos comer marshmallows e ver filmes?
+	E02_Scene016_Br130_0160	A noite é sua.
+	E02_Scene016_Br140_0150	Por algum motivo, não acho que isso deixaria ele <i>mais calmo</i>.
+	E02_Scene016_Br140_0161	É, nisso você provavelmente tem razão.
+	E02_Scene016_Br150_0110	O jeito que você fica no seu uniforme.
+	E02_Scene016_Br150_0120	Eu fico um gato mesmo, né?
+	E02_Scene016_Br160_0120	Isso é ridículo.
+	E02_Scene016_Br160_0130	Você por acaso escuta alguma coisa do que eu falo?
+	E02_Scene016_Br170_0110	É confortável.
+	E02_Scene016_Br170_0120	Quando tô com o Rex, nunca preciso me esforçar.
+	E02_Scene016_Br170_0130	É o único lugar na minha vida onde consigo relaxar de verdade.
+	E02_Scene016_Br180_0110	Talvez esteja ficando meio batido.
+	E02_Scene016_Br180_0120	Olho pela janela enquanto como os bolinhos de batata dele.
+	E02_Scene016_Br190_0120	É por isso que somos tão próximos.
+	E02_Scene016_Br200_0190	Ele é gato.
+	E02_Scene016_Br200_0200	Mesmo quando ficamos sem assunto...
+	E02_Scene016_Br200_0210	Nem sempre é sobre conversar.
+	E02_Scene016_Br210_0190	É confortável.
+	E02_Scene016_Br210_0200	Podemos ser diferentes, mas é fácil relaxar com ele.
+	E02_Scene016_Br210_0230	Por fim, não sobra mais nada no prato, e apenas o silêncio paira entre nós.
+	E02_Scene016_Br210_0240	Melhor eu ir indo. Vou chegar super atrasada na escola.
+	E02_Scene016_Br210_0250	Vou sentir sua falta!
+	E02_Scene016_Br210_0260	Soquinho de despedida.
+	E02_Scene016_Br210_0270	Nossos punhos se chocam, meio tortos e um pouco forte demais.
+	E02_Scene016_Br210_0280	Ai.
+	E02_Scene016_Br210_0290	Ele sacode os dedos.
+	E02_Scene016_Br210_0320	Cuidado aí, Ruiva.
+	E02_Scene016_Br210_0330	Ele dá uns tapinhas na minha cabeça.
+	E02_Scene016_Br220_0190	É meio constrangedor.
+	E02_Scene016_Br220_0200	Queria que a gente pudesse conversar mais profundamente sobre as coisas. Não tenho nenhum amigo assim de verdade.
+	E02_Scene016_Br230_0220	Tivemos sorte de nos encontrar quando nos encontramos.
+	E02_Scene016_Br240_0240	Meus pais vão surtar se eu não chegar em casa, tipo, uma hora atrás.
+	E02_Scene016_Br250_0250	Ah, ei. Já tá ficando tarde. A gente devia ir.
+	E02_Scene016_Br250_0260	Bem pensado, bora lá. Onde você quer ir primeiro?
+	E02_Scene016_Br250_0339	Dou uma olhada nos locais que o Robô mandou pra gente.
+	E02_Scene016_Br260_0250	A Kate aparece.
+	E02_Scene016_Br260_0260	Eve, aí está você. Hora de irmos.
+	E02_Scene016_Br260_0270	Ah, já?
+	E02_Scene016_Br260_0280	Você também não tem que se encontrar com o Robô?
+	E02_Scene016_Br260_0290	Ah, droga.
+	E02_Scene016_Br260_0300	Ele salta da cadeira.
+	E02_Scene016_Br260_0310	É... Tchau, Eve!
+	E02_Scene016_Br260_0320	E ele sumiu.
+	E02_Scene016_Br260_0330	Discreto. Então, onde você quer ir primeiro?
+	E02_Scene016_Br270_0260	Dar um beijo de despedida no Rex.
+	E02_Scene016_Br270_0270	Me inclino por cima da mesa e dou um beijo nele.
+	E02_Scene016_Br270_0280	Meus lábios acertam meio de lado nos dele e eu só sinto a barba por fazer.
+	E02_Scene016_Br270_0290	Vamos tentar de novo.
+	E02_Scene016_Br270_0300	Ele me puxa e dessa vez nossos dentes se chocam.
+	E02_Scene016_Br270_0310	Ai!
+	E02_Scene016_Br280_0260	A gente se vê depois.
+	E02_Scene016_Br280_0270	E aí, o que acha? Talvez eu possa passar lá mais tarde?
+	E02_Scene016_Br280_0280	Talvez.
+	E02_Scene016_Br280_0290	Com você é sempre talvez!
+	E02_Scene016_Br280_0300	A menos que a gente tenha que lutar contra alienígenas ou algo assim. Aí você aparece com certeza.
+	E02_Scene016_Br290_0270	Nossos punhos se encontram com precisão, mas de leve, bem no meio da mesa.
+	E02_Scene016_Br290_0280	Bum!
+	E02_Scene016_Br290_0290	Ele mexe os dedos quando nossos punhos se separam.
+	E02_Scene016_Br290_0300	Amizexplosão.
+	E02_Scene016_Br300_0270	Aceno tchau enquanto saio da cabine.
+	E02_Scene016_Br300_0340	Até depois, Rex.
+	E02_Scene016_Br300_0370	Saio da lanchonete com o passo leve.
+	E02_Scene016_Br310_0280	Nossos lábios se encontram, e ele tem gosto de bacon e pólvora.
+	E02_Scene016_Br310_0300	Sinto uma faísca familiar. E não são só os poderes dele.
+	E02_Scene016_Br310_0310	Se não tomarmos cuidado, vamos começar um incêndio de gordura.
+	E02_Scene016_Br310_0320	Talvez eu possa ir aí mais tarde?
+	E02_Scene016_Br310_0330	Talvez...
+	E02_Scene016_Br330_0370	Saio da lanchonete.
+	E02_Scene017_ATOMEVEHEALTHCRITICA010_0010	Uau, tô mandando muito bem!
+	E02_Scene017_ATOMEVEHEALTHCRITICA010_0020	Não posso deixar esse esquisitão me vencer!
+	E02_Scene017_ATOMEVEHEALTHCRITICA020_0010	Você parece machucada... boa atuação!
+	E02_Scene017_ATOMEVEHEALTHCRITICA020_0020	Você não pode... estar falando sério...
+	E02_Scene017_ATOMEVEHEALTHCRITICA030_0010	Ele é mais forte do que parece...
+	E02_Scene017_ATOMEVEHEALTHCRITICA030_0020	Uau! Sério que você acha isso?
+	E02_Scene017_ATOMEVEHEALTHHALF010_0010	Cara, isso é muito divertido!
+	E02_Scene017_ATOMEVEHEALTHHALF020_0010	Pancadaria é <i>muito</i> mais irada na vida real!
+	E02_Scene017_Br010_0020	Voo em direção ao local do relatório do Robô.
+	E02_Scene017_Br010_0040	Um cara está esperando lá embaixo, acenando os braços pra chamar a minha atenção.
+	E02_Scene017_Br010_0050	Eve Atômica?! Isso vai dar muita visualização!
+	E02_Scene017_Br010_0051	Espera, o quê?
+	E02_Scene017_Br010_0060	Fãs, preparem-se para uma batalha exclusiva de herói contra herói! Ao vivo agora!
+	E02_Scene017_Br010_0070	Quem diabos é você?
+	E02_Scene017_Br010_0071	Arte Marcial e Eve Atômica: a história de origem épica!
+	E02_Scene017_Br010_0072	Qual é a <i>sua</i>, cara?
+	E02_Scene017_Br010_0080	Vem pra cá, equipe! AUUUU!
+	E02_Scene017_Br020_0020	Voo em direção ao local do relatório do Robô.
+	E02_Scene017_Br030_0050	Isso foi muito irado!
+	E02_Scene017_Br030_0060	Mas doeu mais do que eu esperava.
+	E02_Scene017_Br030_0070	Você não pode simplesmente fingir que é um super-herói!
+	E02_Scene017_Br030_0080	Você pode se machucar. Ou machucar outra pessoa.
+	E02_Scene017_Br030_0090	O Asa Negra também não tem poderes!
+	E02_Scene017_Br030_0100	Vou estar pronto na próxima vez, quando formarmos uma dupla!
+	E02_Scene017_Br030_0110	Não vai ter próxima vez. Vai pra casa, cara.
+	E02_Scene017_Br030_0120	Não é <i>cara</i>! É <i>Arte Marcial!</i>
+	E02_Scene017_Br030_0130	Eu não vou te chamar assim.
+	E02_Scene017_Br030_0140	Ele sai correndo.
+	E02_Scene017_Br030_0141	Olho pro meu mapa e planejo meu próximo passo.
+	E02_Scene017_Br040_0051	Tudo... dói...
+	E02_Scene017_Br040_0060	Isso foi <i>épico!</i> Fãs, não esqueçam de curtir, comentar e se inscrever.
+	E02_Scene017_Br040_0071	Você perdeu.
+	E02_Scene017_Br040_0080	Tentar novamente?
+	E02_Scene017_Br050_0051	Não consigo... continuar...
+	E02_Scene017_Br050_0060	Ei, você tá bem? Achei que fosse só pelas visualizações...
+	E02_Scene017_Br070_0080	Sair.
+	E02_Scene017_COMBATRESTARTED010_0010	Vamos trocar de lugar! Quero filmar meu lado bom.
+	E02_Scene017_COMBATRESTARTED010_0020	Que lado bom?
+	E02_Scene017_COMBATRESTARTED020_0010	Posso tirar uma selfie quando isso acabar?
+	E02_Scene017_COMBATRESTARTED020_0020	Talvez da cadeia...
+	E02_Scene017_COMBATRESTARTED030_0010	Eu não quero "batalhar" com você!
+	E02_Scene017_COMBATRESTARTED030_0020	Mas é o nosso destino, Eve Atômica!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_106	Pegamos esse ângulo, né?
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_108	Ela errou todos nós! Auuuu!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_109	Eu errei todos eles?!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_110	Estamos craques na esquiva!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_15	Isso foi <i>irado</i>!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_17	Grr!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_18	Queria <i>eu</i> poder fazer um desses!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_24	Uff! Parece que dei um soco no vidro!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_31	Esse escudo é sinistro!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_32	Hrngh!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_44	Ai!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_49	Droga!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_56	Aii!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_57	Argh!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_92	Sai daqui!
+	E02_Scene017_DowntownGruntFight_BP_AE_DefaultDialogue_NPC_C_95	Isso foi demais!
+	E02_Scene017_EVECRITICALSENEMY010_0010	Uau! Isso foi incrível!
+	E02_Scene017_EVECRITICALSENEMY020_0010	Foi <i>incrível</i> ver isso de perto!
+	E02_Scene017_EVECRITICALSENEMY030_0010	Então é assim que uma profissional faz!
+	E02_Scene017_EVEGLUESMARTIALART010_0010	Isso é cola? Legal!
+	E02_Scene017_EVEGLUESMARTIALART020_0010	Nova pose de super-herói! Se liga!
+	E02_Scene017_EVEGLUESMARTIALART030_0010	Boa sorte tentando me acertar agora.
+	E02_Scene017_EVEGLUESMARTIALART040_0010	Não pode me socar se não me alcançar!
+	E02_Scene017_EVEHITSMARTIALART010_0010	Não se preocupem, fãs! Eu aguento o tranco!
+	E02_Scene017_EVEHITSMARTIALART020_0010	Não precisa bater <i>tão</i> forte assim...
+	E02_Scene017_EVEHITSMARTIALART030_0010	Lembrem-se, crianças: a Eve Atômica e eu somos profissionais!
+	E02_Scene017_EVEHITSMARTIALART040_0010	Ai! Você é mais forte que a Força de Combate.
+	E02_Scene017_EVEMISSESMARTIALART010_0010	Arte Marcial é um mestre da esquiva!
+	E02_Scene017_EVEMISSESMARTIALART020_0010	Eu sou escorregadio!
+	E02_Scene017_EVEMISSESMARTIALART030_0010	Argh, esse clipe vai parar na internet.
+	E02_Scene017_EVEMISSESMARTIALART040_0010	Difícil se concentrar quando ele não cala a boca...
+	E02_Scene017_EVESTARTSATTACK010_0010	Eu não quero lutar com você.
+	E02_Scene017_EVESTARTSATTACK020_0010	Desliga essa live!
+	E02_Scene017_EVESTARTSATTACK030_0010	Vem pra cima, Eve Atômica!
+	E02_Scene017_EVESTARTSATTACK040_0010	Você não me deixa escolha.
+	E02_Scene017_MARTIALARTHEALTHCRIT020_0010	Heróis de verdade não ficam caçando briga!
+	E02_Scene017_MARTIALARTHEALTHCRIT020_0020	Para de ser fiscal de herói, Eve Atômica!
+	E02_Scene017_MARTIALARTHEALTHCRIT030_0010	Isso quer dizer que terminamos?
+	E02_Scene017_MARTIALARTHEALTHCRIT030_0020	Não! Ainda estamos ao vivo!
+	E02_Scene017_MARTIALARTHEALTHHALF010_0010	Corta as câmeras, cara!
+	E02_Scene017_MARTIALARTHEALTHHALF010_0020	Os fãs exigem ver essa batalha!
+	E02_Scene017_MARTIALARTHEALTHHALF030_0010	Essa luta vai viralizar!
+	E02_Scene017_MARTIALARTHEALTHHALF030_0020	Você quer que o mundo inteiro me veja chutar a sua bunda?
+	E02_Scene017_MARTIALARTHITSEVE010_0010	Um ponto pro Arte Marcial!
+	E02_Scene017_MARTIALARTHITSEVE020_0010	Fãs, vocês viram isso?
+	E02_Scene017_MARTIALARTHITSEVE030_0010	Você tá fazendo isso por <i>conteúdo</i>?
+	E02_Scene017_MARTIALARTMISSESEVE010_0010	Alguém vai se machucar se você continuar com isso!
+	E02_Scene017_MARTIALARTMISSESEVE020_0010	Cuidado! Você vai acabar se machucando.
+	E02_Scene017_MARTIALARTMISSESEVE030_0010	Você precisa parar com isso!
+	E02_Scene017_MARTIALARTSTARTSATTA010_0010	Nem acredito que tô lutando contra <i>a</i> Eve Atômica!
+	E02_Scene017_MARTIALARTSTARTSATTA020_0010	Dá tchauzinho pros <i>fãs</i>!
+	E02_Scene017_MARTIALARTSTARTSATTA030_0010	Vamos dar um show pros fãs!
+	E02_Scene017_MARTIALARTSTARTSATTA040_0010	Sorria pros fãs, Eve Atômica!
+	E02_Scene020_Br010_0010	Vou andando pra escola.
+	E02_Scene022_Br010_0010	O mesmo colégio de sempre: portas de metal batendo, tênis rangendo, poeira de reboco velho, desodorante barato.
+	E02_Scene022_Br010_0020	Eve Wilkins...
+	E02_Scene022_Br010_0030	Chegando atrasada hoje?
+	E02_Scene022_Br010_0040	. . .
+	E02_Scene022_Br010_0050	Parece que vou ser a sua professora de química <i>preferida</i> de novo este ano!
+	E02_Scene022_Br010_0060	Quantas professoras de química eu <i>tenho</i>?
+	E02_Scene022_Br010_0070	Então... tenho uma surpresa pra você...
+	E02_Scene022_Br010_045	Hum.
+	E02_Scene022_Br020_0030	Último ano. Dá pra acreditar?
+	E02_Scene022_Br020_0040	Pois é.
+	E02_Scene022_Br030_0040	É que eu tive um... negócio...
+	E02_Scene022_Br040_0040	Desculpa.
+	E02_Scene022_Br050_0040	Finalmente!
+	E02_Scene022_Br060_0040	Por que <i>você</i> tá tão animada?
+	E02_Scene022_Br070_0060	. . .
+	E02_Scene022_Br070_0080	Nossa primeira aula é sobre solventes!
+	E02_Scene022_Br070_0090	Outro tema favorito!
+	E02_Scene022_Br070_0100	Como se eu não soubesse. Te vejo na au—
+	E02_Scene022_Br070_0130	Um grito ecoa lá do fim do corredor.
+	E02_Scene022_Br080_0060	Legal.
+	E02_Scene022_Br090_0090	Halogenados ou oxigenados?
+	E02_Scene022_Br090_0100	Sem spoilers! Te vejo na au—
+	E02_Scene022_Br100_0090	Não dá pra fazer uma aula de laboratório em vez disso?
+	E02_Scene022_Br100_0100	Ela leva as mãos ao peito.
+	E02_Scene022_Br100_0110	Ela não gosta das minhas aulas teóricas! Estou ferida!
+	E02_Scene022_Br100_0120	Brincadeira! Agora vai logo pra au—
+	E02_Scene025_Br010_0010	Repete isso! Duvido!
+	E02_Scene025_Br010_0020	Todd, não foi isso que—
+	E02_Scene025_Br010_0030	O Todd tá ficando assustadoramente agressivo. Mas parece que ele foi provocado.
+	E02_Scene025_Br010_0040	Vou deixar eles se resolverem.
+	E02_Scene025_Br010_0050	Vou correndo pra aula de Química.
+	E02_Scene025_Br020_0040	Vou criar uma distração.
+	E02_Scene025_Br030_0040	Vou apartar a briga.
+	E02_Scene030_Br010_0020	Qual é, Todd. Não tá meio cedo pra ficar demonstrando tanta insegurança assim?
+	E02_Scene030_Br010_0030	Fica fora disso se não quiser sobrar pra você também, Wilkins.
+	E02_Scene030_Br010_0040	Isso é uma ameaça?
+	E02_Scene030_Br010_0050	*Ahem* Bagunça nos corredores?
+	E02_Scene030_Br010_0060	O que está acontecendo aqui?
+	E02_Scene030_Br010_0070	O Todd estava ficando agressivo.
+	E02_Scene030_Br010_0080	Você está bem, William?
+	E02_Scene030_Br010_0090	Acho que dormi de mau jeito no pescoço. Tô bem.
+	E02_Scene030_Br010_0100	Todd, eu não tolero valentões.
+	E02_Scene030_Br010_0110	E é o seu último ano. Visitas à diretoria não vão ajudar você a entrar na faculdade.
+	E02_Scene030_Br010_0120	Se é que ele quer isso.
+	E02_Scene030_Br010_0130	Eve, eu cuido disso. Vá para a sala. Você também, William.
+	E02_Scene030_Br010_0140	Ela acompanha o Todd até a diretoria.
+	E02_Scene030_Br010_0150	Eve Wilkins! Uau!
+	E02_Scene030_Br010_0160	Você... provavelmente acabou de deixar tudo <i>super</i> estranho pra mim.
+	E02_Scene030_Br010_0170	Mas... valeu?
+	E02_Scene030_Br010_0180	Só tentando ajudar.
+	E02_Scene030_Br010_0190	Tudo bem. Eu até curto coisa estranha.
+	E02_Scene030_Br010_0200	Ele vai embora e eu vou pra aula.
+	E02_Scene030_Br020_0070	A gente tava só brincando.
+	E02_Scene030_Br020_0080	É coisa do clube de teatro. Né, Todd?
+	E02_Scene030_Br020_0090	. . .
+	E02_Scene030_Br020_0100	As audições tão chegando.
+	E02_Scene030_Br020_0110	É. Shakespeare?
+	E02_Scene030_Br020_0120	Isso é verdade, William?
+	E02_Scene030_Br020_0130	Tô ensinando atuação de método pro Todd.
+	E02_Scene030_Br020_0140	Ele tá colocando o coração nisso.
+	E02_Scene030_Br020_0150	E os punhos.
+	E02_Scene030_Br020_0160	Ah! <i>Mordes o polegar para mim, senhor?</i>
+	E02_Scene030_Br020_0170	Sempre adorei um pouco do <i>Bardo</i>.
+	E02_Scene030_Br020_0180	Aprecio a paixão de vocês, mas aqui não é hora nem lugar.
+	E02_Scene030_Br020_0190	Andem logo e vão pra aula, tá bom?
+	E02_Scene030_Br020_0200	Vou correndo pra aula de Química.
+	E02_Scene030_Br030_0120	. . .
+	E02_Scene030_Br040_0180	Já não era estranho antes?
+	E02_Scene035_Br010_0010	CP
+	E02_Scene035_Br010_0020	Opa! OOOH! Essa é nova! Não sabia que você tinha um brilho interior!
+	E02_Scene035_Br010_0030	O quê... confete? Todd, foi você que fez isso?
+	E02_Scene035_Br010_0040	Ele contém multidões.
+	E02_Scene035_Br010_0050	Adorei a criatividade, mas você vai limpar tudo isso, Todd.
+	E02_Scene035_Br010_0060	Ele só ficou um pouquinho empolgado demais—
+	E02_Scene035_Br010_0070	William, eu juro—
+	E02_Scene035_Br010_0080	Ou... a gente pode limpar <i>juntos</i>! Um trabalho em equipe.
+	E02_Scene035_Br010_0090	A gente não machuca nossos colegas de equipe... né?
+	E02_Scene035_Br010_0100	O sinal toca.
+	E02_Scene035_Br010_0110	Por que nós três não esperamos pelo zelador juntos?
+	E02_Scene035_Br010_0120	Vai, equipe.
+	E02_Scene035_Br010_0130	. . .
+	E02_Scene035_Br010_0140	Vou correndo pra aula de química.
+	E02_Scene040_Br010_0010	Desculpem o atraso. Sentem-se todos e façam silêncio.
+	E02_Scene040_Br010_0020	O governo quer que eu revise a tabela periódica.
+	E02_Scene040_Br010_0030	Mas esta é uma turma avançada. Acho que podemos ver algo um pouco mais divertido!
+	E02_Scene040_Br010_0040	A Hiles realmente curte isso. Tenho que dar o braço a torcer pra ela.
+	E02_Scene040_Br010_0050	Tento parecer atenta, mas já sei essa matéria de trás pra frente.
+	E02_Scene040_Br010_0060	Minha mente começa a vagar.
+	E02_Scene042_Br010_0010	[CP]
+	E02_Scene042_Br010_0020	Enquanto a Hiles continua, fico pensando em...
+	E02_Scene042_Br010_0030	Aquela mulher verde do outro dia.
+	E02_Scene042_Br010_0040	Quem era ela?
+	E02_Scene042_Br010_0060	Ela parece boa demais pro Canhão Matador.
+	E02_Scene042_Br020_0030	Rex.
+	E02_Scene042_Br020_0040	O que será que ele tá fazendo? Provavelmente explodindo alguma coisa.
+	E02_Scene042_Br020_0050	Teria sido bem mais divertido só ficar de bobeira hoje.
+	E02_Scene042_Br020_0080	De repente, a Hiles está balançando a mão na frente do meu rosto.
+	E02_Scene042_Br030_0030	Muffins.
+	E02_Scene042_Br030_0040	Mirtilo é o favorito do Rex, não o meu.
+	E02_Scene042_Br030_0050	Mesmo assim, aqueles muffins estavam bons.
+	E02_Scene042_Br040_0040	Espero que ele não esteja bravo por eu não ter encontrado ele mais cedo.
+	E02_Scene042_Br040_0050	Às vezes eu só quero mais tempo pra mim mesma.
+	E02_Scene042_Br050_0060	Tomara que o papai não tenha passado a manhã inteira gritando por causa da companhia elétrica.
+	E02_Scene042_Br060_0080	A voz da Hiles volta aos poucos...
+	E02_Scene042_Br060_0090	Então, vocês vão ver aqui que o ponto de fulgor de um solvente é...
+	E02_Scene042_Br060_0100	...E depois some de novo.
+	E02_Scene044_Br010_0010	Eve? Ainda está conosco?
+	E02_Scene044_Br010_0015	Nunca se sabe quando agentes neutralizantes podem ser importantes.
+	E02_Scene044_Br010_0020	Não importa mais — acabou a energia. Vocês estão dispensados pelo resto do dia.
+	E02_Scene044_Br010_0030	Ouço um baque abafado vindo dos fundos da sala.
+	E02_Scene044_Br010_0040	*COF!*
+	E02_Scene044_Br010_0050	O que foi isso?
+	E02_Scene044_Br010_0060	O quê?
+	E02_Scene044_Br010_0070	Ah, provavelmente só uma prateleira bamba no laboratório antigo.
+	E02_Scene044_Br020_0050	Você está bem?
+	E02_Scene044_Br020_0060	Nada que um chá quente não resolva.
+	E02_Scene044_Br030_0050	. . .
+	E02_Scene044_Br030_0080	Vão aproveitar a tarde de vocês.
+	E02_Scene044_Br030_0090	E se precisarem de cartas de recomendação pra faculdade, é só avisar!
+	E02_Scene044_Br030_0100	Saio da sala de aula.
+	E02_Scene050_Br010_0010	A energia volta.
+	E02_Scene050_Br010_0020	Boa.
+	E02_Scene050_Br010_0030	Igualzinho hoje de manhã, ouço um grito.
+	E02_Scene050_Br010_0040	Todd! William!
+	E02_Scene050_Br010_0050	Venham comigo. Isto é uma escola, não uma briga de rua.
+	E02_Scene050_Br020_0020	Boa.
+	E02_Scene050_Br020_0060	Algo vibra no meu bolso.
+	E02_Scene050_Br020_0061	É o Robô.
+	E02_Scene050_Br020_0070	Oi, Robô. O que houve?
+	E02_Scene050_Br020_0080	Eve Atômica, estou reunindo a Equipe. Por favor, venha ao esconderijo assim que puder.
+	E02_Scene050_Br020_0090	Tá bom. Assim que eu puder.
+	E02_Scene060_Br010_0010	Oi.
+	E02_Scene060_Br010_0020	Eve Atômica. Ótimo. Podemos começar.
+	E02_Scene060_Br010_0040	Eve! Duas vezes no mesmo dia! Demais!
+	E02_Scene060_Br010_0060	Por favor, vamos começar.
+	E02_Scene060_Br010_0070	Um dos meus contatos precisa de ajuda para rastrear tecnologia desaparecida.
+	E02_Scene060_Br010_0080	Houve uma série de invasões, talvez conectadas.
+	E02_Scene060_Br010_0090	Compartilhei algumas coordenadas com vocês.
+	E02_Scene060_Br010_0100	Quer que eu me divida?
+	E02_Scene060_Br010_0110	Vamos dar uma olhada?
+	E02_Scene060_Br010_0120	Acho melhor irmos em equipes. Podemos investigar ao anoitecer.
+	E02_Scene060_Br010_0130	Eu lidero uma equipe. Eve Atômica, por que você não lidera a outra?
+	E02_Scene060_Br010_0140	Quem você quer levar na patrulha?
+	E02_Scene060_Br010_0150	Rex.
+	E02_Scene060_Br010_0160	Excelente escolha. Sabia que ia me escolher.
+	E02_Scene060_Br010_0240	Certo. Nos reunimos novamente ao anoitecer.
+	E02_Scene060_Br020_0040	Gata!
+	E02_Scene060_Br020_0050	Ele me dá um beijo rápido na bochecha e depois me puxa um pouco mais pra perto.
+	E02_Scene060_Br030_0041	. . .
+	E02_Scene060_Br030_0050	O que aconteceu com a lanchonete hoje de manhã? Fiquei esperando.
+	E02_Scene060_Br040_0150	Kate.
+	E02_Scene060_Br040_0160	Tranquilo! Eu sou independente. Eu e o Robô podemos nos... divertir.
+	E02_Scene060_Br040_0170	Tudo bem? Não quer fazer patrulha com o seu namorado?
+	E02_Scene060_Br040_0180	Tem que variar às vezes, né?
+	E02_Scene060_Br050_0160	Certo. Acho que podemos fazer isso juntas.
+	E02_Scene060_Br050_0220	Não que eu não desse conta sozinha.
+	E02_Scene060_Br060_0180	Só quero conhecer você melhor.
+	E02_Scene060_Br060_0190	Somos colegas de equipe.
+	E02_Scene060_Br060_0200	Certo. Talvez eu também estivesse curiosa sobre a misteriosa Eve Atômica...
+	E02_Scene060_Br070_0180	Eu também tenho a minha própria vida.
+	E02_Scene060_Br070_0190	Nossa, sensível! Vou entender isso como um "sem comentários".
+	E02_Scene060_Br070_0210	Então... enfim... acho que podemos fazer isso juntas.
+	E02_Scene065_Br010_0010	Acho que já posso dar uma olhada nas inscrições pra faculdade, né?
+	E02_Scene065_Br010_0020	Mal abro uma universidade no navegador e o Rex já tá espiando por cima do meu ombro.
+	E02_Scene065_Br010_0030	Ooh, Central Tech. Chique. Pra que você precisa disso?
+	E02_Scene065_Br010_0040	Pelo curso de química deles.
+	E02_Scene065_Br010_0050	Você já não sabe tudo o que existe pra saber sobre Química?
+	E02_Scene065_Br010_0060	Tudo o que eu consigo ver e sentir.
+	E02_Scene065_Br010_0070	E se houver mais coisas que eu possa fazer com isso, se tudo o que eu sei não fosse tão... pessoal?
+	E02_Scene065_Br010_0080	Ninguém nessas faculdades vai dar valor ao que você sabe...
+	E02_Scene065_Br010_0090	E você nunca vai nem poder contar pra eles como sabe disso.
+	E02_Scene065_Br010_0100	Vai ser muito frustrante.
+	E02_Scene065_Br020_0040	Pra ficar longe dos meus pais.
+	E02_Scene065_Br020_0050	E de mim! Quando eu ia te ver, tão longe assim, com a faculdade tomando todo o seu tempo?
+	E02_Scene065_Br020_0060	Tá preocupado?
+	E02_Scene065_Br020_0070	Eu sei voar. Nada fica tão longe.
+	E02_Scene065_Br020_0110	Não entendo por que você se daria ao trabalho. As pessoas não fazem faculdade pra arranjar um bom emprego?
+	E02_Scene065_Br020_0120	Você pode criar qualquer coisa. Pra que precisaria de faculdade?
+	E02_Scene065_Br020_0130	Criar coisas consome a minha energia.
+	E02_Scene065_Br020_0140	Ficar sentada na aula não consome?
+	E02_Scene065_Br020_0150	Heh. Boa.
+	E02_Scene065_Br020_0170	Vocês tão pegando mais no meu pé com isso do que o meu pai.
+	E02_Scene065_Br020_0180	Ai!
+	E02_Scene065_Br020_0190	É, toma essa.
+	E02_Scene065_Br020_0200	Tá bom, tá bom. Vamos deixar você trabalhar.
+	E02_Scene065_Br020_0210	Tá com fome, Kate?
+	E02_Scene065_Br020_0220	Tô, comeria alguma coisa.
+	E02_Scene065_Br020_0230	Vamos sair daqui.
+	E02_Scene065_Br020_0240	Eles vão pra lanchonete e me deixam aqui sofrendo.
+	E02_Scene065_Br030_0050	E da gente! Como você vai lutar com a Equipe Jovem tão longe assim, com a faculdade tomando todo o seu tempo?
+	E02_Scene065_Br040_0060	Deve existir algo mais.
+	E02_Scene065_Br050_0070	A escola já consome todo o meu tempo <i>agora</i>.
+	E02_Scene065_Br060_0130	Pra... encontrar... coisas... novas... pra criar?
+	E02_Scene065_Br060_0140	Você pode fazer isso em qualquer lugar.
+	E02_Scene065_Br060_0150	Não precisa gastar dezenas de milhares de dólares pra pegar um pedaço de papel dizendo que você fez isso.
+	E02_Scene065_Br060_0160	Nessa ela te pegou.
+	E02_Scene065_Br070_0210	Eles acabam recuando e me deixando trabalhar.
+	E02_Scene065_Br070_0250	Mas não consigo parar de pensar em algumas coisas que eles falaram.
+	E02_Scene065_Br070_0260	Fico relendo a mesma página sem parar.
+	E02_Scene065_Br070_0270	Os requisitos de admissão parecem tão arbitrários.
+	E02_Scene065_Br070_0280	Como é que alguém já devia saber o que quer fazer pro resto da vida, afinal?
+	E02_Scene065_Br070_0290	Depois de um tempo, o Rex cutuca a ponta do meu pé com a bota dele.
+	E02_Scene065_Br070_0300	Eu nem ouvi ele voltar.
+	E02_Scene065_Br070_0310	Tô meio cansada. Essas inscrições são um tédio.
+	E02_Scene065_Br070_0320	Beleza, nerd. Hora de sair em patrulha. Onde vamos primeiro?
+	E02_Scene065_Br070_0330	Dou uma olhada no meu mapa.
+	E02_Scene065_Br080_0290	Depois de um tempo, a Kate balança a mão na frente do meu rosto.
+	E02_Scene065_Br080_0300	Eu nem ouvi ela voltar.
+	E02_Scene065_Br080_0310	Tô meio cansada. Essas inscrições são um tédio.
+	E02_Scene065_Br080_0320	Alô, Terra chamando Eve — hora da patrulha. Você escolhe onde vamos primeiro.
+	E02_Scene065_Br080_0330	Dou uma olhada no meu mapa.
+	E02_Scene070_Br010_0020	Vamos até um galpão nos arredores da cidade.
+	E02_Scene070_Br010_0030	O que estamos fazendo aqui?
+	E02_Scene070_Br010_0031	Procurando pistas de... alguma coisa.
+	E02_Scene070_Br010_0040	O Robô não mandou a gente pra cá à toa.
+	E02_Scene070_Br010_00401	O Robô não mandou a gente pra cá à toa.
+	E02_Scene070_Br010_0050	Vamos dar uma olhada.
+	E02_Scene070_Br010_00501	Vamos dar uma olhada.
+	E02_Scene070_Br010_0060	Então, antes da Equipe Jovem, era só você e o Rex?
+	E02_Scene070_Br010_0070	Acho que dá pra dizer isso.
+	E02_Scene070_Br010_0080	Ele foi a primeira pessoa que conheci que realmente valorizou os meus poderes e quis que eu os usasse.
+	E02_Scene070_Br010_0090	Mas eu ainda faço as minhas próprias coisas.
+	E02_Scene070_Br010_0100	Eu entendo. A equipe é boa, mas eu ainda gosto de fazer as coisas do meu jeito.
+	E02_Scene070_Br010_0110	Ei, dá uma olhada nisso.
+	E02_Scene070_Br020_0020	Vamos depressa até uma loja que registrou invasões.
+	E02_Scene070_Br020_0030	Quem quer que esteja por trás disso anda roubando tecnologia bem básica.
+	E02_Scene070_Br020_0040	Mas o que estão fazendo com ela pode ser bem mais sofisticado.
+	E02_Scene070_Br020_0050	Você acha que isso é alguma pista?
+	E02_Scene070_Br020_0070	Tô achando que é uma pista de que eles não passaram voando por cima da cerca.
+	E02_Scene070_Br030_0030	Não tá acontecendo nada aqui.
+	E02_Scene070_Br040_0030	Isso aqui não é só uma loja de celulares? Meio básico, né.
+	E02_Scene070_Br040_0040	Mas o que estão fazendo com ela pode ser bem mais sofisticado.
+	E02_Scene070_Br040_0070	Tô achando que é uma pista de que eles não passaram voando por cima da cerca.
+	E02_Scene070_Br050_0050	Acho que sim. Ei, o que é isso?
+	E02_Scene070_Br060_0060	Opa, espera aí — o que é isso?
+	E02_Scene070_Br060_0130	Alguma coisa foi arrancada da parede às pressas.
+	E02_Scene070_Br060_0140	Por alguém com pés bem grandes.
+	E02_Scene070_Br070_0070	Mas nós não éramos uma dupla de super-heróis.
+	E02_Scene070_Br080_0170	Meu celular vibra.
+	E02_Scene070_Br080_0180	Eve Atômica, o que vocês encontraram?
+	E02_Scene070_Br080_0190	Robô. Achamos um alicate de corte e uma pegada — número... 54?
+	E02_Scene070_Br080_0200	E alguém arrancou algum tipo de painel direto da parede.
+	E02_Scene070_Br080_0210	Isso condiz com o padrão que estou montando.
+	E02_Scene070_Br080_0220	Temos um agressor azul enorme roubando consoles de videogame no shopping.
+	E02_Scene070_Br080_0230	Acredito que ele se autodenomina "Mauler".
+	E02_Scene070_Br080_0240	Um nome bem sugestivo. Espero que ele goste de um desafio.
+	E02_Scene070_Br080_0250	Se formos agora, podemos pegá-lo em flagrante.
+	E02_Scene070_Br090_0150	Eles nem entraram? Só queriam o que estava na parede?
+	E02_Scene070_Br100_0240	Mauler no shopping... até que soa bem.
+	E02_Scene070_Br110_0130	Alguma coisa foi arrancada da parede às pressas.
+	E02_Scene070_Patrol_BP_AE_DefaultDialogue_Player_C_0	Patrulhar com o Rex.
+	E02_Scene070_Patrol_BP_AE_DefaultDialogue_Player_C_01	Patrulhar com a Kate.
+	E02_Scene070_Patrol_BP_AE_DefaultDialogue_Player_C_1	Galpão.
+	E02_Scene070_Patrol_BP_AE_DefaultDialogue_Player_C_11	Atrás da Loja de Celulares.
+	E02_Scene074_Br010_0030	Certo, temos que ir indo—
+	E02_Scene074_Br010_0040	Você ouviu isso?
+	E02_Scene074_Br010_0050	O quê?
+	E02_Scene074_Br030_0050	Hã... com esses ouvidos? Depois de todas aquelas explosões? Não.
+	E02_Scene078_Br010_0040	O que você tá olhando?
+	E02_Scene078_Br010_0050	Hã...
+	E02_Scene078_Br010_0060	Aquela mulher de novo.
+	E02_Scene078_Br010_0070	A mulher verde? Ela não sai da sua cabeça, hein.
+	E02_Scene078_Br010_0080	Você tá tipo... curtindo garotas verdes agora?
+	E02_Scene078_Br010_0090	. . .
+	E02_Scene078_Br010_0100	Tá, mas <i>você tá</i>?
+	E02_Scene078_Br030_0040	O que você tá olhando?
+	E02_Scene078_Br030_0050	Hã...
+	E02_Scene078_Br040_0060	Nada.
+	E02_Scene078_Br040_0070	As sombras estão me pregando peças.
+	E02_Scene078_Br040_0110	Vamos continuar. Ainda temos outro lugar pra checar.
+	E02_Scene078_Br050_0070	Aquela da luta? Acha que ela tá por trás desses roubos?
+	E02_Scene078_Br050_0080	Não sei. Seria estranho, né?
+	E02_Scene078_Br050_0090	Você que me diz. É você que tá vendo ela em todo lugar.
+	E02_Scene078_Br050_0110	Vamos continuar. Ainda temos outro lugar pra checar.
+	E02_Scene086_Br010_0050	Não tão rápido!
+	E02_Scene086_Br010_0060	PANELS
+	E02_Scene086_Br010_0070	PANEL
+	E02_Scene086_Br010_0080	Parece que chegamos tarde.
+	E02_Scene086_Br010_0090	Quem é <I>aquele</i>?
+	E02_Scene086_Br010_0100	E o que ele tá vestindo? Aquilo é um <i>pijama</i>?
+	E02_Scene086_Br010_0110	Ah, droga. Tem outro dele!
+	E02_Scene086_Br010_0120	Já não passou da sua hora de dormir?
+	E02_Scene086_Br010_0130	Panel
+	E02_Scene086_Br010_0140	Pode deixar!
+	E02_Scene086_Br010_0150	PANELS
+	E02_Scene086_Br010_0160	Ah, mas não vai mesmo!
+	E02_Scene086_Br010_0170	Rex-Plosão e Dupli-Kate, ajudem-me a proteger a loja.
+	E02_Scene086_Br030_0070	PANEL
+	E02_Scene086_Br040_0090	Quem é <i>aquele</i>?
+	E02_Scene090_AtomEveHalfHealth010_0010	Entrega a tecnologia!
+	E02_Scene090_AtomEveHalfHealth020_0010	Você não vai escapar, Mauler...
+	E02_Scene090_AtomEveHalfHealth030_0010	Não vou... deixar você fugir.
+	E02_Scene090_AtomEveHealthCritica010_0010	Achou mesmo que podia me deter?
+	E02_Scene090_AtomEveHealthCritica010_0020	E eu ainda posso!
+	E02_Scene090_AtomEveHealthCritica020_0010	Irmão, vamos nos preparar pra sair daqui!
+	E02_Scene090_AtomEveHealthCritica020_0020	Vamos lá, Eve. A Equipe precisa de você!
+	E02_Scene090_AtomEveHealthCritica030_0010	Isso foi perda de tempo.
+	E02_Scene090_AtomEveHealthCritica030_0020	Eu ainda tô aqui, Mauler!
+	E02_Scene090_Br010_0020	O que você pensa que tá fazendo?
+	E02_Scene090_Br010_0030	O que parece que eu tô fazendo?
+	E02_Scene090_Br020_0020	Parado aí! Pra quem você trabalha?
+	E02_Scene090_Br020_0030	Não é da sua conta.
+	E02_Scene090_Br030_0031	Argh... só tô deixando você ganhar.
+	E02_Scene090_Br040_0022	Perdendo... a consciência...
+	E02_Scene090_Br040_0032	Bons sonhos.
+	E02_Scene090_Br040_0033	Você perdeu.
+	E02_Scene090_Br040_0040	Tentar novamente?
+	E02_Scene090_Br050_0022	Isso não é bom...
+	E02_Scene090_Br050_0031	Um já foi. Quem é o próximo?
+	E02_Scene090_Br050_0040	Sair.
+	E02_Scene090_COMBATRESTART010_0010	Já não passou da sua hora de dormir?
+	E02_Scene090_COMBATRESTART020_0010	Seja lá o que estiver fazendo, não vai sair impune.
+	E02_Scene090_COMBATRESTART030_0010	Você está complicando as coisas.
+	E02_Scene090_EveCounteredByMauler010_0010	Vou devolver com o dobro de força.
+	E02_Scene090_EveCounteredByMauler020_0010	Droga!
+	E02_Scene090_EveCounteredByMauler030_0010	Tenho que ter cuidado — ele é rápido!
+	E02_Scene090_EveCounteredByMauler040_0010	Chegar perto é perigoso...
+	E02_Scene090_EveGluesMauler010_0010	Clone! Me tira dessa!
+	E02_Scene090_EveGluesMauler020_0010	Argh! Pegajoso.
+	E02_Scene090_EveGluesMauler030_0010	Essa gosma não vai impedir um tiro na cabeça.
+	E02_Scene090_EveGluesMauler040_0010	Isso deve segurar ele!
+	E02_Scene090_EveHitsMauler010_0010	Fácil demais!
+	E02_Scene090_EveHitsMauler020_0010	Você vai se arrepender disso.
+	E02_Scene090_EveMissesMauler010_0010	Ele é um alvo azul gigante, Eve!
+	E02_Scene090_EveMissesMauler020_0010	Você é novata nisso?
+	E02_Scene090_EveMissesMauler030_0010	Você se chama de <i>heroína</i>?
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_52	Não há vergonha nenhuma em se defender um pouco!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_56	A Eve Atômica está atordoada, mas não está indefesa...
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_70	Você não vai chegar tão longe.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_71	Alguns efeitos de status podem ser bloqueados.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_73	Olhos em mim, Mauler!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_74	Que saco!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_75	Ótimo! Agora passe o seu turno.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_76	Peguei ele!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_77	Tomara que isso segure!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_78	Você é um estorvo.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_79	Vai lá. Se esconde.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_80	Pestinha!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_81	A luta é aqui, Mauler!
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_82	Acha que <i>isso</i> pode me parar?
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_84	Vai encher o saco de outro.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_85	Você tá desperdiçando o meu tempo.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_86	Malditos adolescentes...
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_87	Brincadeira de criança.
+	E02_Scene090_MaulerFight_BP_AE_DefaultDialogue_NPC_C_89	Patético.
+	E02_Scene090_MaulerHalfHealth010_0010	O que você quer com essa tecnologia?
+	E02_Scene090_MaulerHalfHealth010_0020	É assunto meu.
+	E02_Scene090_MaulerHalfHealth020_0010	Você é... um clone?
+	E02_Scene090_MaulerHalfHealth020_0020	Ele é que é o clone!
+	E02_Scene090_MaulerHealthCritical010_0010	Argh... só tô deixando você ganhar.
+	E02_Scene090_MaulerHitsEve010_0010	Achei que você batesse mais forte.
+	E02_Scene090_MaulerHitsEve020_0010	Só isso?
+	E02_Scene090_MaulerMissesEve010_0010	Fica quieta, pirralha!
+	E02_Scene090_MaulerMissesEve020_0010	Você não é tão esperta quanto pensa.
+	E02_Scene090_MaulerMissesEve030_0010	Sua mira é péssima.
+	E02_Scene090_MaulerMissesEve040_0010	Sua mira é pior que a do Canhão Matador!
+	E02_Scene090_MaulerStartsAttack010_0010	Espera só por <i>isso</i>...
+	E02_Scene090_MaulerStartsAttack010_0020	Isso aí é do lixo do Canhão Matador?
+	E02_Scene090_MaulerStartsAttack020_0010	Isso vai dar um jeito em você de uma vez por todas.
+	E02_Scene090_MaulerStartsAttack030_0010	Esse tiro não vai errar.
+	E02_Scene090_MaulerStartsAttack040_0010	Olhe e aprenda...
+	E02_Scene090_StatusEffectTutorial010_0010	O tiro atordoante do Mauler aplicou um efeito de status.
+	E02_Scene090_StatusEffectTutorial010_0020	Efeitos de status alteram, amplificam ou reduzem as habilidades, tanto da Eve Atômica quanto de seus inimigos.
+	E02_Scene090_StatusEffectTutorial020_0010	O Mauler é forte. Mantenha distância e use ataques de longo alcance.
+	E02_Scene090_SupportCharacterHits010_0010	Ei, belo golpe!
+	E02_Scene090_SupportCharacterHits020_0010	Eu ajudo!
+	E02_Scene090_SupportCharacterHits020_0020	Garoto do Pijama?!
+	E02_Scene090_SupportCharacterHits030_0010	Argh! Que praga!
+	E02_Scene090_SupportCharacterHits050_0010	Quando eu acabar com você, ele é o próximo!
+	E02_Scene095_Br010_0020	Minha mão!
+	E02_Scene095_Br010_0060	Clone inútil.
+	E02_Scene095_Br010_0080	Droga.
+	E02_Scene095_Br010_0100	Ah, droga! Tá tarde — eu tenho prova de química amanhã.
+	E02_Scene095_Br010_0130	Espera! Qual é o seu nome?
+	E02_Scene095_Br010_0150	Invencível!
+	E02_Scene095_Br010_0170	Eve Atômica.
+	E02_Scene100_Br010_0010	Bom trabalho, Eve Atômica.
+	E02_Scene100_Br010_0020	O Invencível ajudou.
+	E02_Scene100_Br010_0030	Quer dizer o garoto do pijama?
+	E02_Scene100_Br010_0040	É assim que ele tá se chamando? Invencível?
+	E02_Scene100_Br010_0050	Como você acha que ele chama a cueca samba-canção dele?
+	E02_Scene100_Br010_0060	À prova de balas?
+	E02_Scene100_Br010_0070	Eu achei ele engraçado.
+	E02_Scene100_Br010_0080	. . .
+	E02_Scene100_Br010_0090	Mauler foi um adversário mais inteligente do que prevíamos.
+	E02_Scene100_Br010_0100	Mas ele deixou cair a tecnologia que estava roubando e o celular dele.
+	E02_Scene100_Br010_0110	Acho que consigo usar isso para rastreá-lo.
+	E02_Scene100_Br020_0020	O Invencível entrou no meu caminho.
+	E02_Scene100_Br030_0020	Foi mal o Mauler ter escapado.
+	E02_Scene100_Br030_0030	Mauler foi um adversário mais inteligente do que prevíamos.
+	E02_Scene100_Br030_0040	Nem me fale.
+	E02_Scene100_Br030_0050	"Mauler foi um adversário mais inteligente..." Ah, já esqueci o resto.
+	E02_Scene100_Br030_0120	Esta não será a última vez que o veremos — nem ele a nós.
+	E02_Scene100_Br030_0130	Por favor, vão para casa e descansem um pouco, por enquanto.
+	E02_Scene100_Br030_0140	Certo. Boa noite, Robô.
+	E02_Scene100_Br030_0150	Boa noite, pessoal. Aquela patrulha foi firmeza, Eve. A gente podia repetir.
+	E02_Scene100_Br030_0160	Boa noite, Kate.
+	E02_Scene100_Br030_0170	Bom, não sei vocês, mas eu tô com fome.
+	E02_Scene100_Br030_0180	Ainda topo ir à lanchonete, se você topar.
+	E02_Scene100_Br030_0190	Preciso resolver uma coisa antes, mas me encontra lá se quiser.
+	E02_Scene100_Br040_0150	Boa noite, pessoal.
+	E02_Scene100_Br050_0170	Bom, esse dia foi longo e... sem sentido.
+	E02_Scene100_Br050_0200	Tchau, Rex.
+	E02_Scene100_Br050_0201	Pego o meu mapa e penso no que fazer agora.
+	E02_Scene100_Br060_0180	Mas pelo menos a gente passou um tempo juntos, né?
+	E02_Scene100_Br070_0190	Até mais, gata.
+	E02_Scene110_Br010_0010	Me arrasto até em casa e entro pela janela do meu quarto.
+	E02_Scene110_Br010_0020	Samantha, finalmente! Eu estava morrendo de preocupação.
+	E02_Scene110_Br010_0030	Sabia que a escola me ligou?
+	E02_Scene110_Br010_0040	A Sra. Hiles disse que você praticamente dormiu na aula de Química. Ela está preocupada.
+	E02_Scene110_Br010_0060	Eu—
+	E02_Scene110_Br010_0110	Você estava por aí... trabalhando... com aqueles seus... <i>amigos</i>..., não estava?
+	E02_Scene110_Br010_0120	Mãe—
+	E02_Scene110_Br010_0130	Sam, se é só o primeiro dia de aula e você já não está dando conta...
+	E02_Scene110_Br010_0140	Nós vamos ter uma conversa séria sobre essa <i>"Equipe Jovem".</i>
+	E02_Scene110_Br020_0050	E você se envolveu em algum tipo de briga???
+	E02_Scene110_Br030_0070	E o Rex passou aqui mais cedo.
+	E02_Scene110_Br030_0080	Ele estava te esperando e você não apareceu?
+	E02_Scene110_Br030_0090	Eu—
+	E02_Scene110_Br030_0100	E você parece <i>exausta</i>.
+	E02_Scene113_Br010_0010	Mãe!
+	E02_Scene113_Br010_0020	Você parece muito preocupada.
+	E02_Scene113_Br010_0030	Eu <i>estou</i> muito preocupada!
+	E02_Scene113_Br010_0040	<i>Samantha Eve Wilkins</i>, você ouviu <i>alguma coisa</i> do que eu acabei de dizer?
+	E02_Scene113_Br010_0050	Sim, eu ouvi.
+	E02_Scene113_Br010_0060	Só tô deixando você <i>saber</i> que eu ouvi.
+	E02_Scene113_Br010_0070	Ah.
+	E02_Scene113_Br010_0080	Tô em casa e tô segura, né?
+	E02_Scene113_Br010_0090	Ela me olha de cima a baixo.
+	E02_Scene113_Br010_0100	Realmente parece que sim.
+	E02_Scene113_Br010_0110	Mas tô meio cansada.
+	E02_Scene113_Br010_0120	Ah, tudo bem. Desculpa ter surtado, Sam.
+	E02_Scene113_Br010_0130	E você nem vai querer saber o que o seu pai disse mais cedo.
+	E02_Scene113_Br010_0140	*Bocejo*
+	E02_Scene113_Br010_0150	Tá bom, tá bom. Já entendi a indireta.
+	E02_Scene113_Br020_0020	Eu fiquei na escola o tempo todo.
+	E02_Scene113_Br020_0030	Fiquei de detenção, tipo, uma eternidade.
+	E02_Scene113_Br020_0040	Ficou?
+	E02_Scene113_Br020_0050	Sim. Como você disse, teve uma briga.
+	E02_Scene113_Br020_0060	E acabei me encrencando com a Hiles.
+	E02_Scene113_Br020_0070	Achei que ela não acreditasse em detenção!
+	E02_Scene113_Br020_0080	. . .
+	E02_Scene113_Br020_0090	Samantha Eve Wilkins, se você estiver mentindo pra mim—
+	E02_Scene113_Br020_0100	Com muito cuidado, com a mão atrás das costas...
+	E02_Scene113_Br020_0110	Envio a menor e mais delicada bolha de energia até o corredor para derrubar um vaso.
+	E02_Scene113_Br020_0120	Ele cai no chão com um estrondo.
+	E02_Scene113_Br020_0130	Minhas rosas!
+	E02_Scene113_Br020_0140	Ela sai correndo do quarto.
+	E02_Scene113_Br020_0240	Ela sai do quarto.
+	E02_Scene113_Br030_0020	O Rex esteve aqui???
+	E02_Scene113_Br030_0030	Sim, bem, você sabe, querida, acho que aqui é como uma casa pra ele também.
+	E02_Scene113_Br030_0040	E eu fiz os muffins favoritos dele hoje de manhã.
+	E02_Scene113_Br030_0050	Teria sido legal—
+	E02_Scene113_Br030_0060	Aha! Então você admite!
+	E02_Scene113_Br030_0070	O quê?
+	E02_Scene113_Br030_0080	Os muffins favoritos <i>dele</i>. Mirtilo é o favorito <i>dele</i>, não o meu.
+	E02_Scene113_Br030_0090	Não vejo o que isso tem a ver com nada.
+	E02_Scene113_Br030_0100	Ah, querida — você tá com ciúme?
+	E02_Scene113_Br030_0110	Não.
+	E02_Scene113_Br030_0120	Eu sei que você e o Rex <i>se conectam</i> do jeito estranho de vocês.
+	E02_Scene113_Br030_0130	Mas se você faz muffins pra ele, não precisa fingir que são pra mim.
+	E02_Scene113_Br030_0140	Eu tenho as minhas próprias coisas de que gosto.
+	E02_Scene113_Br030_0150	Me desculpa, querida.
+	E02_Scene113_Br030_0160	Era isso que você estava fazendo hoje? "As suas coisas"?
+	E02_Scene113_Br030_0170	. . .
+	E02_Scene113_Br030_0180	Tudo bem, podemos conversar sobre isso outra hora.
+	E02_Scene113_Br030_0190	Só não sei por quanto tempo consigo segurar o seu pai.
+	E02_Scene113_Br030_0200	Foi uma baita discussão para impedir que ele entrasse aqui.
+	E02_Scene113_Br030_0210	. . .
+	E02_Scene113_Br030_0220	Vou deixar você descansar um pouco.
+	E02_Scene113_Br030_0230	Boa noite, mãe.
+	E02_Scene113_Br040_0020	Você se preocupa demais. Me deixa dormir.
+	E02_Scene113_Br040_0030	Eu <i>me preocupo demais</i>?!
+	E02_Scene113_Br040_0040	Minha filha tá lá fora, fazendo Deus sabe o quê, com Deus sabe quem...
+	E02_Scene113_Br040_0050	Ha! Boa, mãe.
+	E02_Scene113_Br040_0060	Você sabe que eu tô na escola.
+	E02_Scene113_Br040_0070	Você sabe que eu tô com a Equipe Jovem.
+	E02_Scene113_Br040_0080	Você sabe dos meus poderes.
+	E02_Scene113_Br040_0090	Não tem um segundo no meu dia em que não tenha alguém me vigiando — você, o Rex, a Sra. Hiles, a Equipe.
+	E02_Scene113_Br040_0100	<i>Todo mundo</i> quer saber onde eu tô. Todo mundo precisa de alguma coisa.
+	E02_Scene113_Br040_0110	Eu chego em casa, e você tá me esperando no meu quarto!
+	E02_Scene113_Br040_0120	Se eu não tivesse poderes, nunca teria um segundo só pra mim!
+	E02_Scene113_Br040_0130	Ah, querida, eu—
+	E02_Scene113_Br040_0140	Bom, eu... desculpa. Eu—
+	E02_Scene113_Br040_0150	Pelo menos consegui manter o seu pai longe, né?
+	E02_Scene113_Br040_0160	Teve toda uma discussão.
+	E02_Scene113_Br040_0170	Posso só dormir um pouco? Por favor?
+	E02_Scene113_Br040_0180	Tudo bem, Sam.
+	E02_Scene113_Br040_0190	Te amo.
+	E02_Scene113_Br050_0020	Eu tive um bom dia.
+	E02_Scene113_Br050_0030	Ficou?
+	E02_Scene113_Br050_0040	Sim. Não entrei numa briga — eu impedi uma.
+	E02_Scene113_Br060_0050	Eu me distraí na aula, mas foi só por tédio.
+	E02_Scene113_Br060_0060	Foi sem querer.
+	E02_Scene113_Br060_0090	Passei um tempo conhecendo melhor uma colega de equipe, o que foi legal.
+	E02_Scene113_Br060_0100	Cooperação é legal!
+	E02_Scene113_Br070_0070	Fiquei um pouco com o Rex. Ele mandou oi.
+	E02_Scene113_Br070_0080	Eu adoro aquele garoto.
+	E02_Scene113_Br080_0110	Conheci um garoto novo.
+	E02_Scene113_Br080_0120	. . .
+	E02_Scene113_Br080_0130	E depois?
+	E02_Scene113_Br080_0140	. . .
+	E02_Scene113_Br080_0150	Ah. Foi só isso? Esse foi todo o seu bom dia?
+	E02_Scene113_Br080_0160	Posso dormir agora?
+	E02_Scene113_Br080_0170	Você deu sorte que seu pai não veio aqui.
+	E02_Scene113_Br080_0180	A discussão que eu tive pra manter ele lá fora!
+	E02_Scene113_Br080_0190	Boa noite, mãe!
+	E02_Scene113_Br090_0110	Talvez um pouco.
+	E02_Scene115_Br010_0010	Começo a me arrumar pra dormir.
+	E02_Scene115_Br010_0020	Enquanto sigo minha rotina, fico pensando sobre...
+	E02_Scene115_Br010_0030	O Garoto do Pijama.
+	E02_Scene115_Br010_0040	Tem novos super-heróis por toda parte hoje em dia.
+	E02_Scene115_Br010_0050	De onde esse garoto tirou os poderes dele?
+	E02_Scene115_Br010_0120	Entro na cama e caio num sono profundo e sem sonhos.
+	E02_Scene115_Br020_0030	A mulher verde.
+	E02_Scene115_Br020_0040	Tenho certeza de que vi ela de novo na patrulha hoje.
+	E02_Scene115_Br020_0050	Ela parece tão... alienígena. O que ela tá fazendo aqui?
+	E02_Scene115_Br020_0060	Tantos novos super-heróis por aí ultimamente. Se é que ela era uma.
+	E02_Scene115_Br030_0030	Aqueles malditos muffins.
+	E02_Scene115_Br030_0040	Bom, na verdade eu penso no Brandyworth e na minha mãe biológica—
+	E02_Scene115_Br030_0050	Como tento nunca fazer, e como sempre faço toda vez que aparece alguma besteira tipo muffins.
+	E02_Scene115_Br030_0060	Eu sempre achei que se pudesse ser normal e ter uma família boa e normal...
+	E02_Scene115_Br030_0070	Eu ia dar valor a isso, e não brigar por coisas bobas.
+	E02_Scene115_Br030_0080	Mas será que o sentido todo de ser normal é justamente <i>poder</i> brigar por causa de muffins?
+	E02_Scene115_Br030_0090	É isso que eu tô fazendo em vez de dormir?
+	E02_Scene115_Br030_0100	Escovo os dentes depressa.
+	E02_Scene115_Br030_0101	Será que consigo usar meus poderes pra passar fio dental...?
+	E02_Scene115_Br040_0120	Ouço um barulho de arranhado na minha janela.
+	E02_Scene115_Br040_0130	Eve, tá acordada?
+	E02_Scene115_Br040_0140	Vou ver o que ele quer.
+	E02_Scene115_Br040_0150	Vou até a janela e vejo o Rex.
+	E02_Scene115_Br040_0160	Não consegui te ver nem perto do suficiente hoje.
+	E02_Scene115_Br040_0170	Posso entrar?
+	E02_Scene115_Br040_0180	Continuar de onde paramos na lanchonete, mais cedo?
+	E02_Scene115_Br050_0140	Vejo ele amanhã.
+	E02_Scene115_Br050_0150	Caio num sono profundo.
+	E02_Scene115_Br060_0190	Hoje à noite não.
+	E02_Scene115_Br060_0200	Tranquilo. Boa noite, Eve!
+	E02_Scene115_Br060_0210	Boa noite, Rex.
+	E02_Scene115_Br060_0220	Ele vai embora em silêncio, pisoteando só um pouquinho as roseiras, como sempre.
+	E02_Scene115_Br060_0230	Fecho a janela e me deito na cama.
+	E02_Scene115_Br060_0240	Durmo antes mesmo da minha cabeça encostar no travesseiro.
+	E02_Scene115_Br070_0190	Com certeza.
+	E02_Scene117_Br010_0020	E aí?
+	E02_Scene117_Br010_0030	Shh...
+	E02_Scene117_Br010_0040	Meus pais estão...
+	E02_Scene117_Br010_0050	Dormindo. Eu sei.
+	E02_Scene117_Br010_0060	Não. Ansiosos.
+	E02_Scene117_Br010_0070	Eu consigo ficar quieto se você conseguir.
+	E02_Scene117_Br010_0090	É arriscado, mas qual é a graça de ser super-heroína se você não puder se arriscar de vez em quando?
+	E02_Scene120_Br010_0010	Mais tarde, o Rex escapole pela janela, e eu caio num sono profundo e sem sonhos.
+	E02_Scene120_Br010_0020	Continua...
+	E12EECFD4A122FC096AC079248E56E32	Não fazia ideia de que o Todd e o William ainda estavam brigando.
+	F6EB8D47425483074E9301B867973866	Dei um rolê na lanchonete com o Rex. O clima esquentou um pouquinho.
+	F8C1E11347D30886628ACB817B334A7F	Encontrei o Rex para tomar café da manhã antes da aula.

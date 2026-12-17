@@ -1,0 +1,865 @@
+ns	key	target
+	0C8A178441810899579557B48A535C26	O Rex revelou que estava interessado em mim... Sorte a dele que eu sentia o mesmo.
+	1922EC424DB92E31E6AFC3BE5BA3500D	Tinha sido um dia longo e exaustivo. O Rex ficou lá em casa para me fazer companhia. Ficar aninhada com meu namorado foi bom.
+	215DDFD94566ECCAB6429D832C3DE0D6	Quando meus pais finalmente descobriram sobre os meus poderes, reagiram exatamente como eu imaginava-- bravos, mandões e (o pior) apavorados.
+	227E5C40461B2739902BF5B79E8DF75D	Tinha sido um dia longo e exaustivo. O Rex ficou lá em casa para me fazer companhia. É bom ter um amigo.
+	2D59EC7247534620882B82AA5980C1D8	Eu podia ter ficado lutando contra o Canhão Matador para sempre se o Robô não tivesse montado a Equipe Jovem.
+	3D7490004D3DC31FC1E0DA80EB323A35	Tinha sido um dia longo e exaustivo. O Rex ficou para me ajudar a relaxar. Ter um namorado tem suas vantagens ;)
+	47044055478A93F876D09DBEC7161770	A Equipe apareceu no final para limpar a bagunça. Amo saber que posso contar com eles. E eles sempre sabem onde achar os melhores lanches.
+	4C27CB75401ADBC4CF0D8891A82E70EF	Meus pais finalmente descobriram sobre os meus poderes. Reagiram exatamente como eu imaginava-- bravos, controladores e (o pior) assustados.
+	612C6347472326389718B49B78BDED25	O Canhão Matador sempre foi um baita idiota.
+	79B58BF84A64462BB252078BEF918C6D	Quando o Rex estava quase soltando o meu segredo, entrei em pânico e transformei a comida na boca dele em lama. Eu... talvez tenha exagerado.
+	8357D21E46B08493F005F8BD8E378928	Teve um rastro verde no céu. Quem quer que fosse, ou o que quer que fosse, é mais interessante que o Canhão Matador. Estou tão cansada de lutar contra esse cara!
+	85BD3172481904DCCDBA8495F688B1B6	Meus pais finalmente descobriram sobre os meus poderes. Ficaram tão bravos. Talvez a gente nunca mais precise falar disso? O Rex diz que eu não quero perdê-los. Talvez eu já tenha perdido.
+	94E6D44941F765CE5B26939632B5EFF8	Quando o Rex começou a exaltar as minhas habilidades, gritei para ele calar a boca antes que entregasse o meu segredo. Meus pais NÃO gostaram nada de eu ter gritado.
+	B4588B404193E5CD15223598F103076A	Dei uma surra no Canhão Matador... mas ele escapou. Acabei me distraindo ao ver aquela mulher verde de novo.
+	B995044847D076352124F0AC276401A0	Às vezes, depois de um dia longo e exaustivo, eu só quero que me deixem em paz.
+	DE9FD6CF49DE36861F42D8B10BC42686	Quando meus pais finalmente descobriram sobre os meus poderes, reagiram exatamente como eu imaginava-- bravos, controladores e (o pior) com medo.
+	E01_MapScreen_Map01010_0020_Description	O Rex quer se encontrar comigo.
+	E01_MapScreen_Map01010_0020_Name	Chez Eatz
+	E01_Scene005_Br010_0010	Verão antes do último ano do ensino médio...
+	E01_Scene005_Br010_0030	Hã?
+	E01_Scene005_Br010_0050	Ah, qual é! Agora não!
+	E01_Scene005_Br010_0070	Tá bom.
+	E01_Scene010_Br010_0010	Canhão Matador.
+	E01_Scene010_Br010_0020	Eve Atômica!
+	E01_Scene010_Br010_0030	Pronta para mais um round com o Canhão?
+	E01_Scene010_Br010_0040	*suspiro* 
+	E01_Scene010_Br010_0050	Você precisa de um hobby novo.
+	E01_Scene010_Br010_0060	Algo que não mande civis para o hospital toda semana.
+	E01_Scene010_Br010_0070	Que tal arteterapia?
+	E01_Scene010_Br010_0080	Cala a boca! O único passatempo de que eu preciso é o Canhão!
+	E01_Scene010_Br020_0050	Mais um dia, mais um vilão classe B.
+	E01_Scene010_Br020_0060	Se eu sou um vilão classe B, <i>você</i> é uma heroína classe B!
+	E01_Scene010_Br020_0070	É, é, ameaça chata, insulto, resposta sem sal...
+	E01_Scene010_Br020_0110	A gente já sabe como isso rola...
+	E01_Scene010_Br020_0120	A gente troca umas piadinhas. Eu voo por aí. Você atira em mim-- e erra!
+	E01_Scene010_Br020_0130	Enquanto você tagarela, eu te derrubo de bunda no chão e te mando pra cadeia!
+	E01_Scene010_Br020_0140	Por que você sequer apareceu?
+	E01_Scene010_Br020_0150	É a coisa certa a fazer.
+	E01_Scene010_Br020_0160	Bah! Você é muito <i>nerd</i>.
+	E01_Scene010_Br020_0170	Beleza então. Vamos pra luta 284.
+	E01_Scene010_Br020_0180	Ou seja lá qual for essa.
+	E01_Scene010_Br020_0190	Já perdi a conta faz tempo.
+	E01_Scene010_Br030_0050	Ah, <i>eba</i>! Mais Canhão.
+	E01_Scene010_Br030_0060	Já pensou em variar um pouco?
+	E01_Scene010_Br030_0070	Um drone, umas granadas de luz, talvez uma espada laser?
+	E01_Scene010_Br030_0080	Pelo menos me dá um desafio.
+	E01_Scene010_Br030_0090	E abandonar o Canhão?! Nunca!
+	E01_Scene010_Br040_0110	Você devia pensar em se aposentar.
+	E01_Scene010_Br040_0120	Você não é mais tão jovem quanto antes. 
+	E01_Scene010_Br040_0130	E eu ainda tô no ensino médio!
+	E01_Scene010_Br050_0110	Vamos acabar logo com isso.
+	E01_Scene010_Br050_0200	O Canhão Matador aciona o laser dele.
+	E01_Scene010_Br050_0210	Ihuuu! Vamos nessa!!
+	E01_Scene010_Br050_0220	Tem um som meio agudo...
+	E01_Scene010_Br050_0230	Isso aí, lá vem ele!
+	E01_Scene010_Br050_0240	E depois um barulho meio engasgado...
+	E01_Scene010_Br050_0250	<i>Cara</i>, quanto tempo isso <i>demora</i>?
+	E01_Scene010_Br050_0260	O Canhão vale a espera!
+	E01_Scene010_Br050_0270	Uuugh!
+	E01_Scene010_Br050_0280	Eu me sinto tão...
+	E01_Scene010_Br050_0290	Distraída.
+	E01_Scene010_Br050_0300	O que foi aquele rastro esverdeado que passou voando?
+	E01_Scene010_Br050_0310	Queria ter ido atrás dele em vez de ter que lidar com o Canhão Matador.
+	E01_Scene010_Br060_0150	Você tentou me derrubar do céu!
+	E01_Scene010_Br060_0160	Vamos acabar logo com isso, perdedor.
+	E01_Scene010_Br070_0150	Não vamos filosofar agora.
+	E01_Scene010_Br070_0160	Agora você tá fazendo sentido.
+	E01_Scene010_Br080_0290	Faminta.
+	E01_Scene010_Br080_0300	Eu provavelmente consigo derrubar ele em uns 3 golpes...
+	E01_Scene010_Br080_0310	E depois ir jantar.
+	E01_Scene010_Br090_0290	Entediada.
+	E01_Scene010_Br090_0300	O heroísmo não devia parecer mais... <i>heroico?</i>
+	E01_Scene010_Br090_0320	A gente já passou por isso tantas vezes...
+	E01_Scene010_Br090_0330	Consigo rever tudo na minha cabeça como se fosse ontem.
+	E01_Scene030_Br010_0010	Grrrraaaagh!
+	E01_Scene030_Br010_0020	Ihuuu!
+	E01_Scene030_Br010_0030	Tchauuu!
+	E01_Scene030_Br010_0040	Idiota.
+	E01_Scene035_Br010_0001	Você ganhou XP suficiente para desbloquear seu primeiro Ponto de Habilidade.
+	E01_Scene035_Br010_0002	Pontos de Habilidade podem ser usados para desbloquear Talentos conversacionais e Habilidades de combate.
+	E01_Scene035_Br010_0003	Abra a tela de personagem da Eve Atômica para investir seu primeiro Ponto.
+	E01_Scene035_Br010_0011	Ouvi passos metálicos atrás de mim.
+	E01_Scene035_Br010_0020	E agora, Canhã--
+	E01_Scene035_Br010_0030	Uma exibição nada mal.
+	E01_Scene035_Br010_0040	Ah. Você não é o Canhão Matador.
+	E01_Scene035_Br010_0050	Mas há margem para melhorias.
+	E01_Scene035_Br010_0060	Quantos idiotas com cérebro de lata como você <i>existem</i>?
+	E01_Scene035_Br010_0070	Peço desculpas. Eu deveria ter me apresentado. 
+	E01_Scene035_Br010_0080	Sou o Robô. Sou um olheiro. Tenho admirado o seu potencial.
+	E01_Scene035_Br010_0090	Você estava me observando?
+	E01_Scene035_Br010_0100	Qual é a desses caras que vivem me observando de longe?
+	E01_Scene035_Br010_0110	Se não é algum vilão, é o governo... 
+	E01_Scene035_Br010_0120	Ou o Brandyworth...
+	E01_Scene035_Br010_0130	Agora você. É sinistro e esquisito. Não gosto disso.
+	E01_Scene035_Br020_0030	Os membros da Equipe Jovem serão revelados assim que a equipe for confirmada.
+	E01_Scene035_Br020_0320	De novo, história bem legal, mas tô atrasada.
+	E01_Scene035_Br020_0330	Entre em contato comigo assim que pensar no assunto.
+	E01_Scene035_Br020_0340	O contato dele apareceu no meu celular: "Robô, Equipe Jovem."
+	E01_Scene035_Br020_0350	Como você fez isso?
+	E01_Scene035_Br020_0360	Mantemos contato.
+	E01_Scene035_Br020_0370	Ele foi até uma moto voadora, subiu e saiu voando.
+	E01_Scene035_Br020_0390	Preciso dar o fora daqui. Meu pai vai pegar no meu pé se eu chegar atrasada.
+	E01_Scene035_Br030_0030	Posso reforçar e multiplicar os seus esforços.
+	E01_Scene035_Br040_0320	Vou pensar no caso.
+	E01_Scene035_Br050_0350	Que tipo de nome é <i>Equipe Jovem?</i>
+	E01_Scene035_Br060_0090	Eu <i>sou</i> mesmo bem impressionante.
+	E01_Scene035_Br060_0100	Então você viu como eu botei o Canhão Matador pra correr?
+	E01_Scene035_Br060_0110	Você sabe que ele tem tipo o dobro, ou talvez o triplo da minha idade, né?
+	E01_Scene035_Br070_0090	Potencial pra <i>quê</i>?
+	E01_Scene035_Br070_0141	Tenho avaliado o seu potencial para um novo empreendimento...
+	E01_Scene035_Br070_0150	Um que permitiria que você usasse seus talentos por completo.
+	E01_Scene035_Br070_0160	Meus talentos já estão completos, valeu.
+	E01_Scene035_Br070_0170	Vou ser breve.
+	E01_Scene035_Br070_0180	Estou reunindo uma equipe de heróis para proteger civis de ameaças, humanas ou de outro tipo.
+	E01_Scene035_Br070_0190	Uma equipe, tipo os Guardiões Globais?
+	E01_Scene035_Br070_0200	Os Guardiões mantêm um nível de colaboração que você talvez aspire alcançar.
+	E01_Scene035_Br070_0210	Se esse é o seu objetivo, entrar para a minha equipe seria uma excelente preparação.
+	E01_Scene035_Br070_0220	O que mais eu ganho com isso?
+	E01_Scene035_Br070_0230	Mentoria. Treinamento.
+	E01_Scene035_Br070_0240	Não seria bom ter reforços?
+	E01_Scene035_Br070_0250	Não é como se isso acontecesse muito.
+	E01_Scene035_Br090_0160	Blá, blá, blá... Legal, mas tô atrasada pro jantar.
+	E01_Scene035_Br100_0160	Estou ouvindo.
+	E01_Scene035_Br100_0170	Obrigado.
+	E01_Scene035_Br110_0160	Se quer me convencer, fala logo na lata.
+	E01_Scene035_Br110_0170	Eu gosto de honestidade e você é um <i>robô</i>. Dá pra gente ficar só nos fatos?
+	E01_Scene035_Br110_0180	. . .
+	E01_Scene035_Br110_0190	Sim, na verdade. Eu agradeceria.
+	E01_Scene035_Br110_0200	Estou reunindo uma equipe, como os Guardiões Globais, e gostaria que você fizesse parte dela.
+	E01_Scene035_Br110_0210	Posso oferecer treinamento, acesso organizado a missões vitais e a colaboração e o apoio de uma equipe coordenada.
+	E01_Scene035_Br110_0320	Eu tô muito atrasada agora.
+	E01_Scene035_Br120_0190	Como assim, <i>de outro tipo</i>?
+	E01_Scene035_Br120_0200	Certamente você consegue imaginar oponentes mais interessantes do que o Canhão Matador?
+	E01_Scene035_Br130_0220	Eu tô me virando bem sozinha.
+	E01_Scene035_Br130_0230	Se deixar o Canhão Matador fugir depois de uma luta é "se virar bem".
+	E01_Scene035_Br140_0220	Isso que era pra ser breve.
+	E01_Scene035_Br140_0230	Serei mais direto, então.
+	E01_Scene035_Br140_0300	Você está ficando descuidada, Eve Atômica. Porque está entediada.
+	E01_Scene035_Br140_0310	Posso oferecer informações melhores. Missões mais interessantes.
+	E01_Scene035_Br140_0320	Quem mais está nessa equipe?
+	E01_Scene035_Br150_0320	Eu jurava que um homem de lata ia oferecer dinheiro vivo.
+	E01_Scene035_Br150_0330	Estou surpreso. Com os seus poderes, você não precisa de dinheiro.
+	E01_Scene035_Br150_0340	Eu ofereço algo mais valioso do que bens materiais.
+	E01_Scene035_Br160_0250	Eu tenho... amigos.
+	E01_Scene035_Br160_0260	Verdade. E eu fiz a mesma proposta para o Rex-Plosão.
+	E01_Scene035_Br160_0270	Ele pareceu bem interessado.
+	E01_Scene035_Br160_0280	Não dá pra saber se ele tá mentindo. Essa cara de robô dele não deixa transparecer nada.
+	E01_Scene035_Br170_0250	A gente só ia atrapalhar o caminho um do outro.
+	E01_Scene035_Br170_0260	Talvez sim, se não tivessem experiência em trabalho em equipe.
+	E01_Scene035_Br170_0270	Mas nós daríamos essa experiência. É uma oportunidade.
+	E01_Scene035_Br170_0280	Ou você pode continuar agindo sozinha e deixando os vilões escaparem.
+	E01_Scene035_Br170_0290	Ele sabe que eu derrotei o cara.
+	E01_Scene035_Br180_0290	Não é como se <i>você</i> estivesse fazendo alguma coisa.
+	E01_Scene035_Br190_0290	Tanto faz. É só o Canhão Matador.
+	E01_Scene040_Br010_0011	Voei direto pra casa para o jantar.
+	E01_Scene040_Br010_0020	Canhão Matador idiota.
+	E01_Scene040_Br010_0030	Ele não podia atacar <i>depois</i> do jantar?
+	E01_Scene040_Br010_0040	Quando cheguei em casa, já era tarde.
+	E01_Scene040_Br010_0050	Estranhamente, dava pra ouvir risadas vindas de dentro de casa.
+	E01_Scene040_Br010_0060	Betsy, você <i>precisa</i> abrir um restaurante!
+	E01_Scene040_Br010_0070	*Risadinha* Vou chamar de <i>Chez Rexy</i>!
+	E01_Scene040_Br010_0071	Foi aí que eu percebi...
+	E01_Scene040_Br010_0072	Ah, não.
+	E01_Scene040_Br010_0073	O Rex (vulgo Rex-Plosão) estava conversando com os meus pais.
+	E01_Scene040_Br010_0074	Isso não é nada bom.
+	E01_Scene040_Br010_0075	O Rex era meu amigo-- talvez mais que um amigo? A gente ainda não tinha se decidido sobre isso... 
+	E01_Scene040_Br010_0076	E ele era um fugitivo.
+	E01_Scene040_Br010_0077	Eu estava escondendo ele no meu quarto...
+	E01_Scene040_Br010_0078	Fazia semanas.
+	E01_Scene040_Br010_0090	Por que o <i>Rex</i> está no jantar? As regras eram claras!
+	E01_Scene040_Br010_0100	"Você pode se esconder lá em casa, mas é só isso-- você fica <i>escondido</i>!"
+	E01_Scene040_Br010_0110	Isso não tá acontecendo.
+	E01_Scene040_Br010_0120	Foi assim que você fisgou o Adam, Betsy? Com a sua comida?
+	E01_Scene040_Br010_0130	Que nada! Eu nem sabia cozinhar naquela época!
+	E01_Scene040_Br010_0140	Minha mãe não sabe cozinhar nem <i>agora</i>!
+	E01_Scene040_Br010_0150	Talvez dê pra passar de fininho por eles.
+	E01_Scene040_Br010_0160	Abri a porta bem devagarinho.
+	E01_Scene040_Br010_0170	As dobradiças rangeram, entregando a minha presença.
+	E01_Scene040_Br020_0020	Olha só quem finalmente resolveu voltar pra casa.
+	E01_Scene040_Br020_0030	Nossa, calma...
+	E01_Scene040_Br020_0040	Eu tava na biblioteca.
+	E01_Scene040_Br020_0050	Você torra as economias da nossa vida reprovando naquela academia e <i>agora</i> vai pra biblioteca?
+	E01_Scene040_Br020_0060	Nem precisa ficar mais inteligente! Ela consegue tipo... <i>ver</i> a química acontecendo...
+	E01_Scene040_Br020_0070	O que ele tá fazendo? Meus pais <i>não</i> sabem dos meus poderes.
+	E01_Scene040_Br020_0080	Pelo menos... eu acho que não sabem.
+	E01_Scene040_Br020_0090	Lancei um olhar de aviso pra ele.
+	E01_Scene040_Br020_0100	Desculpa, Sam. A gente não sabia quando você ia voltar...
+	E01_Scene040_Br020_0110	Já jantamos.
+	E01_Scene040_Br020_0120	Tava uma delícia!
+	E01_Scene040_Br020_0130	*Risadinha*
+	E01_Scene040_Br020_0140	Mas ele acabou comendo tudo, receio. Espero que não se importe.
+	E01_Scene040_Br020_0150	Tudo bem.
+	E01_Scene040_Br020_0160	Ah, mas ainda tem sobremesa!
+	E01_Scene040_Br020_0170	Fiz a receita especial da Montanha de Mousse de Manga Whippy-Chill™ da internet!
+	E01_Scene040_Br020_0180	A última vez que você fez isso foi...
+	E01_Scene040_Br020_0190	. . .
+	E01_Scene040_Br020_0200	Foi quando o meu antigo chefe veio jantar.
+	E01_Scene040_Br020_0210	Você tinha doze anos.
+	E01_Scene040_Br020_0220	Bom, achei que fosse uma ocasião especial...
+	E01_Scene040_Br020_0230	Conhecer o seu namorado e tudo mais, Sam.
+	E01_Scene040_Br030_0020	Minha mãe tirou uma travessa gigante de sobremesa da geladeira.
+	E01_Scene040_Br030_0030	Essa deve ser a famosa <i>Montanha de Mousse de Manga Whippy-Chill™</i>!
+	E01_Scene040_Br030_0040	Da internet!
+	E01_Scene040_Br030_0050	Ela balançou perigosamente.
+	E01_Scene040_Br030_0060	Isso parece <i>incrível</i>.
+	E01_Scene040_Br030_0070	Pedaço grande ou pequeno, Eve?
+	E01_Scene040_Br030_0100	Grande.
+	E01_Scene040_Br030_0130	Ela serviu uma porção enorme num pratinho de vidro minúsculo.
+	E01_Scene040_Br030_0140	Vou guardar um pedaço pra cada um de vocês pra mais tarde também.
+	E01_Scene040_Br030_0150	Comemos em silêncio por alguns segundos.
+	E01_Scene040_Br030_0160	...Ou quase silêncio.
+	E01_Scene040_Br030_0170	Humm! Tô no paraíso!
+	E01_Scene040_Br030_0180	Betsy, isso tá maravilhoso!
+	E01_Scene040_Br030_0190	*suspiro*
+	E01_Scene040_Br030_0200	Não é agradável estarmos assim?
+	E01_Scene040_Br030_0210	A manga tá bem... pegajosa.
+	E01_Scene040_Br030_0220	Eu mexi por um tempão!
+	E01_Scene040_Br030_0240	Hummm!
+	E01_Scene040_Br030_0250	Seja o que for, pra mim tá ótimo.
+	E01_Scene040_Br030_0260	Você é muito gentil. Acho que nunca recebemos um amigo da Sam para jantar!
+	E01_Scene040_Br030_0270	Finalmente temos prova de que você não é totalmente antissocial, Samantha.
+	E01_Scene040_Br030_0280	O que foi que aconteceu com aquela tal de Val?
+	E01_Scene040_Br030_0290	Não posso exatamente contar pra eles que ela saiu correndo quando viu o que os meus poderes faziam...
+	E01_Scene040_Br030_0300	Ela anda ocupada.
+	E01_Scene040_Br030_0310	Você precisa se esforçar mais pra manter suas amizades.
+	E01_Scene040_Br030_0320	Acho que concordamos que a Eve anda com uma companhia <i>muito</i> mais legal hoje em dia.
+	E01_Scene040_Br030_0330	Bom, nisso você tem razão.
+	E01_Scene040_Br030_0340	E é bom saber que a Sam tem um <i>rapaz</i> cuidando dela.
+	E01_Scene040_Br030_0350	Que nojo.
+	E01_Scene040_Br040_0030	A Eve não precisa da <i>minha</i> proteção!
+	E01_Scene040_Br040_0040	Não me diga que você também é um desses feministas lacradores.
+	E01_Scene040_Br040_0050	Não, é só... vocês já viram o que ela consegue fazer? É tipo--
+	E01_Scene040_Br040_0060	Ah, não.
+	E01_Scene040_Br040_0070	Isso não pode estar acontecendo. 
+	E01_Scene040_Br040_0080	Não, não.
+	E01_Scene040_Br040_0090	Não, não, não, não, não.
+	E01_Scene040_Br040_0100	Meus pais não vão descobrir sobre os meus poderes desse jeito.
+	E01_Scene040_Br040_0110	Ela é tão forte--
+	E01_Scene040_Br040_0120	Rex--
+	E01_Scene040_Br040_0130	E rápida--
+	E01_Scene040_Br040_0140	Rápida?
+	E01_Scene040_Br040_0150	Mas ela nem gosta de esportes.
+	E01_Scene040_Br040_0160	Rex!
+	E01_Scene040_Br040_0170	E ela consegue só... <i>se concentrar</i> e tipo--
+	E01_Scene040_Br040_0180	Preciso fazer alguma coisa.
+	E01_Scene040_Br040_0190	Rex, <i>cala a boca</i>!
+	E01_Scene040_Br040_0200	Samantha Eve Wilkins!
+	E01_Scene040_Br040_0210	Você não pode falar assim com o Rex!
+	E01_Scene040_Br040_0220	É bom medir essas palavras, mocinha.
+	E01_Scene040_Br040_0230	Não acredito que criamos uma garota tão grossa e va--
+	E01_Scene040_Br040_0240	Rex pigarreou bem alto.
+	E01_Scene040_Br040_0350	*tosse*
+	E01_Scene040_Br040_0360	Eu só queria dizer--
+	E01_Scene040_Br040_0370	Obrigado por uma refeição maravilhosa, Betsy.
+	E01_Scene040_Br040_0380	E Adam.
+	E01_Scene040_Br040_0390	Eve, posso falar com você no seu quarto um minutinho?
+	E01_Scene040_Br040_0400	Espera um pouco! Onde é que vocês pensam que vão--
+	E01_Scene040_Br040_0410	Vem. Vamos.
+	E01_Scene040_Br040_0420	Por favor.
+	E01_Scene040_Br050_0040	Eu estava no shopping.
+	E01_Scene040_Br050_0050	Fazendo compras? Com que dinheiro?
+	E01_Scene040_Br050_0060	Nem é como se ela precisasse <i>comprar</i> roupa...
+	E01_Scene040_Br060_0040	Só saí pra dar uma volta.
+	E01_Scene040_Br060_0050	A essa hora? É perigoso.
+	E01_Scene040_Br060_0060	Ha! Aham, sei.
+	E01_Scene040_Br070_0100	Pequeno.
+	E01_Scene040_Br080_0100	Tô bem assim.
+	E01_Scene040_Br080_0110	Até hoje ainda sinto o gosto de manga artificial com rum.
+	E01_Scene040_Br080_0120	Ah, não posso deixar você de prato vazio enquanto todo mundo come!
+	E01_Scene040_Br090_0110	Meu pai vai me matar.
+	E01_Scene040_Br100_0110	Isso acaba agora.
+	E01_Scene040_Br100_0160	Escancarei a porta.
+	E01_Scene040_Br110_0150	Hora de encarar o que quer que esteja rolando lá dentro.
+	E01_Scene040_Br120_0150	Que bom que você pôde vir, Rex!
+	E01_Scene040_Br120_0160	Talvez se eu só agir normal, fique tudo bem.
+	E01_Scene040_Br120_0170	Então você achou o lugar direitinho?
+	E01_Scene040_Br120_0180	Desejei com todas as forças que ele só entrasse no jogo.
+	E01_Scene040_Br120_0190	Poder criar matéria é legal, mas agora poderes de controle mental seriam melhores.
+	E01_Scene040_Br120_0200	É, pois é. Eu praticamente moro aqui, lembra?
+	E01_Scene040_Br120_0210	O quê?!
+	E01_Scene040_Br120_0220	É modo de dizer, Adam.
+	E01_Scene040_Br130_0150	Por que você tá aqui, Rex?
+	E01_Scene040_Br130_0160	Samantha!
+	E01_Scene040_Br130_0170	É assim que você fala com o seu namorado?!
+	E01_Scene040_Br130_0180	Bom, tecnicamente a gente ainda não--
+	E01_Scene040_Br130_0190	E nunca vamos.
+	E01_Scene040_Br130_0200	Ai. Justo. Eve, olha...
+	E01_Scene040_Br130_0240	Não foi minha intenção me convidar pra entrar.
+	E01_Scene040_Br130_0250	Eu estava esperando por você e...
+	E01_Scene040_Br130_0260	Encontrei ele batendo na sua janela lá atrás!
+	E01_Scene040_Br130_0270	Ele estava esmagando a minha roseira.
+	E01_Scene040_Br130_0280	Sua mãe é muito legal! Ela me convidou pra jantar!
+	E01_Scene040_Br130_0290	Sério mesmo, Sam! Você disse pra ele que não podia tocar a campainha?
+	E01_Scene040_Br130_0300	Sinto muito mesmo pelas rosas, Betsy.
+	E01_Scene040_Br130_0310	Ah, tudo bem, Rexy. Quem quer sobremesa?
+	E01_Scene040_Br130_0320	A mão do Rex subiu na hora.
+	E01_Scene040_Br140_0190	E nem vamos agora.
+	E01_Scene040_Br140_0200	É. Isso seria bem estranho.
+	E01_Scene040_Br140_0210	É melhor você acertar logo essa história, Samantha.
+	E01_Scene040_Br140_0220	Não criei nenhuma provocadora!
+	E01_Scene040_Br140_0230	Ããã... olha, Eve...
+	E01_Scene040_Br150_0190	Você ainda não respondeu à minha pergunta.
+	E01_Scene040_Br150_0200	É. Só um mal-entendido...
+	E01_Scene040_Br160_0190	Mãe, Pai, preciso contar uma coisa pra vocês.
+	E01_Scene040_Br160_0200	Se eles vão ouvir isso de alguém, que seja de mim.
+	E01_Scene040_Br160_0210	Mãe, Pai, eu tenho superpoderes.
+	E01_Scene040_Br160_0220	Ha! E <i>eu</i> sou a Mulher-Marcial.
+	E01_Scene040_Br160_0230	Eu simplesmente não entendo o seu senso de humor, querida.
+	E01_Scene040_Br160_0240	Não, tipo sério mesmo, eu sou a Eve Atômica.
+	E01_Scene040_Br160_0250	Eu consigo manipular as coisas em nível subatômico.
+	E01_Scene040_Br160_0260	Eu voo manipulando a densidade do ar.
+	E01_Scene040_Br160_0270	Eu fui um experimento do governo.
+	E01_Scene040_Br160_0280	Rex ficou me encarando de olhos arregalados.
+	E01_Scene040_Br160_0290	Ãh...
+	E01_Scene040_Br160_0300	Que diabos você tá falando, Samantha?
+	E01_Scene040_Br160_0310	Você não anda usando <i>drogas</i>, anda?
+	E01_Scene040_Br160_0320	A Eve tem um ótimo senso de humor.
+	E01_Scene040_Br160_0330	Piada interna, né?
+	E01_Scene040_Br160_0340	. . .
+	E01_Scene040_Br170_0190	Vou usar os meus poderes pra calar ele.
+	E01_Scene040_Br170_0200	Concentrei toda a minha energia na boca do Rex.
+	E01_Scene040_Br170_0210	Imaginei a composteira abandonada lá do quintal.
+	E01_Scene040_Br170_0220	A mousse que ele estava comendo virou lama na hora.
+	E01_Scene040_Br170_0230	URRCHK!
+	E01_Scene040_Br170_0240	*arqueja!*
+	E01_Scene040_Br170_0250	Minha mãe começou a gritar.
+	E01_Scene040_Br170_0260	<i>Que porra é essa?!?!</i>
+	E01_Scene040_Br170_0270	Ele tá engasgando!!!
+	E01_Scene040_Br170_0280	Adam, ajuda ele! Faz a manobra de Heimlich!!
+	E01_Scene040_Br170_0290	Eu não sei a maldita manobra de Heimlich!!!
+	E01_Scene040_Br170_0300	*Tosse* T-Tá tranquilo! Só preciso de um segundo...
+	E01_Scene040_Br170_0310	Sam. Eu vi você.
+	E01_Scene040_Br170_0320	Samantha, o que foi que você fez?! É bom explicar o que tá acontecendo <i>agora mesmo</i>!
+	E01_Scene040_Br170_0330	Rex se recuperou.
+	E01_Scene040_Br170_0340	Quer saber? Tô bem.
+	E01_Scene040_Br170_0350	Só desceu um pouco de coco pro lugar errado.
+	E01_Scene040_Br170_0360	Mas--
+	E01_Scene040_Br180_0210	O chantilly ficou bem alto.
+	E01_Scene040_Br180_0221	Lembro de quando os adolescentes usavam isso no cabelo.
+	E01_Scene040_Br190_0210	O que <i>é</i> essa coisa crocante?
+	E01_Scene040_Br190_0220	Veio do pacotinho marrom!
+	E01_Scene040_Br200_0210	Eu tô sentindo gosto de alho?
+	E01_Scene040_Br200_0220	Samantha, não seja grossa com a sua mãe!
+	E01_Scene040_Br200_0230	Talvez eu tenha trocado os pós.
+	E01_Scene040_Br210_0300	A gente brigou.
+	E01_Scene040_Br220_0300	Ela era chata.
+	E01_Scene040_Br230_0420	Tá bom.
+	E01_Scene040_Br240_0420	Depois de você.
+	E01_Scene040_Br250_0350	Mãe, não.
+	E01_Scene050_Br010_0030	Fomos para o meu quarto.
+	E01_Scene050_Br010_0040	Fechei a porta e respirei fundo.
+	E01_Scene050_Br010_0050	Eve, o que aconteceu lá atrás?
+	E01_Scene050_Br010_0060	Por que você mandou eu calar a boca?
+	E01_Scene050_Br010_0070	O que você achou que eu ia dizer?
+	E01_Scene050_Br020_0030	Tecnicamente, eu <i>tinha</i> mesmo que me encontrar com você.
+	E01_Scene050_Br020_0040	Você devia ficar dentro do meu quarto!
+	E01_Scene050_Br020_0090	Eu não sabia que a Betsy estaria mexendo no jardim tão tarde, senão teria tido mais cuidado entrando escondido.
+	E01_Scene050_Br020_0100	Então ela te pegou entrando pela janela e simplesmente... te convidou pra jantar?
+	E01_Scene050_Br020_0110	Não. Primeiro ela ameaçou me botar pra correr com um aparador de cerca viva.
+	E01_Scene050_Br020_0120	Aí eu expliquei quem eu era, e ela nunca tinha ouvido falar de mim.
+	E01_Scene050_Br020_0130	Tenho que admitir que fiquei meio confuso, Eve.
+	E01_Scene050_Br020_0140	Por que você nunca falou de mim pra eles?
+	E01_Scene050_Br020_0150	Você tá... com vergonha?
+	E01_Scene050_Br020_0160	Não!
+	E01_Scene050_Br020_0240	Eu só não tenho essa relação, hã... tranquila com os meus pais que você parece ter.
+	E01_Scene050_Br020_0250	Eles agem diferente com você. Além do mais...
+	E01_Scene050_Br030_0030	Ãh...
+	E01_Scene050_Br030_0040	A pergunta me pegou desprevenida.
+	E01_Scene050_Br030_0050	Óbvio, não é como se eu tivesse deixado esse cara escondido no meu quarto por semanas sem pensar nisso, mas...
+	E01_Scene050_Br030_0060	Tudo tem sido tão casual.
+	E01_Scene050_Br030_0070	Com certeza eu acho ele gato.
+	E01_Scene050_Br030_0080	Sei que ele tá a fim de <i>mim</i>.
+	E01_Scene050_Br030_0090	A gente tentou ficar e foi estranho.
+	E01_Scene050_Br030_0120	Ele piscou pra mim.
+	E01_Scene050_Br030_0130	Você tá na corda bamba.
+	E01_Scene050_Br030_0140	É, tá bom, eu entendi.
+	E01_Scene050_Br030_0150	Eu invadi mesmo o seu espaço hoje à noite.
+	E01_Scene050_Br030_0160	Desculpa.
+	E01_Scene050_Br030_0170	Eu sei que sou meio bruto, mas eu me importo com você, Eve.
+	E01_Scene050_Br030_0180	E eu agradeço por tudo o que você fez por mim.
+	E01_Scene050_Br030_0200	O que eu quero que você entenda é que eu <i>gosto</i> de você.
+	E01_Scene050_Br030_0210	Eu também gosto de você.
+	E01_Scene050_Br040_0030	Tudo bem aí dentro?
+	E01_Scene050_Br040_0040	A gente se separou.
+	E01_Scene050_Br040_0050	*Risadinha*
+	E01_Scene050_Br040_0070	Parece que vocês dois fizeram as pazes...
+	E01_Scene050_Br040_0080	Só uma briguinha de namorados.
+	E01_Scene050_Br040_0130	Eu <i>sabia</i> que vocês estavam juntos!
+	E01_Scene050_Br040_0140	Já pode me considerar seu futuro genro!
+	E01_Scene050_Br040_0150	Finalmente, alguma boa notícia.
+	E01_Scene050_Br040_0160	Pai, eu não preciso de um cara...
+	E01_Scene050_Br040_0170	...pra cuidar de mim.
+	E01_Scene050_Br040_0180	Não quero ouvir isso, Samantha.
+	E01_Scene050_Br040_0190	Você sabe que o seu pai te ama, Sam. Ele só quer você segura.
+	E01_Scene050_Br040_0200	Não sei por que você perdeu a cabeça daquele jeito antes--
+	E01_Scene050_Br040_0210	Mandando o Rexy calar a boca!
+	E01_Scene050_Br050_0030	Então... <i>eu</i> ainda tô bem aqui, neste quarto.
+	E01_Scene050_Br050_0040	Desculpa.
+	E01_Scene050_Br050_0050	Isso foi constrangedor.
+	E01_Scene050_Br050_0060	Você tá bem?
+	E01_Scene050_Br050_0070	Tô.
+	E01_Scene050_Br050_0100	A pior parte já passou, né?
+	E01_Scene050_Br050_0110	Vivi quase a vida inteira com medo de eles descobrirem...
+	E01_Scene050_Br050_0120	E agora eles sabem.
+	E01_Scene050_Br050_0130	Você sabe que eu não me importo de continuar dando as caras por aqui pra ajudar com os seus pais, né?
+	E01_Scene050_Br050_0140	Eu agradeço.
+	E01_Scene050_Br050_0150	O que tirar o foco de cima de mim já ajuda.
+	E01_Scene050_Br050_0170	Talvez existam outras coisas que possam ajudar.
+	E01_Scene050_Br050_0180	Você disse que conversou com o Robô.
+	E01_Scene050_Br050_0200	O que você achou daquela ideia toda dele da Equipe Jovem?
+	E01_Scene050_Br050_0210	Eu gosto da minha independência.
+	E01_Scene050_Br050_0220	Eu sei, mas...
+	E01_Scene050_Br050_0230	A gente sempre arrebenta quando luta junto.
+	E01_Scene050_Br060_0040	O Canhão Matador me fez atrasar.
+	E01_Scene050_Br060_0060	Não muda o fato de que a gente tinha combinado.
+	E01_Scene050_Br060_0070	E eu não saí por aí planejando conhecer os seus pais!
+	E01_Scene050_Br070_0040	Um robô esquisito me fez atrasar.
+	E01_Scene050_Br070_0050	Ah, é? Também conheci esse cara.
+	E01_Scene050_Br080_0040	Desculpa.
+	E01_Scene050_Br080_0080	Eu tava tentando entrar pela sua janela como sempre.
+	E01_Scene050_Br090_0040	Tá tudo bem, Mãe.
+	E01_Scene050_Br090_0050	Tá sempre tudo bem, Betsy.
+	E01_Scene050_Br100_0050	Aquilo foi intenso.
+	E01_Scene050_Br110_0050	Aquilo foi desnecessário.
+	E01_Scene050_Br120_0050	Aquilo já tava passando da hora.
+	E01_Scene050_Br130_0060	Por que você soltou tudo aquilo de uma vez?
+	E01_Scene050_Br130_0100	Achei que você ia contar pra eles sobre os meus poderes!
+	E01_Scene050_Br130_0110	Eu não queria que eles ouvissem isso de você!
+	E01_Scene050_Br130_0120	E você meio que surtou.
+	E01_Scene050_Br130_0130	Acho que foi um pouco dramático mesmo.
+	E01_Scene050_Br130_0140	Meus pais simplesmente me deixam com os nervos à flor da pele!
+	E01_Scene050_Br130_0150	Você sabe como é.
+	E01_Scene050_Br130_0160	Na verdade, não. Os meus me venderam. Lembra?
+	E01_Scene050_Br130_0170	É, eu sei. Tenho sorte. Podia ser pior.
+	E01_Scene050_Br130_0180	Eles são tão... argh!
+	E01_Scene050_Br130_0190	Acho que sim?
+	E01_Scene050_Br130_0240	O que eu realmente não entendo, Eve, é...
+	E01_Scene050_Br130_0250	<i>Como eles ainda não sabem???</i>
+	E01_Scene050_Br130_0260	Eu te disse que eles não sabiam!
+	E01_Scene050_Br130_0270	É, mas achei que isso só valia pra <i>algumas</i> coisas.
+	E01_Scene050_Br130_0280	Tipo você não contar que sai por aí pra dar uma surra no Canhão Matador.
+	E01_Scene050_Br130_0290	Isso é óbvio. Eu não ia puxar esse assunto.
+	E01_Scene050_Br130_0300	Mas <i>nada</i>? Seus poderes fazem parte de você. Como você mantém isso em segredo--
+	E01_Scene050_Br130_0310	Eu não conto nada pra eles.
+	E01_Scene050_Br130_0320	Olha. Só pra você saber, eu não fiz de propósito.
+	E01_Scene050_Br130_0330	. . .
+	E01_Scene050_Br130_0340	Tudo bem?
+	E01_Scene050_Br130_0350	Você nem devia estar aqui hoje à noite!
+	E01_Scene050_Br140_0060	Por que você encheu minha boca de lama?
+	E01_Scene050_Br140_0070	Eu precisava que você ficasse quieto.
+	E01_Scene050_Br150_0070	Foi a primeira coisa que pensei.
+	E01_Scene050_Br150_0080	Eu tinha que agir rápido.
+	E01_Scene050_Br160_0070	O que você teria escolhido?
+	E01_Scene050_Br160_0080	Eu tava muito bem com o que já tava comendo!
+	E01_Scene050_Br160_0090	Por que você teve que mudar pra <i>qualquer coisa</i>?
+	E01_Scene050_Br170_0070	Não me culpe pela comida da minha mãe.
+	E01_Scene050_Br170_0080	Ha ha. Muito engraçado. Eu sei que foi você.
+	E01_Scene050_Br170_0090	A sobremesa era de manga. A lama tem mais um gostinho de banana no final.
+	E01_Scene050_Br180_0070	Não sei se tô a fim dele.
+	E01_Scene050_Br190_0070	Não quero namorar com ele.
+	E01_Scene050_Br200_0070	Parece que o Rex se recuperou...
+	E01_Scene050_Br200_0080	De quê? Da alta gastronomia?
+	E01_Scene050_Br200_0090	Que perfeito cavalheiro.
+	E01_Scene050_Br200_0100	Só tô falando a verdade.
+	E01_Scene050_Br200_0110	A mãe da minha namorada é uma ótima cozinheira!
+	E01_Scene050_Br210_0070	Parece que você ajudou a Eve a se acalmar...
+	E01_Scene050_Br210_0080	. . .
+	E01_Scene050_Br210_0090	A Eve não precisa de ajuda pra se acalmar!
+	E01_Scene050_Br210_0100	Os sentimentos dela são poderosos e válidos.
+	E01_Scene050_Br210_0110	Essa é uma perspectiva... bem moderna.
+	E01_Scene050_Br210_0120	Que foi? Só acho minha namorada uma gata quando fica brava.
+	E01_Scene050_Br220_0070	Vou ficar.
+	E01_Scene050_Br230_0070	Não.
+	E01_Scene050_Br230_0080	Sempre vai me incomodar eles não me entenderem. Mas...
+	E01_Scene050_Br240_0070	Me dá um abraço?
+	E01_Scene050_Br240_0080	Claro.
+	E01_Scene050_Br240_0090	Ele me apertou forte.
+	E01_Scene050_Br250_0080	Bons amigos não conseguem ficar brigados por muito tempo.
+	E01_Scene050_Br250_0130	Vocês não são <i>mesmo</i> um casal?
+	E01_Scene050_Br250_0140	Não, mas isso não quer dizer que a gente não possa ser <i>amigos,</i> Betsy.
+	E01_Scene050_Br250_0150	Não se preocupe, rapaz. Um dia minha filha ainda toma juízo.
+	E01_Scene050_Br260_0120	Então você contou <i>tudo</i> pra eles?
+	E01_Scene050_Br270_0120	Então você <i>mostrou pra eles</i>?
+	E01_Scene050_Br280_0090	A gente funciona melhor como amigos.
+	E01_Scene050_Br290_0090	A gente já ficou algumas vezes.
+	E01_Scene050_Br290_0100	A gente tinha... uma boa química.
+	E01_Scene050_Br300_0090	A gente sempre ficou só na amizade.
+	E01_Scene050_Br300_0100	Ele é um amigo surpreendentemente bom.
+	E01_Scene050_Br300_0110	Na maior parte do tempo.
+	E01_Scene050_Br310_0130	Você não surtaria?
+	E01_Scene050_Br310_0140	Você sabe que eu não posso responder essa pergunta.
+	E01_Scene050_Br310_0150	Meus pais me <i>venderam</i>.
+	E01_Scene050_Br310_0160	Se eu sequer <i>visse</i> eles de novo, eu faria bem mais do que surtar...
+	E01_Scene050_Br310_0170	Eu provavelmente deixaria muita coisa pegando fogo.
+	E01_Scene050_Br310_0180	Então você meio que entende.
+	E01_Scene050_Br320_0130	E eles não acreditaram em mim.
+	E01_Scene050_Br320_0140	Eles não <i>quiseram</i> acreditar.
+	E01_Scene050_Br320_0150	Não é a mesma coisa?
+	E01_Scene050_Br320_0160	Mmm... não? Talvez?
+	E01_Scene050_Br320_0180	Eles provavelmente queriam que tudo <i>fosse</i> normal.
+	E01_Scene050_Br320_0190	Por que os pais são assim?
+	E01_Scene050_Br320_0200	Não sei. Os meus me venderam. Por dinheiro.
+	E01_Scene050_Br320_0210	Tem algum dinheiro nisso?
+	E01_Scene050_Br320_0220	Não?
+	E01_Scene050_Br320_0230	Então eu não tenho as respostas.
+	E01_Scene050_Br330_0130	Acho que eles não viram.
+	E01_Scene050_Br330_0140	Viram, sim.
+	E01_Scene050_Br330_0150	Sua mãe ficou toda: <i>"Eu vi o que você feeeez."</i>
+	E01_Scene050_Br330_0160	Aff.
+	E01_Scene050_Br330_0170	Mas aí eles agiram como se tudo estivesse... mais ou menos... normal.
+	E01_Scene050_Br340_0130	Você não vai se safar dessa conversa com uma piscadinha.
+	E01_Scene050_Br340_0140	Não sou a minha mãe. Você não vai me enrolar com esse charme pra eu esquecer do que a gente tava falando.
+	E01_Scene050_Br340_0150	Mas aposto que tem algumas outras coisas que eu posso fazer.
+	E01_Scene050_Br350_0130	Você sabe que eu gosto de você.
+	E01_Scene050_Br350_0140	Eu também gosto de você.
+	E01_Scene050_Br350_0220	Sinto que talvez a gente esteja brigando mais do que precisa.
+	E01_Scene050_Br350_0230	Será que a gente podia tipo... <i>namorar</i> em vez disso?
+	E01_Scene050_Br350_0240	Tipo, pra valer. Sem esse lance de segredo?
+	E01_Scene050_Br360_0130	Você é meu amigo.
+	E01_Scene050_Br360_0220	Recado entendido, alto e claro.
+	E01_Scene050_Br360_0230	De agora em diante, só negócios.
+	E01_Scene050_Br360_0240	Negócios de <i>amizade</i>. Eu sempre vou estar aqui por você.
+	E01_Scene050_Br360_0320	Alguém bateu na minha porta.
+	E01_Scene050_Br370_0110	A mãe da minha melhor amiga é uma ótima cozinheira!
+	E01_Scene050_Br380_0120	Se tem uma coisa que eu sei sobre a minha melhor amiga, é que ela fica ainda mais brava quando mandam ela se acalmar.
+	E01_Scene050_Br390_0140	Isso é tão irritante.
+	E01_Scene050_Br390_0150	Eles são <i>meus</i> pais. Como me ajuda eles gostarem mais de <i>você</i>?
+	E01_Scene050_Br390_0160	Vou tentar pegar mais leve.
+	E01_Scene050_Br400_0160	Às vezes, sim.
+	E01_Scene050_Br400_0170	Ai!
+	E01_Scene050_Br400_0180	O que você quer que eu diga, Rex?
+	E01_Scene050_Br400_0190	Você fica secando toda mulher que passa na rua--
+	E01_Scene050_Br400_0200	Não!
+	E01_Scene050_Br400_0210	Só as gatas.
+	E01_Scene050_Br400_0220	Você tem um temperamento que é <i>literalmente</i> explosivo.
+	E01_Scene050_Br400_0230	E ainda quer que eu coloque meus pais nessa mistura?
+	E01_Scene050_Br410_0160	Eu não conto <i>nada</i> pra eles.
+	E01_Scene050_Br410_0260	Se eles descobrem que eu gosto de alguma coisa, se metem demais ou tiram de mim.
+	E01_Scene050_Br410_0270	Então você tá dizendo que gosta de mim?
+	E01_Scene050_Br420_0160	Eu não tô acostumada a ter amigos.
+	E01_Scene050_Br420_0170	Eu não sabia como eles iam reagir.
+	E01_Scene050_Br430_0160	De novo, eu não conto coisas pra eles!
+	E01_Scene050_Br430_0170	Quando eu disse que não conto coisas pra eles, quis dizer que não conto <i>nada.</i>
+	E01_Scene050_Br440_0170	A gente estava tendo uma conversa séria.
+	E01_Scene050_Br440_0180	É importante que a gente se entenda.
+	E01_Scene050_Br440_0190	Com certeza. Eu concordo!
+	E01_Scene050_Br450_0170	...pra me manter na linha.
+	E01_Scene050_Br460_0170	...só porque você manda.
+	E01_Scene050_Br470_0170	Ele é gato mesmo.
+	E01_Scene050_Br470_0180	Se concentra, Eve.
+	E01_Scene050_Br470_0190	Não sei o que você acha disso, mas...
+	E01_Scene050_Br480_0170	Eu meio que gosto dele mesmo.
+	E01_Scene050_Br490_0170	Somos só amigos e ponto final.
+	E01_Scene050_Br500_0260	É, tá bom.
+	E01_Scene050_Br500_0270	Excelente. Você tem ótimo gosto pra namorados.
+	E01_Scene050_Br500_0280	Quer dar uns amassos?
+	E01_Scene050_Br500_0290	Com certeza.
+	E01_Scene050_Br500_0310	Isso foi bom...
+	E01_Scene050_Br500_0320	Mesmo com a boca dele tendo um gostinho de lama.
+	E01_Scene050_Br510_0180	Eu conheci esse cara, o Robô.
+	E01_Scene050_Br510_0190	É, eu também conheci ele. Foi por isso que me atrasei hoje.
+	E01_Scene050_Br520_0260	Não. Vamos continuar amigos.
+	E01_Scene050_Br520_0270	*Suspiro.*
+	E01_Scene050_Br520_0280	Tudo bem.
+	E01_Scene050_Br520_0290	Eu tentei a sorte. Amigos.
+	E01_Scene050_Br520_0300	E só pra você saber, eu valorizo muito tudo que você fez por mim.
+	E01_Scene050_Br530_0200	Não sei que baboseira toda sobre poderes foi aquela mais cedo.
+	E01_Scene050_Br530_0220	Me parece que você anda guardando segredos há tempo demais.
+	E01_Scene050_Br530_0230	Você briga com todos os seus amigos. Foi reprovada naquela escola que devia te ajudar.
+	E01_Scene050_Br530_0240	Todos os presentes que te damos somem e viram...
+	E01_Scene050_Br530_0250	Shortinhos rosa! Onde é que você arruma todas essas roupas???
+	E01_Scene050_Br530_0260	A janela do seu quarto tem mais movimento do que a zona do meretrício.
+	E01_Scene050_Br530_0270	Adam, não tire conclusões precipitadas...
+	E01_Scene050_Br530_0280	Certo! Que <i>diabos</i> você está escondendo da gente, Samantha?!
+	E01_Scene050_Br530_0300	Vocês literalmente viram o que eu estava escondendo.
+	E01_Scene050_Br540_0200	Eu não sei como você fez antes, mas você <i>colocou</i> aquela lama na boca dele.
+	E01_Scene050_Br540_0210	O seu olhar era assustador!
+	E01_Scene050_Br560_0200	O que eu quero que você entenda é que você é a minha melhor amiga.
+	E01_Scene050_Br560_0210	Eu me importo com você, e nunca faria nada pra te machucar.
+	E01_Scene050_Br560_0220	De propósito.
+	E01_Scene050_Br560_0230	Você também é meu melhor amigo.
+	E01_Scene050_Br560_0240	Ufa.
+	E01_Scene050_Br560_0250	Posso ganhar um abraço?
+	E01_Scene050_Br560_0260	Talvez depois.
+	E01_Scene050_Br570_0210	Se você estivesse lá, podia ser legal.
+	E01_Scene050_Br570_0220	É, ia ser incrível.
+	E01_Scene050_Br580_0210	Talvez tirasse meus pais do meu pé.
+	E01_Scene050_Br580_0240	Você podia falar pro seu pai que é pra sua proteção.
+	E01_Scene050_Br580_0250	Ele não precisa saber que <i>eles</i> é que precisam de <i>você</i>.
+	E01_Scene050_Br580_0260	Olha só você, fazendo tanto sentido.
+	E01_Scene050_Br580_0270	Soltei um suspiro fundo. Me senti muito melhor sabendo que tinha opções.
+	E01_Scene050_Br580_0280	E aí, você tá cansada ou...
+	E01_Scene050_Br580_0290	Não tô cansada demais pra dar uns amassos.
+	E01_Scene050_Br580_0300	Nos enroscamos na cama.
+	E01_Scene050_Br590_0210	Acho que somos melhores como amigos.
+	E01_Scene050_Br600_0290	Agora não.
+	E01_Scene050_Br600_0300	Certo. Pais no quarto ao lado. Provavelmente é uma boa ideia.
+	E01_Scene050_Br600_0310	É por isso que você é a inteligente aqui.
+	E01_Scene050_Br610_0290	Que tal um abraço?
+	E01_Scene050_Br610_0300	Você nunca precisa pedir.
+	E01_Scene050_Br610_0310	Ele me envolveu nos braços.
+	E01_Scene050_Br620_0230	Você também significa muito pra mim.
+	E01_Scene050_Br630_0230	Eu gosto de você, Rex. Somos amigos.
+	E01_Scene050_Br640_0280	Não sei você, mas eu tô cansado.
+	E01_Scene050_Br640_0290	Exausta.
+	E01_Scene050_Br640_0300	Quer que eu vá?
+	E01_Scene050_Br640_0310	Fica e me faz companhia?
+	E01_Scene050_Br640_0320	Claro.
+	E01_Scene050_Br640_0330	Nos encolhemos em pontas opostas da minha cama e caímos no sono.
+	E01_Scene050_Br650_0260	Claro.
+	E01_Scene050_Br660_0290	Exausta.
+	E01_Scene050_Br660_0300	Ele me envolveu nos braços, e nós fomos dormir.
+	E01_Scene050_Br670_0310	Não cabe a vocês julgar.
+	E01_Scene050_Br680_0310	Da próxima vez, sigam a minha deixa.
+	E01_Scene050_Br690_0300	Eu contei exatamente o que estava acontecendo.
+	E01_Scene050_Br690_0320	Vocês não conseguem enxergar o que está bem na frente de vocês!
+	E01_Scene050_Br700_0310	Vocês não me escutaram.
+	E01_Scene050_Br720_0300	Eu queria poder conversar com vocês. Eu tentei.
+	E01_Scene050_Br730_0310	Acho que preciso ficar sozinha.
+	E01_Scene050_Br730_0320	Ele saiu de fininho pela minha janela, e eu fui dormir.
+	E01_Scene050_Br740_0310	Eu fiz bem na frente de vocês e vocês tentaram desviar o olhar!
+	E01_Scene050_Br750_0340	Vocês <i>nunca</i> escutam!
+	E01_Scene050_Br750_0350	Meu pai olhou pra mim como se eu tivesse dado um tapa nele.
+	E01_Scene050_Br750_0360	Então fala.
+	E01_Scene050_Br750_0370	Bom...
+	E01_Scene050_Br750_0380	Fui relembrando com eles tanto da minha infância quanto achei que eles aguentariam.
+	E01_Scene050_Br750_0390	Observei o rosto deles enquanto as peças do quebra-cabeça se encaixavam.
+	E01_Scene050_Br750_0400	Todos aqueles anos de saladas que viravam bife e joias transformadas em brinquedos.
+	E01_Scene050_Br750_0410	As brincadeiras de esconde-esconde que duravam demais porque eu voava pra outro bairro e acabava dormindo.
+	E01_Scene050_Br750_0420	Todos os gatinhos, cachorrinhos, passarinhos machucados e esquilos que apareciam na nossa cozinha depois que eu os resgatava das árvores.
+	E01_Scene050_Br750_0430	Aquela sensação persistente de que, <i>talvez</i>, quando o bebê que eles perderam <i>voltou à vida</i>, havia mais coisa por trás da história.
+	E01_Scene050_Br750_0440	Quando eles já tinham ouvido tudo o que estavam dispostos a aceitar, já era tarde e estávamos todos exaustos.
+	E01_Scene050_Br750_0460	Então quer nos dizer que você consegue "transformar a matéria com a mente?"
+	E01_Scene050_Br760_0480	Eu sei que é muita coisa.
+	E01_Scene050_Br760_0490	Eu... não sei o que mais há pra dizer.
+	E01_Scene050_Br760_0500	Minha filha, uma maldita super-heroína?!
+	E01_Scene050_Br760_0510	Eu não aceito isso. Eu me recuso. É perigoso demais!
+	E01_Scene050_Br760_0520	Vamos logo dormir, Adam.
+	E01_Scene050_Br760_0530	Talvez, de manhã, pareça que nada disso aconteceu.
+	E01_Scene050_Br760_0540	Eu também amo vocês.
+	E01_Scene050_Br760_0550	Eles foram dormir.
+	E01_Scene050_Br770_0480	Vocês têm mais alguma pergunta?
+	E01_Scene050_Br780_0540	Boa noite.
+	E01_Scene050_Br790_0540	. . .
+	E01_Scene050_EveandRex_Relationship_BP_AE_DefaultDialogue_Player_C_75	Quer a verdade? Então eu conto.
+	E01_Scene060_Br010_0020	Nem acredito que tudo isso já faz, tipo, mais de um ano.
+	E01_Scene060_Br010_0030	Mano, cochilando antes de uma luta?
+	E01_Scene060_Br010_0040	Você está desrespeitando o Canhão.
+	E01_Scene060_Br010_0050	Ele ficou <i>mais lento</i>?
+	E01_Scene060_Br010_0060	O que ele usa, motor a vapor?
+	E01_Scene060_Br010_0070	Você tem que pedalar?
+	E01_Scene060_Br020_0050	Eu também estava recarregando.
+	E01_Scene060_Br020_0060	Eu consigo lutar com você de olhos fechados mesmo.
+	E01_Scene060_Br020_0080	Você é um incômodo, não uma ameaça.
+	E01_Scene060_Br020_0090	É aí que você se engana, mano.
+	E01_Scene060_Br020_0100	Eu e o Canhão fomos atualizados.
+	E01_Scene060_Br020_0110	Para perdedores de primeira classe?
+	E01_Scene060_Br020_0120	Você vai engolir essas palavras assim que a gente achar a rede wi-fi.
+	E01_Scene060_Br020_0130	Você tá roubando wi-fi da biblioteca de novo?
+	E01_Scene060_Br020_0140	Cinco barrinhas no corpo do Canhão finalmente se acendem.
+	E01_Scene060_Br020_0150	Uhuu! Tá ligado!
+	E01_Scene060_Br030_0110	Para otários épicos?
+	E01_Scene060_Br040_0110	Para Jackass 3.0?
+	E01_Scene070_Br010_0040	Quem--
+	E01_Scene070_Br010_0050	Bom, acho que você não precisa de <i>mim</i>.
+	E01_Scene080_Br010_0010	A Equipe Jovem chega na moto voadora do Robô.
+	E01_Scene080_Br010_0020	Ah, a gente perdeu?
+	E01_Scene080_Br010_0030	Essa é a minha garota-- eficiente!
+	E01_Scene080_Br020_0040	Você fez aquele truque de fazer faíscas ricochetearem nas joelheiras dele?
+	E01_Scene080_Br020_0050	Onde <i>está</i> o Canhão Matador?
+	E01_Scene080_Br020_0060	Aconteceu uma coisa estranha.
+	E01_Scene080_Br020_0150	Tinha uma mulher verde--
+	E01_Scene080_Br020_0170	Espera, volta aí-- Quão verde estamos falando?
+	E01_Scene080_Br020_0180	Verde alienígena.
+	E01_Scene080_Br020_0190	Ela pode ser uma ameaça. Não estamos tentando combinar ela com as cortinas.
+	E01_Scene080_Br030_0060	Ele escapuliu.
+	E01_Scene080_Br030_0120	Ele se aproveitou de uma distração.
+	E01_Scene080_Br030_0130	Caiu dentro do próprio reflexo?
+	E01_Scene080_Br030_0140	Fenômeno climático espontâneo.
+	E01_Scene080_Br040_0060	Por que vocês não chegaram antes?
+	E01_Scene080_Br040_0070	Nem todo mundo sabe voar!
+	E01_Scene080_Br040_0080	Eu pedi o banco do carona naquela moto de neve voadora do Robô, mas a Kate tentou roubar.
+	E01_Scene080_Br040_0090	Não existe essa de "banco do carona".
+	E01_Scene080_Br040_0100	Já alertei as autoridades para ficarem atentas ao Canhão Matador.
+	E01_Scene080_Br040_0110	Como ele escapou?
+	E01_Scene080_Br050_0160	Ela apareceu voando do nada.
+	E01_Scene080_Br050_0170	Também vi ela durante a minha patrulha.
+	E01_Scene080_Br050_0180	O Canhão Matador começou a atirar antes que eu pudesse descobrir mais.
+	E01_Scene080_Br050_0200	Ela era gata?
+	E01_Scene080_Br050_0210	É... na verdade, sim.
+	E01_Scene080_Br050_0220	Boa.
+	E01_Scene080_Br050_0230	Vocês dois realmente estão por dentro da avaliação de ameaças.
+	E01_Scene080_Br050_0240	Pode ser relevante!
+	E01_Scene080_Br050_0250	Eve Atômica, você acha que ela estava em conluio com o Canhão Matador?
+	E01_Scene080_Br050_0260	Pode ser.
+	E01_Scene080_Br050_0270	O momento foi bem conveniente.
+	E01_Scene080_Br050_0280	Vai ver o Canhão Matador tem uma namorada verde.
+	E01_Scene080_Br050_0290	Nem pensar.
+	E01_Scene080_Br050_0300	Com certeza não.
+	E01_Scene080_Br050_0310	Ela é areia demais pro caminhãozinho dele.
+	E01_Scene080_Br050_0320	Queria ter estado lá pra ver com meus próprios olhos.
+	E01_Scene080_Br050_0330	Eve, controla o seu macho.
+	E01_Scene080_Br060_0160	Acho que ela <i>criou</i> raios.
+	E01_Scene080_Br060_0170	Do <i>quê</i>?
+	E01_Scene080_Br060_0180	Não sei. Ela tinha uma espécie de... cetro.
+	E01_Scene080_Br070_0180	Sei lá... árvores?
+	E01_Scene080_Br080_0180	Hã???
+	E01_Scene080_Br090_0210	De certa forma...
+	E01_Scene080_Br090_0220	Para uma mulher verde de quase três metros lançando raios, sim, com certeza.
+	E01_Scene080_Br100_0210	Tá falando sério?
+	E01_Scene080_Br100_0220	Não olha pra mim assim!
+	E01_Scene080_Br100_0230	Eu tenho meu próprio sistema de avaliação de ameaças, tá bom?
+	E01_Scene080_Br100_0240	Isso me faz sentir <i>muito</i> mais segura.
+	E01_Scene080_Br110_0260	Duvido.
+	E01_Scene080_Br110_0270	Ela realmente ofuscou ele.
+	E01_Scene080_Br110_0280	Além disso... Quem ia querer o <i>Canhão Matador</i> como aliado?
+	E01_Scene080_Br110_0290	Alguém que queira mais buracos nas coisas?
+	E01_Scene080_Br110_0300	. . .
+	E01_Scene080_Br110_0310	Ei! Acontece!
+	E01_Scene080_Br110_0320	. . .
+	E01_Scene080_Br120_0310	Ele só se importa com o canhão dele.
+	E01_Scene080_Br120_0330	Que nojo.
+	E01_Scene080_Br120_0340	Vou tentar descobrir mais sobre essa mulher verde.
+	E01_Scene080_Br120_0350	Aliada ou ameaça, essa descoberta pode se provar útil.
+	E01_Scene080_Br120_0360	Rex se espreguiça dramaticamente e boceja.
+	E01_Scene080_Br120_0370	Bom, tô acabado. Essa foi puxada.
+	E01_Scene080_Br120_0380	Quem topa um hambúrguer?
+	E01_Scene080_Br120_0390	Devemos nos reunir no esconderijo, mas vocês têm tempo de pegar comida pra viagem.
+	E01_Scene080_Br120_0400	Por mim, fechado!
+	E01_Scene080_Br120_0410	Eu até curto deixar todo mundo sem entender nada com a moto voadora no drive-thru.
+	E01_Scene080_Br120_0420	Eu preparo a sobremesa. Quem quer...
+	E01_Scene080_Br120_0430	Milk-shakes?
+	E01_Scene080_Br120_0440	Maneiro.
+	E01_Scene080_Br120_0450	Ótimo.
+	E01_Scene080_Br120_0460	Ótimo, então devemos ir. Temos muito a discutir.
+	E01_Scene080_Br120_0470	Eles sobem na moto voadora, e nós voamos até o Burger Mart.
+	E01_Scene080_Br130_0430	Sorvete?
+	E01_Scene080_Br140_0430	Montanha de Mousse de Manga Whippy-Chill™?
+	E01_Scene080_Br140_0440	Minha favorita!
+	E01_Scene080_Br140_0450	Vou pular a sobremesa.
+	E01_Scene080_PostFight_BP_AE_DefaultDialogue_NPC_C_164	As marcas de queimadura na sala de treinamento provam isso.
+	E01_Scene080_PostFight_BP_AE_DefaultDialogue_NPC_C_165	Às vezes eu esqueço que existem coisas que eu <i>não devia</i> explodir!
+	E01_Scene090TeenTeam_Br010_0010	É quase estranho pensar que houve uma época em que eu não confiava nessa equipe.
+	E01_Scene090TeenTeam_Br010_0020	Continua...
+	E01_Scene800_ATOMEVECRITICALHEALT010_0010	Não posso deixar o <i>Canhão Matador</i> me vencer...
+	E01_Scene800_ATOMEVECRITICALHEALT020_0010	Beleza! Chega de brincadeira!
+	E01_Scene800_BasicsTutorial010_0010	O ataque do Canhão Matador custou vida à Eve Atômica... mas você economizou energia.
+	E01_Scene800_BasicsTutorial010_0020	Raio consome toda a energia disponível da Eve Atômica, mas seu poder aumenta proporcionalmente. Experimente!
+	E01_Scene800_BasicsTutorial020_0010	Estes ícones são os golpes da Eve Atômica. Passe o cursor sobre eles para saber mais.
+	E01_Scene800_BasicsTutorial020_0020	Quando estiver pronto, selecione <i>soco</i>.
+	E01_Scene800_BasicsTutorial030_0010	Na maioria dos ataques, você precisa selecionar um alvo.
+	E01_Scene800_BasicsTutorial030_0020	Selecione o Canhão Matador.
+	E01_Scene800_BasicsTutorial040_0010	O Canhão Matador perdeu vida. E o ataque custou energia para a Eve Atômica.
+	E01_Scene800_BasicsTutorial040_0020	Esta barra mostra a energia. Você ganha três de energia a cada turno.
+	E01_Scene800_Br010_0020	Eu lembro de uma das nossas primeiras lutas.
+	E01_Scene800_Br010_0030	Lá atrás, quando eu ainda estava aprendendo a me virar sozinha.
+	E01_Scene800_Br010_0040	<i>Você</i> não pode me vencer! Você é só bucha de canhão!
+	E01_Scene800_Br010_0050	E você é só um canhão sem cérebro!
+	E01_Scene800_Br010_0060	Gosto de pensar que minhas tiradas melhoraram desde então...
+	E01_Scene800_Br030_0040	Você perdeu.
+	E01_Scene800_Br030_0050	Tentar de novo?
+	E01_Scene800_Br050_0050	Sair.
+	E01_Scene800_COMBATRESTART010_0010	Você consegue, Eve. É só o Canhão Matador.
+	E01_Scene800_COMBATRESTART020_0010	Quanto mais rápido você acabar com isso, mais rápido volta pra casa!
+	E01_Scene800_EVEGLUESKILLCANNON010_0010	Grude, conheça o Canhão Matador!
+	E01_Scene800_EVEGLUESKILLCANNON020_0010	Tanto faz, ainda consigo atirar!
+	E01_Scene800_EVEGLUESKILLCANNON030_0010	Segura essa pose pra mim!
+	E01_Scene800_EVEHITSKILLCANNON010_0010	Desiste, velhote!
+	E01_Scene800_EVELASERSKILLCANNON020_0010	Diferente de você, eu não preciso de uma arma!
+	E01_Scene800_EVELASERSKILLCANNON030_0010	Que tal provar do próprio veneno?
+	E01_Scene800_EVEMISSESKILLCANNON010_0010	Qual é, Eve! Errar só infla o ego dele.
+	E01_Scene800_EVEMISSESKILLCANNON020_0010	Droga!
+	E01_Scene800_EVEMISSESKILLCANNON030_0010	Presta atenção, pirralha!
+	E01_Scene800_KILLCANNONHITS010_0010	100% pura perfeição!
+	E01_Scene800_KILLCANNONHITS020_0010	Você é um saco!
+	E01_Scene800_KILLCANNONHITS030_0010	Babaca!
+	E01_Scene800_KILLCANNONMISSESEVE010_0010	Alôôô! Eu tô aqui!
+	E01_Scene800_KILLCANNONMISSESEVE020_0010	Menos papo, mais porrada!
+	E01_Scene800_KILLCANNONMISSESEVE030_0010	Como diabos eu errei essa?!
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_10	Quero ver ele passar por isso...
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_12	Argh, eu odeio essa coisa!
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_15	Aê, caramba!
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_16	Ai...
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_27	Por enquanto, passe a vez e poupe sua energia.
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_29	Nem senti!
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_30	Não acredito que... ele me pegou...
+	E01_Scene800_TutorialFight_BP_AE_DefaultDialogue_NPC_C_31	Eu... subestimei ele...
+	E01_Scene810_Br020_0030	Você já conhece o esquema, Canhão Matador. Vou te levar pra polícia.
+	E01_Scene810_Br020_0040	Ninguém engaiola o Canhão!
+	E01_Scene810_Br020_0050	Um rastro de luz de repente corta o céu.
+	E01_Scene810_Br030_0040	Você perdeu.
+	E01_Scene810_Br030_0050	Tentar de novo?
+	E01_Scene810_Br050_0050	Sair.
+	E01_Scene810_COMBATRESTART010_0010	Você não vai vencer, Canhão Matador!
+	E01_Scene810_COMBATRESTART010_0020	Mano, é Canhão-sim, não Canhão-não!
+	E01_Scene810_COMBATRESTART020_0010	Você já não tá velho demais pra isso?
+	E01_Scene810_COMBATRESTART020_0020	O Canhão é eterno!
+	E01_Scene810_COMBATRESTART030_0010	Se liga nesses upgrades irados!
+	E01_Scene810_COMBATRESTART030_0020	Parece igual ao de sempre.
+	E01_Scene810_EVECRITICALHEALTH010_0010	É por isso que não se zoa o Canhão!
+	E01_Scene810_EVECRITICALHEALTH020_0010	Ah, vai chorar, é?
+	E01_Scene810_EVECRITICALHEALTH030_0010	O Canhão Matador já te venceu!
+	E01_Scene810_EVECRITICALHEALTH040_0010	Botando o "Matador" no Canhão Matador, uhuu!
+	E01_Scene810_EVEGLUESKILLCANNON010_0010	Se seguir as regras não <i>cola</i> com você...
+	E01_Scene810_EVEGLUESKILLCANNON020_0010	Por que não fica colado por aqui?
+	E01_Scene810_EVEGLUESKILLCANNON030_0010	Tanto faz, ainda consigo atirar!
+	E01_Scene810_EVEGLUESKILLCANNON040_0010	Grude nenhum vai parar o Canhão!
+	E01_Scene810_EVEHALFHEALTH010_0010	Eu vou ficar bem. É só o <i>Canhão Matador</i>.
+	E01_Scene810_EVEHALFHEALTH020_0010	Eu não posso deixar o <i>Canhão Matador</i> me vencer!
+	E01_Scene810_EVEHALFHEALTH030_0010	Ele é mais forte do que parece...
+	E01_Scene810_EVEHALFHEALTH040_0010	Ainda acha que é a maioral?
+	E01_Scene810_EVEHALFHEALTH050_0010	E esse é o poder do Canhão Matador!
+	E01_Scene810_EVEHITSKILLCANNON010_0010	Não posso dizer que não gostei disso.
+	E01_Scene810_EVEHITSKILLCANNON020_0010	Isso foi bom.
+	E01_Scene810_EVEHITSKILLCANNON030_0010	Aaah, você vai me pagar por essa!
+	E01_Scene810_EVEMISSESKILLCANNON010_0010	Você deu sorte!
+	E01_Scene810_EVEMISSESKILLCANNON020_0010	Como é que eu errei <i>ele?</i>
+	E01_Scene810_EVEMISSESKILLCANNON030_0010	Não é tão perfeita assim agora, né?
+	E01_Scene810_EVEMISSESKILLCANNON040_0010	Você não é tão boa quanto pensa!
+	E01_Scene810_KILLCANNONBREAKSSHIE010_0010	Gah! Estilhaços malditos.
+	E01_Scene810_KILLCANNONCRITICALHE010_0010	Uuugh...
+	E01_Scene810_KILLCANNONCRITICALHE010_0020	Desiste enquanto ainda tá consciente!
+	E01_Scene810_KILLCANNONCRITICALHE020_0010	Talvez eu deva reiniciar o software...
+	E01_Scene810_KILLCANNONCRITICALHE020_0020	Ou fechar o programa.
+	E01_Scene810_KILLCANNONCRITICALHE030_0010	Aguenta firme, bebê...
+	E01_Scene810_KILLCANNONCRITICALHE030_0020	Você tá <i>sussurrando</i> pro seu canhão??
+	E01_Scene810_KILLCANNONCRITICALHE040_0010	Tô ficando tonto, mano.
+	E01_Scene810_KILLCANNONCRITICALHE040_0020	Então se rende!
+	E01_Scene810_KILLCANNONHITSEVE010_0010	Esses upgrades são <i>sinistros</i>.
+	E01_Scene810_KILLCANNONHITSEVE020_0010	Meus upgrades são matadores!
+	E01_Scene810_KILLCANNONHITSEVE030_0010	Isso mal bagunçou meu cabelo.
+	E01_Scene810_KILLCANNONHITSEVE040_0010	Mal senti!
+	E01_Scene810_KILLCANNONHITSEVE050_0010	Não foi nada!
+	E01_Scene810_KILLCANNONMISSESEVE010_0010	Foi o lag, mano!
+	E01_Scene810_KILLCANNONMISSESEVE020_0010	Você errou até com esse upgrade!
+	E01_Scene810_KILLCANNONMISSESEVE030_0010	A gente tá brincando de laser tag?
+	E01_Scene810_KILLCANNONMISSESEVE040_0010	Alôôô! Eu tô aqui!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_10	Proteja-se com a sua habilidade de escudo.
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_49	Isso vai aliviar um pouco a pressão.
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_50	Escudo idiota...
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_54	Isso não vai parar o Canhão!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_56	Entrega especial!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_57	Bem no alvo!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_58	Essa foi boa!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_59	Só isso? Achei que você tinha ganhado um upgrade!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_6	Boa sorte tentando passar por isso!
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_60	As coisas estão ficando feias... Melhor acabar logo com isso.
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_61	Argh, ele me pegou...
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_62	Droga...
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_63	Tô ficando tonta...
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_64	Eu preciso... aguentar firme...
+	E01_Scene810_MainFight_KillCannon_BP_AE_DefaultDialogue_NPC_C_65	Será que... acabou mesmo?
+	E01_Scene810_ShieldTutorial010_0010	O Canhão Matador aprendeu uns truques novos, mas a Eve Atômica tem uma vantagem.
+	E01_Scene810_ShieldTutorial010_0020	Você sempre pode ver o que vem a seguir com este ícone.
+	E01_Scene810_ShieldTutorial020_0010	Seu escudo tem mais uma habilidade passiva...
+	E01_Scene810_ShieldTutorial020_0020	Passe a vez para descobri-la.
+	E01_Scene810_ShieldTutorial030_0010	Quando seu escudo quebrou, ele liberou um monte de energia, causando dano ao Canhão Matador.
+	E01_Scene810_ShieldTutorial030_0020	Use isso a seu favor!
+	E01_Scene810_ShieldTutorial040_0010	Agora passe a vez.
+	EB904F904269154E78FEE2B66FDE5700	Quando o Rex estava prestes a mencionar meus poderes, confessei que eu era a Eve Atômica. Meus pais acharam que era uma piada sem graça. Típico.
+	ED60D8854BB2022DAD07D386236B250E	O Rex revelou que estava interessado em mim. Decidi que só queria ser amiga dele. Ele reagiu... muito bem, na verdade?
+	F2BE03BE418F0861B264EFAA07F8C2E9	O Canhão Matador me fez chegar atrasada. Quando voltei pra casa, o Rex estava jantando com os meus pais. Cenário de pesadelo! Eles nem deviam saber que ele existe.
+	F4965BC042FF14E80311DD91D6913290	Meus pais finalmente descobriram sobre os meus poderes. Eles estão super preocupados. Querem controlar cada centímetro da minha vida. Ahhh!
+	FDAFF390474C323454AB3BA5DCA974F5	Eu talvez ficasse lutando contra o Canhão Matador pra sempre se o Robô não tivesse reunido a Equipe Jovem. Saber que o Rex recebeu um convite despertou meu interesse.

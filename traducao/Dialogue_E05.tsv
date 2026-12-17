@@ -1,0 +1,1358 @@
+ns	key	target
+	09DAD7CE4B2EEA3AE492AFA4BD354F85	Fui visitar a Hiles. Foi estranho — tenho quase certeza de que ela estava falando com alguém lá nos fundos. Mas quem mais estaria na escola no fim de semana?? Tem alguma coisa errada. Preciso falar com o Mark pra ontem.
+	188D89FB42F7D586479769A3D90E2DDB	Encontrei canos de PVC na caçamba atrás da escola. Não dá para saber se é o mesmo tubo que usaram no Todd...
+	1CADDC3C406151B126B9E691E4C9FC97	O Rex não apareceu, a Kate não respondeu minha mensagem, e tanto o Mark quanto o William estão em encontros. Isso... isso é péssimo. Eu bem que precisava de um amigo depois de tudo o que aconteceu. E não tenho nem uma única pessoa para recorrer!
+	2417418E4B3EE597411B869F998E63A4	O Mark é filho do Omni-Man. Quantas surpresas a mais eu ainda vou ter hoje?
+	3A15089F44CB2A75EBA632910BC51CDB	O Mark achou meu livro de química roubado na caçamba. Como a Hiles está ligada aos Mauler??
+	403AF05448336D96D5425292FF527930	O Robô prometeu me dar acesso à Universa. Convencer ele foi um parto — tipo arrancar dente de metal. Ele está fazendo muito mistério sobre os contatos dele.
+	4AE388154FFCA682C57CACBB5191A52C	A Hiles se explodiu. Fazer experimentos no Todd, trabalhar com os Mauler — tudo isso foi porque ela queria reconhecimento do antigo chefe. Da "história". Tentar me matar foi só um bônus.
+	53BA898B4A3874F3E75C3899EAAFD29D	Minha mãe e meu pai surtaram por causa da bomba. Acho que eles nunca vão enxergar as coisas do meu jeito.
+	69F60C1048811C0AEABB1DAAC972CB2C	A Hiles contratou os Mauler — isso parece tão surreal. Ela devia ser só uma professora de química empolgada demais, não uma cientista maluca que explode garotos! Pensando bem agora, a obsessão dela por solventes faz muito mais sentido.
+	8B274C4444B61734F2FFB7A807416779	O Robô prometeu me dar acesso à Universa. Ainda não entendi por que ele não me conta para quem está trabalhando.
+	9A4086BB4528C794CBC277945952E9DD	Fui ver a Hiles. Tinha um barulho estranho vindo dos fundos — ela ficou toda esquiva quando perguntei sobre isso. Ela está escondendo alguma coisa... Preciso falar com o Mark pra ontem.
+	B1A9AF8A4A641DBE94B3489232768DD4	Falei com a Hiles sobre a bomba implantada no peito do Todd. Ela ficou ofendida com a minha descrição. A Hiles sempre foi estranha, mas admirar quem faz bombas é um sinal de alerta bem grave. Preciso falar com o Mark pra ontem.
+	B914A2DB428B327E478534ABEBB69094	Fui checar com a Hiles sobre o solvente. Para uma substância controlada, tem um monte lá nos laboratórios de química. Parece uma coincidência bem suspeita somada à atitude esquiva dela em relação à bomba. Preciso falar com o Mark pra ontem.
+	BF454E374B36A29B0AB1B98518CA7E49	Como foi que o Todd foi se envolver com os Mauler? Ele foi só uma vítima aleatória? Talvez ele fosse o alvo... Estou chegando perto de descobrir, eu sei.
+	C221ED50472963611E7DC1A54CCED99A	Fazer experimentos no Todd, trabalhar com os Mauler — tudo isso foi porque ela queria reconhecimento do antigo chefe. Da "história". Impedi que ela morresse no grand finale em chamas que tinha planejado. Ela ficou... contrariada, para dizer o mínimo.
+	D0BB9C354A5C6EB8292C4AB46C2620C9	Os Mauler foram presos e o Robô levou a Hiles sob custódia. Queria poder conversar com alguém sobre o que acabou de acontecer. Pena que o Mark está ocupado.
+	D554ABC6410CBA2289D6728C1344AC96	Não encontrei muitas provas além dos canos de PVC. Mesmo assim, vou precisar dar uma checada na Hiles.
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_0_Description	Hoje é minha última chance de mexer nas inscrições da faculdade.
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_0_Name	Parque Centenário
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_1_Description	Eu bem que podia gritar...
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_1_Name	Lago de um milhão de gritos
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_2_Description	O Rex vai me encontrar lá, eu acho...
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_2_Name	Lanchonete
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_3_Description	Preciso passar tudo a limpo com o Robô.
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_3_Name	Esconderijo da Equipe Jovem
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_4_Description	Talvez a Hiles consiga preencher umas lacunas pra mim.
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_4_Name	Escola
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_5_Description	alerta - distúrbio na segurança do shopping!
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_5_Name	SHOPPING
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_6_Description	foi um dia longo...
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_6_Name	casa
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_7_Description	foi um dia longo...
+	E05_MapScreen_BP_AE_DefaultDialogue_Player_C_7_Name	casa
+	E05_Scene010_Br010_0011	As coisas têm esquentado. Eu enfrentei a Universa. A gente acabou destruindo mesmo aquele bairro...
+	E05_Scene010_Br010_0012	E não sei quem enfiou aquela bomba no Todd, mas encontrei algumas pistas no parque...
+	E05_Scene010_Br010_0020	Ah, "bom dia".
+	E05_Scene010_Br010_0030	Ainda dá pra chamar de acordar se você nem dormiu direito?
+	E05_Scene010_Br010_0040	Fico repassando tudo na cabeça.
+	E05_Scene010_Br010_0050	E de novo... e de novo.
+	E05_Scene010_Br010_0080	Eu destruí aquele bairro.
+	E05_Scene010_Br010_0090	Eu só estava tentando ajudar.
+	E05_Scene010_Br010_0100	Mas se a sua casa fosse destruída, você ia sequer ligar pra isso?
+	E05_Scene010_Br010_0110	Às vezes, fico me perguntando se lutar é a resposta.
+	E05_Scene010_Br010_0120	Eu podia fazer mais com os meus poderes.
+	E05_Scene010_Br010_0130	Eu consigo criar qualquer coisa que eu imaginar.
+	E05_Scene010_Br010_0140	Eu podia construir estradas.
+	E05_Scene010_Br010_0150	Eu seria uma equipe de socorro a desastres de uma mulher só.
+	E05_Scene010_Br010_0160	Eu podia mudar o mundo.
+	E05_Scene010_Br010_0170	E a casa de ninguém seria esmagada.
+	E05_Scene010_Br010_0180	Não por mim, pelo menos.
+	E05_Scene010_Br010_0190	Eu ia adorar só criar coisas.
+	E05_Scene010_Br010_0200	Mas aí...
+	E05_Scene010_Br010_0210	E quanto a todas as Universas por aí?
+	E05_Scene010_Br010_0220	Hospitais dependem daquela usina.
+	E05_Scene010_Br010_0230	Pessoas podiam ter morrido se ela tivesse conseguido o que queria.
+	E05_Scene010_Br020_0080	Não tive notícias do Rex hoje de manhã.
+	E05_Scene010_Br020_0090	É verdade que chamei ele de esquisito.
+	E05_Scene010_Br020_0100	Mas não faz o estilo do Rex ficar bravo por causa de uma piada.
+	E05_Scene010_Br030_0080	Qual é a história da Universa?
+	E05_Scene010_Br030_0090	Ela disse que precisava de energia, senão o povo dela ia morrer.
+	E05_Scene010_Br030_0100	De que planeta eles são?
+	E05_Scene010_Br030_0110	Não fica neste sistema solar.
+	E05_Scene010_Br030_0120	Que distância ela viajou?
+	E05_Scene010_Br030_0150	Por que não mandar um batedor? Ou...
+	E05_Scene010_Br030_0160	Um exército?
+	E05_Scene010_Br030_0170	E se não restarem muitos deles?
+	E05_Scene010_Br030_0180	Mesmo assim, ela não pode simplesmente roubar a nossa energia.
+	E05_Scene010_Br030_0190	Estou só andando em círculos nos pensamentos.
+	E05_Scene010_Br040_0080	Certo. Não adianta ficar adiando.
+	E05_Scene010_Br040_0090	Preciso analisar as provas que encontrei ligadas ao Todd.
+	E05_Scene010_Br040_0100	Aquele galão, e as pegadas...
+	E05_Scene010_Br040_0110	A composição química batia com um dos componentes da bomba.
+	E05_Scene010_Br040_0120	E aquela pegada... Número 50. Igualzinha à dos Mauler de novo.
+	E05_Scene010_Br040_0130	Já vi isso antes... na patrulha antes de enfrentarmos eles pela primeira vez...
+	E05_Scene010_Br040_0140	No esconderijo...
+	E05_Scene010_Br040_0150	Por que os Mauler iam querer explodir um garoto?
+	E05_Scene010_Br040_0160	Como o Todd sequer cruzou o caminho deles?
+	E05_Scene010_Br040_0170	O último lugar onde ele foi visto foi na escola.
+	E05_Scene010_Br040_0180	Ele brigou com o William naquele dia.
+	E05_Scene010_Br040_0190	A Sra. Hiles pode ter sido a última pessoa a vê-lo.
+	E05_Scene010_Br040_0200	Eu devia perguntar pra ela.
+	E05_Scene010_Br040_0210	Tudo bem, bom, pelo menos é ótimo saber por onde começar.
+	E05_Scene010_Br050_0090	Eu disse mesmo pra ele que queria o meu espaço.
+	E05_Scene010_Br050_0130	Ele provavelmente está com ciúmes porque pedi ajuda pro Invencível pra procurar pistas no parque.
+	E05_Scene010_Br050_0150	Isso não é necessariamente uma coisa ruim.
+	E05_Scene010_Br050_0160	O Invencível faz ele sentir que precisa se esforçar.
+	E05_Scene010_Br050_0170	Ele não está acostumado com isso.
+	E05_Scene010_Br050_0180	Um pouco de competição pode fazer bem pra ele.
+	E05_Scene010_Br060_0090	Eu disse a ele que não tem com o que se preocupar.
+	E05_Scene010_Br060_0100	Se ele quisesse pedir desculpas por não confiar em mim, eu não diria não.
+	E05_Scene010_Br070_0090	Meio que achei que ele ia dar notícias...
+	E05_Scene010_Br070_0100	Depois de tudo que aconteceu ontem.
+	E05_Scene010_Br070_0110	E das pistas que encontramos.
+	E05_Scene010_Br080_0100	Se ele quisesse pedir desculpas por ter surtado, eu não diria não.
+	E05_Scene010_Br090_0100	Eles são à base de energia?
+	E05_Scene010_Br090_0110	Não parecia que eles só precisavam carregar o celular.
+	E05_Scene010_Br090_0120	Mais como se comessem eletricidade? Ou respirassem isso?
+	E05_Scene010_Br090_0130	Não sei se eu escolheria a Terra se precisasse de energia pra viver.
+	E05_Scene010_Br090_0140	Eles devem estar muito desesperados.
+	E05_Scene010_Br100_0100	Por que ela veio sozinha?
+	E05_Scene010_Br100_0110	Ela chamou o cajado dela de "Cajado da Liderança".
+	E05_Scene010_Br100_0120	E falou sobre "Meu Povo".
+	E05_Scene010_Br100_0130	Então ela deve ser a líder deles.
+	E05_Scene010_Br110_0130	Eu não chamei ele pra checar o parque depois que conversamos... ele pode ter ficado meio encucado.
+	E05_Scene010_Br120_0130	Às vezes é difícil entender o que se passa na cabeça dele.
+	E05_Scene010_Br120_0140	Ele tem andado bem mal-humorado ultimamente.
+	E05_Scene010_Br120_0170	O Rex fica bem inseguro com essas coisas da escola...
+	E05_Scene010_Br120_0180	Provavelmente incomoda ele que o Mark seja da minha turma.
+	E05_Scene010_Br120_0200	Eu queria poder tranquilizar ele.
+	E05_Scene010_Br120_0210	ARGH!
+	E05_Scene010_Br120_0220	Uma dor de cabeça causada pelo Rex.
+	E05_Scene010_Br120_0230	Uma Rexaqueca.
+	E05_Scene010_Br120_0231	Mando uma mensagem rápida pra ele sugerindo da gente se encontrar mais tarde.
+	E05_Scene010_Br130_0120	Alguns vilões só entendem na base da força.
+	E05_Scene010_Br130_0130	Não posso deixar eles soltos por aí sem controle.
+	E05_Scene010_Br130_0140	Tanta gente podia se machucar.
+	E05_Scene010_Br130_0240	Pelo menos casas podem ser reconstruídas.
+	E05_Scene010_Br130_0250	Eu devia ir ver isso.
+	E05_Scene010_Br130_0260	Talvez o Rex possa ajudar.
+	E05_Scene010_Br130_0270	Claro que essa não é a única coisa com que preciso me preocupar agora.
+	E05_Scene010_Br140_0150	Ele não pode ser a solução de <i>todos</i> os meus problemas.
+	E05_Scene010_Br150_0150	Eu me sinto mal...
+	E05_Scene010_Br150_0160	Seria bem injusto se ele fosse.
+	E05_Scene010_Br160_0150	Ele se esquenta fácil demais.
+	E05_Scene010_Br160_0160	É uma coisa <i>boa</i> pra equipe se eu trabalhar mais com a Kate.
+	E05_Scene010_Br160_0170	Ele não devia ficar feliz com isso?
+	E05_Scene010_Br160_0180	Espero que nenhum de nós dois queira isso...
+	E05_Scene010_Br170_0140	Eu podia fabricar insulina.
+	E05_Scene010_Br170_0150	Ia jorrar como água.
+	E05_Scene010_Br180_0140	Eu podia filtrar o carbono do ar.
+	E05_Scene010_Br180_0150	Tchauzinho, aquecimento global!
+	E05_Scene010_Br190_0150	Será que o Todd tinha ligação com o roubo no shopping?
+	E05_Scene010_Br190_0160	Talvez estivessem roubando os eletrônicos pra bomba naquela noite?
+	E05_Scene010_Br190_0170	Mas não houve nenhum registro de roubo em laboratórios químicos.
+	E05_Scene010_Br190_0180	Então onde eles conseguiram os solventes?
+	E05_Scene010_Br190_0190	Aposto que a Sra. Hiles saberia onde se compra produtos químicos em grande quantidade.
+	E05_Scene010_Br200_0200	Espero que ele não esteja emburrado por aí em algum canto.
+	E05_Scene010_Br210_0180	O Robô levou ela pra alguma prisão por aí.
+	E05_Scene010_Br210_0190	Eu <i>sei</i> que ele não está trabalhando sozinho nisso.
+	E05_Scene010_Br210_0200	Parecia que ele já sabia dela antes de mim.
+	E05_Scene010_Br210_0210	Como ele apareceu tão rápido?
+	E05_Scene010_Br220_0180	E se for um truque?
+	E05_Scene010_Br220_0190	Pode ter mais deles vindo aí.
+	E05_Scene010_Br230_0200	Eu tenho tantas perguntas.
+	E05_Scene010_Br230_0210	Mas não dá pra conseguir respostas se o Robô não me deixar chegar perto da Universa.
+	E05_Scene010_Br230_0220	Preciso fazer ele conversar comigo.
+	E05_Scene010_Br230_0230	Parece que eu esbarrei em algo grande aqui.
+	E05_Scene010_Br230_0240	Tem muita coisa acontecendo...
+	E05_Scene010_Br240_0190	Ele estava mais fechado que o normal ontem.
+	E05_Scene010_Br250_0190	Eu sentiria falta da ação.
+	E05_Scene010_Br250_0200	Além do mais...
+	E05_Scene020_Br010_0021	Eu voo até o parque.
+	E05_Scene020_Br010_0030	Certo, inscrições da faculdade... é agora ou nunca.
+	E05_Scene020_Br010_0040	Acho que posso...
+	E05_Scene020_Br020_0020	Onde é que eu estava?
+	E05_Scene020_Br020_0030	Eu podia...
+	E05_Scene020_Br020_0060	Escolher uma faculdade.
+	E05_Scene020_Br020_0070	A mais longe daqui parece ser a escolha óbvia...
+	E05_Scene020_Br020_0090	Meu celular apita. Mensagem do Arte Marcial.
+	E05_Scene020_Br020_0100	Quem diabos é Arte Marcial?
+	E05_Scene020_Br020_0110	Eu olho pra foto de perfil...
+	E05_Scene020_Br020_0120	Ah, é... Eu lutei contra esse cara.
+	E05_Scene020_Br020_0130	Ele queria visualizações pra página de fã dele ou algo assim.
+	E05_Scene020_Br030_0070	Não.
+	E05_Scene020_Br030_0071	Três pontinhos aparecem e somem como se ele estivesse tentando decidir o que dizer.
+	E05_Scene020_Br030_0080	Depois falo com vc.
+	E05_Scene020_Br030_0081	O status dele apaga e fica "offline".
+	E05_Scene020_Br040_0050	É sempre: "Ouve meu podcast e compra minha cripto, Eve Atômica".
+	E05_Scene020_Br040_0060	Nunca é: "vem pra um brunch de herói e receber a chave da cidade, Eve Atômica".
+	E05_Scene020_Br050_0060	Terminar minha redação.
+	E05_Scene020_Br050_0070	Ok, vamos nos preparar pra <i>pensar positivo</i>.
+	E05_Scene020_Br060_0060	Contatar uma referência.
+	E05_Scene020_Br060_0070	A Hiles provavelmente adoraria ser chamada, então por que eu simplesmente não peço pra ela?
+	E05_Scene020_Br070_0090	É uma homenagem.
+	E05_Scene020_Br070_0091	É um golpe.
+	E05_Scene020_Br080_0070	Tá bom, eu luto com você.
+	E05_Scene020_Br080_0080	Melhor decisão q vc vai tomar na vida.
+	E05_Scene020_Br080_0090	Provavelmente não, mas estou entediada.
+	E05_Scene020_Br080_0110	Ele manda um pino com a localização dele.
+	E05_Scene020_Br080_0120	Eu deixo as inscrições de lado.
+	E05_Scene020_Br080_0130	Eu não queria mesmo fazer isso agora.
+	E05_Scene020_Br090_0090	O celular apita.
+	E05_Scene020_Br090_0100	É bom que não seja o Arte Marcial de novo.
+	E05_Scene020_Br090_0110	Promo especial p vc EveAtômica!
+	E05_Scene020_Br090_0120	<i>Gosma</i> 2 por 1!
+	E05_Scene020_Br090_0130	<i>Zoco</i> grátis se vc comprar 4!
+	E05_Scene020_Br090_0140	Tudo q vc precisa fazer é lutar!
+	E05_Scene020_Br100_0090	E... lá vem meu celular.
+	E05_Scene020_Br100_0100	Tô aumentando as apostas!
+	E05_Scene020_Br100_0110	Tô metendo <i>Gosma</i> em civis... E vou começar a mandar <i>Zoco</i>...
+	E05_Scene020_Br100_0120	Tudo no <i>seu</i> nome. Essa é sua <i>última chance</i>.
+	E05_Scene020_Br100_0140	Luta comigo ou eu destruo a sua marca... todo o seu arsenal cor-de-rosa.
+	E05_Scene020_Br100_0141	Beleza, acho que vou ter que fazer isso.
+	E05_Scene020_Br110_0120	Não, não conheço ele.
+	E05_Scene020_Br110_0130	Pode ser qualquer um do milhão de caras que eu já enfrentei.
+	E05_Scene020_Br110_0131	Como ele conseguiu esse número?
+	E05_Scene020_Br110_0132	Tô vendendo poderes tipo os seus! É só jogar e BUM, vc faz os atqs clássicos da Eve Atôm.!
+	E05_Scene020_Br110_0133	<i>Gosma</i>™, <i>Zoco</i>™, <i>Dardoz</i>™...
+	E05_Scene020_Br110_0134	Luta comigo e vê com seus próprios olhos!
+	E05_Scene020_Br110_0135	. . .
+	E05_Scene020_Br120_0135	Você tá me plagiando?
+	E05_Scene020_Br120_0160	Continua sendo não.
+	E05_Scene020_Br130_0160	OK, agora é pra valer.
+	E05_Scene020_Br140_0160	Cancelar inscrição.
+	E05_Scene020_Br140_0170	Blz pensa nisso. Mas essa oferta não vai durar pra sempre.
+	E05_Scene030_Br010_0020	Vou até a parte tranquila do parque.
+	E05_Scene030_Br010_0030	Respiro fundo.
+	E05_Scene030_Br010_0040	Estou pronta pra colocar tudo pra fora.
+	E05_Scene030_Br010_0050	Tem coisa demais acumulada na minha cabeça.
+	E05_Scene030_Br010_0060	AAAAAAAAAAAAAAAAGH!!
+	E05_Scene030_Br010_0070	AAAAAAAAAA AAAAAAGH!!
+	E05_Scene030_Br010_0080	Esse foi por culpa...
+	E05_Scene030_Br010_0090	Da Sra. Hiles.
+	E05_Scene030_Br010_0100	Por que a escola é perigosa <i>pra caralho</i>?
+	E05_Scene030_Br010_0110	Alguém aí fora ainda dá a mínima pra adolescentes, porra?
+	E05_Scene030_Br010_0120	Ela se <i>mutilou</i> por um cara que demitiu ela há <i>séculos</i>!
+	E05_Scene030_Br010_0130	E tá disposta a <i>matar</i> umas pessoas só por "reconhecimento"??
+	E05_Scene030_Br020_0030	Respiro fundo.
+	E05_Scene030_Br020_0150	GRAAAAAAAAAAAAAAAAAH!!!!
+	E05_Scene030_Br020_0160	GRAAAAAAAAA AAAAAAAAH!!!!
+	E05_Scene030_Br020_0180	Abro os olhos, e a Kate está parada do meu lado.
+	E05_Scene030_Br020_0190	Olha só pra você... surpresa que seguiu meu conselho!
+	E05_Scene030_Br020_0200	Foi um bom conselho.
+	E05_Scene030_Br020_0210	Nem todo mundo <i>entende</i> essa coisa de gritar.
+	E05_Scene030_Br020_0220	Azar o deles.
+	E05_Scene030_Br020_0230	Eu agradeço. Valeu, Kate.
+	E05_Scene030_Br020_0330	Ela parece desconfortável.
+	E05_Scene030_Br020_0340	Certo...
+	E05_Scene030_Br020_0370	Então, uh, você chegou a falar com a sua professora? Sobre aquele lance da bomba?
+	E05_Scene030_Br020_0380	A minha professora era a responsável.
+	E05_Scene030_Br020_0390	Esse tempo todo. E eu nunca desconfiei de nada.
+	E05_Scene030_Br020_0400	Ela estava fazendo experimentos com os próprios alunos...
+	E05_Scene030_Br020_0410	Nossa. Eles não checam mais os antecedentes, não?
+	E05_Scene030_Br020_0430	Ela se explodiu tentando. Bem na minha frente.
+	E05_Scene030_Br020_0440	Eu devia ter impedido ela.
+	E05_Scene030_Br020_0450	Ela não merece a sua pena.
+	E05_Scene030_Br020_0460	Ela queria morrer.
+	E05_Scene030_Br020_0470	Teria sido pior pra ela viver com o que fez.
+	E05_Scene030_Br020_0480	Parece... uma sujeira.
+	E05_Scene030_Br020_0490	Nem me fale.
+	E05_Scene030_Br030_0040	Preparem-se, árvores.
+	E05_Scene030_Br040_0150	AIEEEEEEEEEEEEEEEEEE!!!
+	E05_Scene030_Br040_0160	AIEEEEEEEEEE EEEEEEEE!!!
+	E05_Scene030_Br050_0150	POOOOOOOOOOOOOOOOOORRA!!
+	E05_Scene030_Br050_0160	POOOOOOOOOO OOOOOOORRA!!
+	E05_Scene030_Br060_0060	AAAUUUGH!
+	E05_Scene030_Br060_0070	AAAUUUGH!
+	E05_Scene030_Br070_0060	AIIIEEEEEEEEEE!!!
+	E05_Scene030_Br070_0070	AIIIEEEEEEEEEE!!!
+	E05_Scene030_Br080_0180	Ufa.
+	E05_Scene030_Br080_0190	Estou me sentindo melhor.
+	E05_Scene030_Br080_0200	Acho que não posso ficar sentada aqui pra sempre.
+	E05_Scene030_Br080_0210	Hora de ir.
+	E05_Scene030_Br090_0090	Dos Mauler.
+	E05_Scene030_Br090_0100	Trabalhando pra Hiles? Ajudando ela a fazer experimentos em crianças?
+	E05_Scene030_Br090_0110	Mesmo sendo maus, eles deviam literalmente ser mais espertos que isso!
+	E05_Scene030_Br090_0120	E quem sabe <i>o que</i> eles aprenderam trabalhando com ela??
+	E05_Scene030_Br090_0130	Se eles escaparem um dia, podem recriar os experimentos dela!
+	E05_Scene030_Br100_0090	Do Robô.
+	E05_Scene030_Br110_0190	Isso ajudou um pouco.
+	E05_Scene030_Br120_0100	Ele não está sendo sincero comigo sobre a Universa.
+	E05_Scene030_Br120_0110	Trabalhando com a ADG? Tá brincando comigo?
+	E05_Scene030_Br120_0120	Se ele acha que sabe lidar com eles, não faz ideia de onde está se metendo.
+	E05_Scene030_Br120_0190	Na verdade, não me sinto melhor.
+	E05_Scene030_Br120_0191	Talvez parte disso seja grande demais pra resolver no grito.
+	E05_Scene030_Br130_0200	Eu tenho muita coisa pra gritar...
+	E05_Scene030_Br130_0250	Algo sobre a escola ser perigosa?
+	E05_Scene030_Br130_0260	Ahn, você ouviu tudo isso?
+	E05_Scene030_Br130_0270	O que você quer que eu diga?
+	E05_Scene030_Br130_0280	Você estava gritando.
+	E05_Scene030_Br130_0290	Eita.
+	E05_Scene030_Br130_0300	Relaxa. O que entra no vazio, fica no vazio.
+	E05_Scene030_Br130_0320	Valeu, Kate.
+	E05_Scene030_Br140_0200	O que você está fazendo aqui?
+	E05_Scene030_Br140_0210	Ei, este era o <i>meu</i> lugar de gritar primeiro.
+	E05_Scene030_Br140_0220	Você também tá no clima de gritar?
+	E05_Scene030_Br140_0230	Você faz perguntas demais pra quem tem tanta coisa pra gritar.
+	E05_Scene030_Br150_0220	O que tem pra não entender?
+	E05_Scene030_Br160_0250	Tá puta com o Robô?
+	E05_Scene030_Br170_0250	Os Mauler também me deixam puta.
+	E05_Scene030_Br180_0220	O que tá te dando tanta vontade de gritar?
+	E05_Scene030_Br190_0290	Amizade bli(NDA)da?
+	E05_Scene030_Br200_0380	Não posso falar sobre isso.
+	E05_Scene030_Br200_0390	Pelo menos, não tão cedo.
+	E05_Scene030_Br200_0400	Ainda estou... processando o que aconteceu.
+	E05_Scene030_Br210_0380	. . .
+	E05_Scene030_Br210_0410	Tão ruim assim, é?
+	E05_Scene030_Br210_0500	Parece que você precisa de mais um tempo com o vazio.
+	E05_Scene030_Br210_0510	Nem me fale.
+	E05_Scene030_Br210_0520	Ajuda mesmo.
+	E05_Scene030_Br210_0530	Quem precisa de terapia quando se tem o vazio, né?
+	E05_Scene030_Br210_0540	Com certeza é uma alternativa mais barata.
+	E05_Scene030_Br210_0580	Vou deixar vocês à vontade.
+	E05_Scene030_Br210_0590	Até mais, Kate.
+	E05_Scene030_Br210_0600	Ela vai embora com um aceno discreto.
+	E05_Scene030_Br210_0610	Quero continuar gritando.
+	E05_Scene030_Br220_0400	Ela tentou matar até a <i>mim</i>.
+	E05_Scene030_Br220_0410	Alguém tentando matar a Eve Atômica? Isso não é novidade.
+	E05_Scene030_Br230_0320	Jura de dedinho?
+	E05_Scene030_Br230_0330	*Suspiro*
+	E05_Scene030_Br230_0340	Tá bom. Jura de dedinho.
+	E05_Scene030_Br230_0350	Jura de dedinho!
+	E05_Scene030_Br230_0360	A Kate parece desconfortável.
+	E05_Scene030_Br240_0510	Talvez isso seja grande demais pra resolver no grito.
+	E05_Scene030_Br240_0520	. . .
+	E05_Scene030_Br240_0530	Um biscoito ajudaria?
+	E05_Scene030_Br240_0540	Dividindo? Estou honrada.
+	E05_Scene030_Br240_0550	Relaxa. São só biscoitos.
+	E05_Scene030_Br250_0430	Dessa vez foi diferente...
+	E05_Scene030_Br250_0440	Eu quase senti pena dela.
+	E05_Scene030_Br250_0450	Ela não merece a sua pena, Eve.
+	E05_Scene030_Br250_0460	Eu disse quase.
+	E05_Scene030_Br250_0470	Ela queria morrer. Agora, tem que viver com o que fez.
+	E05_Scene030_Br260_0440	Ela achou que estava provando um ponto.
+	E05_Scene030_Br260_0450	Não era lá grande comunicadora, então, né?
+	E05_Scene030_Br270_0440	Ela tentou matar a <i>Eve Wilkins</i>.
+	E05_Scene030_Br270_0450	Ela sempre fazia todo um teatro de ser "boazinha".
+	E05_Scene030_Br270_0460	Tão disposta a ajudar.
+	E05_Scene030_Br270_0470	Gente boazinha é a pior.
+	E05_Scene030_Br270_0480	Você nunca sabe mesmo o que as pessoas fazem a portas fechadas.
+	E05_Scene030_Br270_0490	É muita coisa pra processar.
+	E05_Scene030_Br280_0540	Não custa nada.
+	E05_Scene030_Br280_0560	Ela joga pra mim o pacote pela metade.
+	E05_Scene030_Br280_0570	Delícia.
+	E05_Scene030_Br290_0540	Passa pra cá!
+	E05_Scene030_Br300_0610	Vou relaxar aqui por mais um tempo.
+	E05_Scene030_Br300_0620	Fecho os olhos e aproveito a brisa.
+	E05_Scene030_Br300_0630	. . .
+	E05_Scene030_Br310_0610	Acho que vou comer mais biscoitos.
+	E05_Scene030_Br310_0620	O barulhinho crocante é bem satisfatório.
+	E05_Scene030_Br310_0630	Acabo chegando ao fundo do pacote.
+	E05_Scene030_Br320_0610	Eu devia ir também.
+	E05_Scene030_Br320_0620	Não faz sentido perder tempo.
+	E05_Scene040_Br010_0020	Vou pro Esconderijo conversar com o Robô.
+	E05_Scene040_Br010_0030	Encontro ele analisando um mapa na tela de comunicações.
+	E05_Scene040_Br010_0040	Eve Atômica, não estou totalmente confiante na nossa cobertura do setor sudoeste.
+	E05_Scene040_Br010_0050	O que você acha?
+	E05_Scene040_Br010_0060	Não podemos estar em todos os lugares ao mesmo tempo.
+	E05_Scene040_Br010_0070	Não me entenda mal...
+	E05_Scene040_Br010_0080	Sua eficiência e capacidade de resposta são... impressionantes.
+	E05_Scene040_Br010_0090	Você me ouviu?
+	E05_Scene040_Br020_0050	Ainda estou preocupada...
+	E05_Scene040_Br020_0060	E não consigo entender o que há com você.
+	E05_Scene040_Br030_0130	O que está acontecendo de verdade?
+	E05_Scene040_Br030_0140	A Universa vem me seguindo há semanas.
+	E05_Scene040_Br030_0150	<i>Eu</i> fui quem trouxe ela.
+	E05_Scene040_Br030_0160	A gente combinou que, assim que a ameaça à Terra fosse neutralizada, eu poderia falar com ela.
+	E05_Scene040_Br030_0170	E está neutralizada. Ela está contida, certo?
+	E05_Scene040_Br030_0180	O que exatamente você espera que eu faça por você?
+	E05_Scene040_Br030_0190	Me diz onde ela está.
+	E05_Scene040_Br030_0200	É alguma "instalação", então imagino que o governo esteja envolvido.
+	E05_Scene040_Br040_0130	Você está escondendo alguma coisa.
+	E05_Scene040_Br040_0140	Você costuma ser mais direto do que isso.
+	E05_Scene040_Br040_0160	Por que não pode me dizer onde ela está?
+	E05_Scene040_Br040_0170	Receio que seja informação confidencial.
+	E05_Scene040_Br040_0180	Confidencial por ordem de quem?
+	E05_Scene040_Br040_0190	Não tenho autorização para dizer.
+	E05_Scene040_Br040_0200	Mas se <i>você</i> não é independente, isso significa que eu estou trabalhando pra eles por tabela!
+	E05_Scene040_Br040_0210	A equipe inteira está! Nós merecemos saber!
+	E05_Scene040_Br040_0220	Sinto muito, Eve Atômica... mas simplesmente não é sua prerrogativa ditar as operações da Equipe.
+	E05_Scene040_Br040_0230	Por que você está fazendo isso?
+	E05_Scene040_Br040_0240	Eles estão te pagando?
+	E05_Scene040_Br040_0260	Certas organizações têm alcance e influência que estão simplesmente além dos da Equipe Jovem.
+	E05_Scene040_Br040_0290	Tipo o governo?
+	E05_Scene040_Br040_0300	Eu compreendo que você anseie por maior autonomia, Eve Atômica...
+	E05_Scene040_Br050_0130	Você está protegendo o seu contato.
+	E05_Scene040_Br050_0140	Quem é? Por que não me conta?
+	E05_Scene040_Br050_0150	São os mesmos canalhas do governo que me transformaram numa arma?
+	E05_Scene040_Br050_0160	São os caras que compraram o Rex dos pais dele?
+	E05_Scene040_Br050_0170	Quem pode ser, Robô?
+	E05_Scene040_Br050_0180	Que organização é <i>tão horrível</i> que você não consegue nem dizer o nome dela pra mim?
+	E05_Scene040_Br050_0190	Não!
+	E05_Scene040_Br050_0200	Não há nada de impróprio, Eve Atômica. Apenas sigiloso.
+	E05_Scene040_Br050_0210	Entre outros fatores, a instalação governamental está equipada para a contenção a longo prazo de forças de alto poder.
+	E05_Scene040_Br050_0220	O esconderijo da Equipe Jovem, não.
+	E05_Scene040_Br050_0230	É verdade, mas...
+	E05_Scene040_Br050_0240	O povo da Universa pode morrer.
+	E05_Scene040_Br050_0300	Você não <I>sabe</i> disso, Eve Atômica.
+	E05_Scene040_Br050_0310	Esse é exatamente o meu ponto.
+	E05_Scene040_Br060_0060	Eu não vim aqui pra falar sobre isso.
+	E05_Scene040_Br070_0060	Você está pensando em recrutar?
+	E05_Scene040_Br080_0060	Ainda estou mais preocupada com a Universa.
+	E05_Scene040_Br090_0090	Por favor, podemos falar sobre a Universa?
+	E05_Scene040_Br090_0100	Ela está contida agora, então podemos entrevistá-la, certo?
+	E05_Scene040_Br090_0110	Eu preferiria que você deixasse esse assunto de lado.
+	E05_Scene040_Br100_0080	Você parece diferente ultimamente.
+	E05_Scene040_Br100_0090	Então, o que realmente está na sua cabeça?
+	E05_Scene040_Br100_0100	Você tem muitas qualidades fortes de liderança, Eve Atômica.
+	E05_Scene040_Br100_0110	Pensei que uma oportunidade para considerar os desafios da Equipe...
+	E05_Scene040_Br100_0120	Para oferecer sua opinião...
+	E05_Scene040_Br100_0130	Pudesse ajudá-la a se concentrar no seu trabalho aqui.
+	E05_Scene040_Br100_0140	Ao contrário do quê?
+	E05_Scene040_Br100_0160	Não quis dizer que você deveria assumir mais tarefas.
+	E05_Scene040_Br100_0161	Eu queria encorajá-la a se firmar <i>dentro</i> da Equipe Jovem...
+	E05_Scene040_Br100_0162	Em oposição a algumas das suas iniciativas mais... <i>independentes</i>.
+	E05_Scene040_Br100_0200	Você quer dizer a Universa?
+	E05_Scene040_Br110_0180	Você está trabalhando pra alguém?
+	E05_Scene040_Br120_0190	Me diz quem está mantendo ela presa.
+	E05_Scene040_Br130_0140	Você sabe que eu tenho que terminar o ensino médio...
+	E05_Scene040_Br140_0240	Eles estão te ameaçando?
+	E05_Scene040_Br140_0250	Não.
+	E05_Scene040_Br150_0240	A Universa ainda pode ser perigosa.
+	E05_Scene040_Br160_0240	A Universa pode ser uma aliada da Terra.
+	E05_Scene040_Br170_0240	Passei a vida inteira evitando o governo.
+	E05_Scene040_Br170_0250	Meu contato é confiável.
+	E05_Scene040_Br170_0260	Estou pedindo que confie em mim.
+	E05_Scene040_Br170_0270	Eu tenho pesadelos com as coisas que eles fazem.
+	E05_Scene040_Br170_0280	Eles vão machucar ela.
+	E05_Scene040_Br180_0270	Tipo algum bilionário esquisito?
+	E05_Scene040_Br180_0280	Não. Disso eu posso assegurar.
+	E05_Scene040_Br190_0320	Eu só quero conversar com ela.
+	E05_Scene040_Br190_0330	Se você pudesse falar com ela, isso a ajudaria a concentrar melhor a sua mente em suas responsabilidades?
+	E05_Scene040_Br190_0340	Sim! O que for preciso!
+	E05_Scene040_Br190_0420	Muito bem.
+	E05_Scene040_Br190_0430	Posso solicitar acesso para que você converse com a Universa.
+	E05_Scene040_Br190_0440	Mas não há garantia de que será concedido.
+	E05_Scene040_Br190_0450	Longe disso.
+	E05_Scene040_Br190_0460	Obrigada.
+	E05_Scene040_Br190_0470	Era tudo que eu precisava ouvir!
+	E05_Scene040_Br190_0480	Muito bem.
+	E05_Scene040_Br200_0340	Eu não estou sem foco!
+	E05_Scene040_Br200_0350	Você já concluiu o levantamento dos danos que a sua altercação com a Universa causou outro dia?
+	E05_Scene040_Br200_0360	Sim...
+	E05_Scene040_Br200_0370	Então presumo que todos os danos tenham sido reparados?
+	E05_Scene040_Br200_0380	Vão ser.
+	E05_Scene040_Br200_0390	Aqueles inocentes desafortunados, sem um teto firme sobre suas cabeças...
+	E05_Scene040_Br200_0400	Isso não é típico de você.
+	E05_Scene040_Br200_0410	Está sob controle. Vou pedir ajuda pro Rex.
+	E05_Scene040_Br210_0340	Que responsabilidades?
+	E05_Scene040_Br220_0360	Nada que eu não dê conta.
+	E05_Scene040_Br230_0380	Não.
+	E05_Scene040_Br240_0460	Se é o melhor que você pode fazer.
+	E05_Scene040_Br240_0470	Vou aceitar o que der.
+	E05_Scene040_Br250_0490	Saio disparada dali antes que ele possa mudar de ideia.
+	E05_Scene060_Br010_0020	Vou pra escola falar com a Hiles.
+	E05_Scene060_Br010_0030	Os corredores estão silenciosos. Estranho estar aqui no fim de semana.
+	E05_Scene060_Br010_0040	Mas a Hiles está aqui, corrigindo relatórios de laboratório.
+	E05_Scene060_Br010_0050	Ela é dedicada.
+	E05_Scene060_Br010_0060	Ela deve gostar mesmo de dar aula pra estar aqui no fim de semana.
+	E05_Scene060_Br010_0090	Aham.
+	E05_Scene060_Br010_0100	Ela ergue o olhar, assustada.
+	E05_Scene060_Br010_0160	Ah, <i>Eve</i>.
+	E05_Scene060_Br010_0170	Não esperava ver você aí.
+	E05_Scene060_Br010_0171	Ela guarda depressa alguns diagramas em que estava trabalhando... estruturas de Lewis e uma tecnologia que eu não reconheço.
+	E05_Scene060_Br010_0180	Você parece preocupada.
+	E05_Scene060_Br010_0190	Ah, querida... você deve estar tão triste pelo Todd.
+	E05_Scene060_Br010_0200	Vocês eram amigos, não eram?
+	E05_Scene060_Br010_0220	Não exatamente...
+	E05_Scene060_Br010_0230	Mas ainda assim mexe muito com a gente, não é?
+	E05_Scene060_Br010_0250	Você precisa conversar?
+	E05_Scene060_Br010_0300	Nem imagino como tem sido pra todos vocês terem que assistir a isso no noticiário.
+	E05_Scene060_Br010_0310	Um lenço?
+	E05_Scene060_Br010_0320	Obrigada.
+	E05_Scene060_Br020_0030	Minha curiosidade foi aguçada. O que é?
+	E05_Scene060_Br020_0400	Algo que eu ouvi o Todd dizer...
+	E05_Scene060_Br020_0410	Em um dos feeds de notícias, ele disse: "A escola fez isso".
+	E05_Scene060_Br020_0420	Ah, em um dos "feeds". Hmm.
+	E05_Scene060_Br020_0430	Mas por que ele diria isso?
+	E05_Scene060_Br030_0050	Ela é estranha.
+	E05_Scene060_Br030_0060	Será que ela sai desse lugar alguma vez?
+	E05_Scene060_Br030_0070	Talvez ela só não trabalhe tão rápido assim?
+	E05_Scene060_Br040_0050	Será que ela se sente sozinha?
+	E05_Scene060_Br040_0060	Até professores têm planos pro fim de semana...
+	E05_Scene060_Br040_0070	Não têm?
+	E05_Scene060_Br050_0400	Esse galão vazio que encontrei no parque.
+	E05_Scene060_Br050_0410	Encontrei perto de onde o incidente aconteceu.
+	E05_Scene060_Br050_0430	Você sabe o que é?
+	E05_Scene060_Br050_0440	Ah, claro. É um solvente.
+	E05_Scene060_Br050_0450	Bem comum. Tenho um armário cheio disso!
+	E05_Scene060_Br050_0460	Mas você está dizendo que encontrou isso perto do local da bomba? Era uma bomba <i>quími--</i>
+	E05_Scene060_Br050_0600	Vem um barulho dos fundos da sala, parecido com metal raspando.
+	E05_Scene060_Br050_0610	*Tosse*
+	E05_Scene060_Br050_0620	O que foi isso?
+	E05_Scene060_Br050_0630	Nossa. Devo estar pegando um resfriado.
+	E05_Scene060_Br050_0650	O que você estava dizendo mesmo?
+	E05_Scene060_Br050_0660	Você sabe alguma coisa sobre como essas bombas funcionam?
+	E05_Scene060_Br050_0700	Não acho que a escola gostaria que eu ficasse dando instruções de como fazer bombas para os alunos.
+	E05_Scene060_Br060_0400	Este foi o último lugar em que viram o Todd.
+	E05_Scene060_Br060_0410	Tenho quase certeza de que a detenção foi o último lugar em que viram ele.
+	E05_Scene060_Br060_0420	Você pode ter sido a última pessoa com quem ele falou.
+	E05_Scene060_Br060_0430	Nossa. Esse é um pensamento bem pesado.
+	E05_Scene060_Br060_0440	Ele disse alguma coisa?
+	E05_Scene060_Br070_0410	Da última vez que me lembro de vê-lo, era <i>você</i> quem estava ajudando ele com Shakespeare, não era?
+	E05_Scene060_Br070_0420	Estranho, agora que penso nisso.
+	E05_Scene060_Br070_0430	Eu vi suas notas de inglês... nada de especial.
+	E05_Scene060_Br070_0450	Consegue pensar em algum motivo pra ele ter sido alvo?
+	E05_Scene060_Br070_0540	Ele provavelmente só estava no lugar errado na hora errada.
+	E05_Scene060_Br070_0550	Pra abrirem o peito dele feito um açougue e enfiarem uma bomba?!
+	E05_Scene060_Br070_0560	Desculpa, você disse "açougue"?
+	E05_Scene060_Br070_0570	Sim, tipo implantada cirurgicamente na pele dele.
+	E05_Scene060_Br070_0580	Isso me parece uma operação bem mais delicada do que um serviço de açougueiro.
+	E05_Scene060_Br070_0590	Dá até pra dizer que exigiria muito refinamento...
+	E05_Scene060_Br080_0440	Ah, então é sobre isso?
+	E05_Scene060_Br080_0450	Você está preocupada que <i>nós</i> possamos correr algum tipo de perigo?
+	E05_Scene060_Br080_0460	Isso é muito gentil da sua parte.
+	E05_Scene060_Br080_0470	E compreensível diante das circunstâncias.
+	E05_Scene060_Br080_0480	Mas você está segura aqui, Eve.
+	E05_Scene060_Br080_0490	E você tem tão pouco em comum com o Todd.
+	E05_Scene060_Br080_0500	O que você quer dizer com isso?
+	E05_Scene060_Br080_0510	Você acha que ele foi um alvo pessoal?
+	E05_Scene060_Br080_0520	Ah!
+	E05_Scene060_Br080_0530	Ah, não...
+	E05_Scene060_Br090_0090	Sra. Hiles?
+	E05_Scene060_Br100_0090	Devo dar uma espiada pra ver se ela está ocupada.
+	E05_Scene060_Br100_0100	Observo ela se levantar e caminhar até a porta nos fundos da sala.
+	E05_Scene060_Br100_0110	Ela abre a porta...
+	E05_Scene060_Br100_0120	E sussurra algo ininteligível.
+	E05_Scene060_Br100_0130	Que estranho. Achei que aquilo fosse um depósito.
+	E05_Scene060_Br100_0140	Ela se vira e me vê.
+	E05_Scene060_Br100_0150	!
+	E05_Scene060_Br110_0200	Ah, querida... você deve estar tão assustada com aquela ameaça de bomba em que o Todd se envolveu.
+	E05_Scene060_Br110_0210	É, é bem assustador.
+	E05_Scene060_Br110_0220	É difícil às vezes quando as coisas parecem aleatórias, não é?
+	E05_Scene060_Br110_0230	Mas acho que você não seria humana se não estivesse com medo.
+	E05_Scene060_Br110_0240	Pra ser sincera, eu também estou com medo.
+	E05_Scene060_Br110_0250	Do que você tem medo?
+	E05_Scene060_Br110_0320	Eu só quero o melhor pros meus alunos... todos vocês...
+	E05_Scene060_Br110_0330	E com certeza não é isso!
+	E05_Scene060_Br110_0340	Eu queria que houvesse algo significativo que eu pudesse fazer para ajudar.
+	E05_Scene060_Br110_0350	Posso perguntar uma coisa pra você?
+	E05_Scene060_Br110_0360	Claro. Sobre o quê?
+	E05_Scene060_Br120_0500	Você sabe de alguma coisa?
+	E05_Scene060_Br130_0200	Vocês provavelmente estudam juntos desde que eram bebês.
+	E05_Scene060_Br140_0620	Você está bem?
+	E05_Scene060_Br140_0630	Estou bem. Os zeladores estavam reorganizando o depósito mais cedo.
+	E05_Scene060_Br140_0640	Levantou muita poeira.
+	E05_Scene060_Br150_0270	Estou com mais raiva do que qualquer outra coisa.
+	E05_Scene060_Br150_0280	Acho que essa é uma reação natural.
+	E05_Scene060_Br150_0290	Sinta seus sentimentos. É bom botar pra fora.
+	E05_Scene060_Br150_0300	Para ser sincera, eu também estou com raiva!
+	E05_Scene060_Br150_0310	Do que você está com raiva?
+	E05_Scene060_Br160_0270	Estou tentando descobrir quem fez isso.
+	E05_Scene060_Br160_0280	Por isso queria falar com você.
+	E05_Scene060_Br160_0320	Acho que pode ter ligação com a escola.
+	E05_Scene060_Br160_0330	Você acha o quê?!
+	E05_Scene060_Br160_0340	Não sei por que estou surpresa. O seu armá--
+	E05_Scene060_Br160_0350	O quê?
+	E05_Scene060_Br170_0220	Faz um tempo.
+	E05_Scene060_Br170_0230	Faço que sim com a cabeça.
+	E05_Scene060_Br170_0240	Algo me diz para simplesmente entrar na onda.
+	E05_Scene060_Br180_0220	Eu não conhecia ele direito.
+	E05_Scene060_Br180_0230	Além daquela história da detenção.
+	E05_Scene060_Br180_0240	Pelo que me sinto mal agora.
+	E05_Scene060_Br190_0230	Ah, devo ter interpretado errado.
+	E05_Scene060_Br190_0240	Ainda assim, parece que tem algo na sua cabeça...
+	E05_Scene060_Br200_0660	Você sabe onde alguém conseguiria o solvente praquela bomba?
+	E05_Scene060_Br200_0670	Os suprimentos são rigorosamente controlados...
+	E05_Scene060_Br200_0680	Uso médico, educacional...
+	E05_Scene060_Br200_0690	Enfim...
+	E05_Scene060_Br210_0660	Aquele barulho parecia de algo raspando.
+	E05_Scene060_Br210_0670	Tipo um som metálico.
+	E05_Scene060_Br210_0680	E você estava falando com alguém lá dentro antes?
+	E05_Scene060_Br210_0690	Minha querida, acho que o estresse está mesmo mexendo com você.
+	E05_Scene060_Br220_0310	Acho que pode ter ligação com a escola.
+	E05_Scene060_Br230_0360	Desculpe, é que tudo isso é tão chocante.
+	E05_Scene060_Br230_0370	Não acha que deveria deixar o trabalho de detetive para os profissionais, querida?
+	E05_Scene060_Br230_0371	Eve, vou te contar um segredo de antes de eu ser professora.
+	E05_Scene060_Br230_0380	Quer dizer... a menos que você tenha encontrado algo interessante.
+	E05_Scene060_Br230_0390	Você encontrou?
+	E05_Scene060_Br240_0680	Eu não ouvi nada.
+	E05_Scene060_Br240_0750	Ouço o barulho de novo.
+	E05_Scene060_Br240_0760	. . .
+	E05_Scene060_Br240_0770	Escute, Eve... sei que isso é avassalador.
+	E05_Scene060_Br240_0780	E entendo que você queira ajudar.
+	E05_Scene060_Br240_0790	Mas acho que você está se deixando levar.
+	E05_Scene060_Br240_0791	Você trabalhou pro exército, né?
+	E05_Scene060_Br240_0792	Ah, não! Não tenho disciplina para isso! Sou uma mente criativa, como você!
+	E05_Scene060_Br240_0793	Trabalhei para uma empresa de engenharia... uma <i>fornecedora</i> militar.
+	E05_Scene060_Br240_0794	Tipo... você... fazia... armas?
+	E05_Scene060_Br240_0795	Entre outras coisas, mas <i>esse</i> não é o segredo.
+	E05_Scene060_Br240_0796	Vou te contar o que David Steven, meu chefe na época, me ensinou...
+	E05_Scene060_Br240_0797	Tá bom...
+	E05_Scene060_Br240_0798	Ela baixa a voz até virar um sussurro.
+	E05_Scene060_Br240_0799	<i>Às vezes é melhor não fazer tantas perguntas.</i>
+	E05_Scene060_Br240_0800	Nós conhecemos o Todd. Podemos ajudar.
+	E05_Scene060_Br240_0801	Certo. Entendi.
+	E05_Scene060_Br240_0802	Boa garota.
+	E05_Scene060_Br240_0830	O barulho fica mais alto.
+	E05_Scene060_Br240_0840	Foi um prazer conversar, mas eu preciso ir.
+	E05_Scene060_Br240_0850	Ela me apressa para fora da sala.
+	E05_Scene060_Br250_0270	Ele era só um garoto.
+	E05_Scene060_Br250_0280	Pobre alma.
+	E05_Scene060_Br250_0290	Ninguém merece isso.
+	E05_Scene060_Br250_0801	Por que isso?
+	E05_Scene060_Br250_0802	Eve, você não deveria ser a minha melhor aluna?
+	E05_Scene060_Br260_0270	Que tipo de pessoa explodiria um garoto?
+	E05_Scene060_Br260_0280	Sei que parece que seria mais reconfortante se soubéssemos.
+	E05_Scene060_Br260_0290	Mas acho importante não tirar conclusões precipitadas.
+	E05_Scene060_Br260_0300	Tem alguém explodindo alunos!
+	E05_Scene060_Br260_0310	Sei que parece sem sentido, mas o fato de simplesmente não termos todas as respostas é justamente o meu ponto.
+	E05_Scene060_Br260_0801	Coisa estranha pra uma engenheira dizer.
+	E05_Scene060_Br270_0320	Eu estou bem.
+	E05_Scene060_Br270_0801	Então você <i>fazia</i> mesmo armas?
+	E05_Scene060_Br280_0300	Por isso estou tentando descobrir mais.
+	E05_Scene060_Br280_0310	Sério? E como você está fazendo isso?
+	E05_Scene060_Br290_0400	Não sei se dá em muita coisa.
+	E05_Scene060_Br290_0410	Eu estava meio que esperando um conselho seu.
+	E05_Scene060_Br300_0800	Tem algo de errado aqui.
+	E05_Scene060_Br310_0860	A porta bate atrás de mim.
+	E05_Scene060_Br310_0870	Fico parada no corredor, repensando tudo.
+	E05_Scene060_Br310_0890	Será que ela está escondendo alguém naquele depósito?
+	E05_Scene060_Br310_0900	A Hiles está agindo de um jeito muito estranho.
+	E05_Scene060_Br310_0910	O Mark precisa saber disso.
+	E05_Scene060_Br310_0920	Mando uma mensagem pra ele me encontrar nos fundos.
+	E05_Scene060_Br330_0880	O que era aquele barulho?
+	E05_Scene060_Br330_0890	Parecia estar incomodando mesmo ela.
+	E05_Scene060_Br340_0880	O que ela quis dizer com <i>refinamento</i>?
+	E05_Scene060_Br340_0890	Quase pareceu que ela admirava quem fez a bomba.
+	E05_Scene060_Br350_0880	Ela tem muito daquele solvente.
+	E05_Scene060_Br350_0890	Será que ela notaria se faltassem alguns frascos?
+	E05_Scene060_HilesChat_BP_AE_DefaultDialogue_Player_C_3	Nós conhecíamos o Todd. Podemos ajudar.
+	E05_Scene060_HilesChat_BP_AE_DefaultDialogue_Player_C_4	Com quem ela estava falando quando eu entrei?
+	E05_Scene070_Br010_0010	Vou direto para a caçamba de lixo e troco de roupa assim que fico fora de vista.
+	E05_Scene070_Br010_0020	Ei!
+	E05_Scene070_Br010_0030	"Caçamba, agora?" Mensagens de duas palavras dão medo. O que houve?
+	E05_Scene070_Br010_0040	Acabei de falar com a Hiles.
+	E05_Scene070_Br010_0050	Acho que ela sabe de alguma coisa sobre quem colocou a bomba no Todd.
+	E05_Scene070_Br010_0060	Hiles? Tipo a "Deixa eu te ajudar com as inscrições da faculdade?"
+	E05_Scene070_Br010_0070	A <i>Sra. Hiles?</i> Nossa <i>professora de química</i>?
+	E05_Scene070_Br010_0080	Aquela com acesso a um laboratório cheio de produtos químicos e um passado em fornecedora militar?
+	E05_Scene070_Br010_0090	Bom, quando você coloca desse jeito...
+	E05_Scene070_Br010_0100	Me ajuda a revirar essa caçamba atrás de provas.
+	E05_Scene070_Br010_0110	Nós mergulhamos lá dentro. Ainda bem que o meu uniforme tem luvas.
+	E05_Scene070_Br010_0120	E aí, o que te fez desconfiar?
+	E05_Scene070_Br020_0030	Tem outra coisa me incomodando.
+	E05_Scene070_Br020_0140	Sabe aquela porta nos fundos da sala de química?
+	E05_Scene070_Br020_0150	O depósito?
+	E05_Scene070_Br020_0160	Era o que eu achava também.
+	E05_Scene070_Br020_0170	Mas quando entrei mais cedo, a Hiles estava falando com alguém lá dentro.
+	E05_Scene070_Br020_0180	Com quem?!
+	E05_Scene070_Br020_0190	Não sei. Mas ela pareceu bem surpresa quando se virou e me viu.
+	E05_Scene070_Br020_0200	Tipo, surpresa-contrariada.
+	E05_Scene070_Br020_0240	Ah, ei! Olha só isso!
+	E05_Scene070_Br020_0250	O Mark ergue um monte de tubos de PVC.
+	E05_Scene070_Br020_0260	Podem ser como os tubos que vi saindo do peito do Todd...
+	E05_Scene070_Br020_0270	Ou talvez seja só da aula de oficina. Não dá pra ter certeza.
+	E05_Scene070_Br030_0140	É esse galão específico de solvente...
+	E05_Scene070_Br030_0150	Aquele vazio que achamos no Parque?
+	E05_Scene070_Br030_0160	É do mesmo tipo que usamos nos laboratórios, certo?
+	E05_Scene070_Br030_0170	Isso não é suspeito por si só.
+	E05_Scene070_Br030_0180	Não, mas tinha um monte de frascos faltando na prateleira.
+	E05_Scene070_Br030_0190	E ela disse que, fora dali, é uma substância controlada.
+	E05_Scene070_Br030_0200	Precisaria de autorização pra conseguir.
+	E05_Scene070_Br030_0210	Ou de ajuda.
+	E05_Scene070_Br040_0140	Ela ficava tossindo pra abafar um barulho.
+	E05_Scene070_Br040_0150	Que tipo de barulho?
+	E05_Scene070_Br040_0160	Não sei. Tipo... uma serra?
+	E05_Scene070_Br040_0170	Uma furadeira?
+	E05_Scene070_Br040_0180	Tinha som de raspagem.
+	E05_Scene070_Br040_0190	Isso é... perturbador.
+	E05_Scene070_Br040_0200	Ok, isso é preocupante.
+	E05_Scene070_Br040_0210	Além disso, ela me alertou pra não fazer tantas perguntas.
+	E05_Scene070_Br050_0140	Era quase como se ela <i>apreciasse</i> quem colocou a bomba.
+	E05_Scene070_Br050_0150	Eu chamei o que fizeram com o Todd de serviço de açougueiro, e ela me corrigiu.
+	E05_Scene070_Br050_0160	Disse que a cirurgia teria exigido <i>refinamento</i>.
+	E05_Scene070_Br050_0170	É, isso é bem sinistro!
+	E05_Scene070_Br050_0180	Né? E frio.
+	E05_Scene070_Br050_0190	Uma virada brusca depois de: "Ah, docinho, deixa eu te ajudar com o seu luto".
+	E05_Scene070_Br050_0200	Ela realmente parece simpática <i>demais</i> às vezes.
+	E05_Scene070_Br050_0210	Então você também reparou nisso? Não é só impressão minha.
+	E05_Scene070_Br060_0150	Encontrei um vazio no parque.
+	E05_Scene070_Br060_0160	É do mesmo tipo que usamos nos nossos laboratórios.
+	E05_Scene070_Br070_0240	Minha mão encosta em alguma coisa mole.
+	E05_Scene070_Br070_0250	Eca! Isso é...
+	E05_Scene070_Br070_0260	Sanduíches de atum?
+	E05_Scene070_Br070_0270	Um mês inteiro deles, pelo aspecto.
+	E05_Scene070_Br070_0280	Não acho que dê pra usar isso pra nada.
+	E05_Scene070_Br070_0290	Mas isso sequer importa?
+	E05_Scene070_Br070_0300	Como assim?
+	E05_Scene070_Br070_0310	Pra que a gente precisa de <i>provas</i>?
+	E05_Scene070_Br070_0320	Você é a <i>Eve Atômica</i>, caramba.
+	E05_Scene070_Br070_0330	Se <i>você</i> acha que tem algo errado, já basta pra mim.
+	E05_Scene070_Br070_0340	Talvez eu esteja vendo coisa onde não tem.
+	E05_Scene070_Br070_0350	Ele ergue uma coisa dura e cinzenta.
+	E05_Scene070_Br070_0360	Claro. E talvez quem jogou fora essa coquilha tenha lavado antes.
+	E05_Scene070_Br070_0370	Não preciso checar duas vezes.
+	E05_Scene070_Br070_0380	Uau.
+	E05_Scene070_Br070_0390	Eu sei, tenho jeito com as palavras.
+	E05_Scene070_Br070_0400	Mais alguma coisa?
+	E05_Scene070_Br070_0410	Acho que a Hiles pode saber minha identidade secreta.
+	E05_Scene070_Br070_0420	Bom, então isso explica isto aqui.
+	E05_Scene070_Br070_0430	Ou isto explica aquilo?
+	E05_Scene070_Br070_0440	Ele ergue o meu livro de química.
+	E05_Scene070_Br070_0450	Os Maulers levaram isso quando invadiram o esconderijo!
+	E05_Scene070_Br070_0460	Tem uma foto sua com o Rex grudada nisso com... vamos combinar de chamar de chiclete?
+	E05_Scene070_Br070_0470	Por que os Maulers jogariam isso fora <i>aqui</i>?
+	E05_Scene070_Br070_0480	Será que eles estão chantageando a Hiles?
+	E05_Scene070_Br070_0490	Usando ela pra descobrir nossas identidades civis?
+	E05_Scene070_Br070_0500	Não parece que eles teriam paciência pra isso.
+	E05_Scene070_Br070_0510	O que eles ganham com isso?
+	E05_Scene070_Br070_0520	É melhor a gente voltar lá pra dentro e descobrir o que está rolando.
+	E05_Scene070_Br080_0340	Talvez tenha outra explicação.
+	E05_Scene070_Br090_0410	Nada específico. Só estou com um pressentimento muito ruim sobre isso.
+	E05_Scene070_Br090_0420	Já basta pra mim. Vamos lá.
+	E05_Scene070_Br090_0450	A gente precisa investigar aquela sala secreta.
+	E05_Scene070_Br100_0450	A gente precisa investigar aquele barulho de algo rangendo.
+	E05_Scene070_Br110_0450	Onde tem um milhão de galões vazios de solvente...
+	E05_Scene070_Br110_0460	Tem uma solução?
+	E05_Scene070_Br110_0470	Ah, gostei dessa! Essa foi boa.
+	E05_Scene070_Br120_0480	Será que a Hiles está trabalhando pra eles?
+	E05_Scene070_Br120_0490	Pra fazer o quê? Eles não são gênios da bioquímica?
+	E05_Scene070_Br120_0500	Ela dá aula de química pra <i>mim</i>.
+	E05_Scene080_Br010_0010	Corremos de volta pra sala de química e, como era de se esperar...
+	E05_Scene080_Br010_0020	Os Maulers estão lá, levando um gerador elétrico pesado pra sala dos fundos.
+	E05_Scene080_Br010_0030	Nunca devia ter aceitado esse trabalho.
+	E05_Scene080_Br010_0040	Relaxa. Acaba hoje.
+	E05_Scene080_Br010_0050	*Arfa!*
+	E05_Scene080_Br010_0060	Parece que seu instinto estava certo.
+	E05_Scene080_Br010_0070	E a sua pesquisa.
+	E05_Scene080_Br010_0080	Só descobriram isso agora?
+	E05_Scene080_Br010_0090	Depois da bagunça que deixamos naquele "esconderijo"?
+	E05_Scene080_Br010_0100	<i>Foram</i> vocês, então. Como é que vocês acharam lá?
+	E05_Scene080_Br010_0110	Fácil. Olhamos pra cima.
+	E05_Scene080_Br010_0120	Vocês não são lá muito cuidadosos voando.
+	E05_Scene080_Br010_0130	. . .
+	E05_Scene080_Br010_0140	Relaxa. Não estamos nem aí pra <i>Equipe Jovem</i>.
+	E05_Scene080_Br010_0150	Aliás, que tipo de nome é esse?
+	E05_Scene080_Br010_0160	Parece nome de boy band.
+	E05_Scene080_Br010_0170	Espera, vocês estão trabalhando pra--
+	E05_Scene080_Br010_0271	Você está trabalhando pro David Steven?
+	E05_Scene080_Br010_0273	Ele vai desejar que eu estivesse.
+	E05_Scene080_Br020_0080	Ele disse "trabalho". Será que <i>eles</i> trabalham pra--
+	E05_Scene080_Br020_0180	De repente, a Hiles sai da sala dos fundos segurando vários tubos.
+	E05_Scene080_Br020_0190	Ah, aí estão vocês.
+	E05_Scene080_Br020_0200	Eu estava mesmo me perguntando quando vocês iam voltar.
+	E05_Scene080_Br020_0210	Eve, minha aluna mais brilhante! Ou devo dizer, <i>Eve Atômica</i>?
+	E05_Scene080_Br020_0220	Achei que talvez você pudesse... me dar aulas particulares?
+	E05_Scene080_Br020_0221	Engraçadinha. Mas já é tarde demais pra bajulação.
+	E05_Scene080_Br020_0240	Isso é uma pergunta retórica?
+	E05_Scene080_Br020_0241	Achei que você fosse a inteligente aqui.
+	E05_Scene080_Br020_0242	Você realmente não sabe qual é o meu plano?
+	E05_Scene080_Br020_0243	Ou você só está fazendo aquele jeito irritante de falar em que tudo parece uma pergunta?
+	E05_Scene080_Br020_0244	Aff. Garotas do ensino médio.
+	E05_Scene080_Br020_0245	O Invencível dá um passo à frente.
+	E05_Scene080_Br020_0246	O que é isso? Um cavaleiro de armadura?
+	E05_Scene080_Br020_0250	Ela estala os dedos.
+	E05_Scene080_Br020_0260	Sem problema. Eu também tenho amigos.
+	E05_Scene080_Br020_0270	Você não paga o suficiente pra gente ser amigo.
+	E05_Scene080_Br020_0271	De qualquer forma, essas plantas precisam estar na mesa do Steven antes de ele chegar na segunda, se eu quiser que isso dê certo.
+	E05_Scene080_Br020_0272	Achei que o David Steven tivesse demitido você.
+	E05_Scene080_Br020_0273	Você vai se arrepender de ter dito isso.
+	E05_Scene080_Br020_0280	Vocês dois-- Gêmeos Mauler-- eu tenho <i>muita</i> coisa pra fazer e pouco tempo. Cuidem deles.
+	E05_Scene080_Br020_0290	Ela volta pra sala dos fundos.
+	E05_Scene080_Br020_0300	Quer resolver isso lá fora?
+	E05_Scene080_Br020_0310	Com todo prazer.
+	E05_Scene080_Br030_0220	Você está fazendo outra bomba?
+	E05_Scene080_Br040_0220	Seja qual for o seu plano, pare!
+	E05_Scene090_Br010_0030	Explodir garotos? Baixo, até pra vocês.
+	E05_Scene090_Br010_0040	Você segue aquele. Eu fico com esse aqui!
+	E05_Scene090_Br010_0050	Essa é pelo Todd...
+	E05_Scene100_Br010_0040	Clone idiota.
+	E05_Scene100_Br010_0050	<i>Você</i> que aceitou esse trabalho. <i>Clone.</i>
+	E05_Scene100_Br010_0060	Estão demitidos.
+	E05_Scene100_Br010_0080	O resto é por minha conta. Sempre foi por minha conta.
+	E05_Scene110_Br010_0010	O que você fez consigo mesma?
+	E05_Scene110_Br010_0020	O que o mundo fez <i>comigo</i>?
+	E05_Scene110_Br010_0030	Você acha que eu simplesmente acordei hoje de manhã e decidi...
+	E05_Scene110_Br010_0040	Ela começa a rir.
+	E05_Scene110_Br010_0050	Isso é resultado de <i>anos</i> de planejamento.
+	E05_Scene110_Br010_0060	<i>Dezenas</i> de cirurgias discretas-- muitas delas feitas <i>sozinha</i>, vale dizer.
+	E05_Scene110_Br010_0070	Ela parece orgulhosa.
+	E05_Scene110_Br010_0080	Dou um passo à frente, e ela gira um botão perto da clavícula. O fluido começa a correr mais rápido.
+	E05_Scene110_Br010_0090	Você não entende nada sobre planejamento, não é... sobre esperar?
+	E05_Scene110_Br010_0100	Você é jovem demais, e tudo vem fácil demais pra você.
+	E05_Scene110_Br010_0110	Nem me faça começar a falar de solidão.
+	E05_Scene110_Br010_0120	Eu me sinto sozinha o tempo todo.
+	E05_Scene110_Br010_0130	Há! Deixa eu adivinhar...
+	E05_Scene110_Br010_0140	Ai, buá, meu namorado se atrasou quinze minutos...
+	E05_Scene110_Br010_0150	Ai, coitada de mim, sou uma adolescente e ninguém me entende...
+	E05_Scene110_Br020_0380	Os planos já estão a caminho da mesa do Dr. Steven.
+	E05_Scene110_Br020_0390	Quando eu for, e levar você junto comigo, vai ser mais do que suficiente pra finalmente chamar a atenção dele.
+	E05_Scene110_Br020_0450	Agora o Steven vai me notar, e a história vai se lembrar de mim.
+	E05_Scene110_Br030_0050	Perdeu tudo? O que você perdeu?
+	E05_Scene110_Br030_0210	O que eu não perdi?
+	E05_Scene110_Br030_0220	Eu dei duro na ciência por anos.
+	E05_Scene110_Br030_0230	Eu era a assistente de laboratório exemplar. Mantinha todo mundo organizado...
+	E05_Scene110_Br030_0240	Enviando os artigos, contribuindo com a minha pesquisa... mas, de algum jeito, meu nome sempre ficava de fora.
+	E05_Scene110_Br030_0250	Eu era muito bem paga, mas nunca recebia o crédito.
+	E05_Scene110_Br030_0260	Então aprendi a fazer meu trabalho <i>de verdade</i> à noite. Em segredo.
+	E05_Scene110_Br030_0270	Eu fazia horas extras. Era elogiada pela pontualidade. Pela frequência. Pela boa reputação com o comitê de submissões. Tudo, menos pela minha ciência.
+	E05_Scene110_Br030_0280	Eu era tipo o braço direito administrativo do diretor do laboratório, o Doutor David Steven.
+	E05_Scene110_Br030_0290	Eu sabia que tudo ia valer a pena quando minha pesquisa com explosivos finalmente se provasse.
+	E05_Scene110_Br030_0300	Só cometi um erro. Houve um incêndio. Meu trabalho saiu... não exatamente como eu pretendia...
+	E05_Scene110_Br030_0310	Me acusaram de roubar materiais do laboratório. Concordei em sair em silêncio, pra salvar a reputação da empresa.
+	E05_Scene110_Br030_0320	Perdi meu salário, meus colegas, acesso a materiais, espaço pra trabalhar, o respeito do David Steven... meu parceiro me deixou.
+	E05_Scene110_Br030_0330	Estou furiosa. Mas não estou parada esperando. Estou fazendo alguma coisa a respeito. Estou trabalhando.
+	E05_Scene110_Br030_0331	Estou furiosa. Mas não estou parada esperando. Estou fazendo alguma coisa a respeito. Estou trabalhando.
+	E05_Scene110_Br030_0332	Estou provando o meu valor. Eles vão se arrepender de terem <i>me</i> dispensado.
+	E05_Scene110_Br040_0120	Então o Todd foi só... prática?
+	E05_Scene110_Br040_0130	Todd não foi prática. Todd foi a <i>perfeição</i>.
+	E05_Scene110_Br040_0140	Ou pelo menos teria sido, se <i>você</i> não tivesse estragado tudo.
+	E05_Scene110_Br050_0070	Ela parece desesperada.
+	E05_Scene110_Br060_0150	Vamos ser realistas por um segundo--
+	E05_Scene110_Br060_0160	Ninguém ia sentir falta do Todd.
+	E05_Scene110_Br060_0170	Eu provavelmente até deixei a vida de alguns garotos mais fácil.
+	E05_Scene110_Br060_0180	Mas isso não vem ao caso.
+	E05_Scene110_Br060_0190	Minha técnica <i>funciona</i>. Funciona muito bem.
+	E05_Scene110_Br060_0200	E sempre ia funcionar. Eu só precisava de mais tempo.
+	E05_Scene110_Br060_0210	Eu já perdi tudo uma vez, e não vou perder tudo de novo.
+	E05_Scene110_Br060_0220	Se eu tiver que acabar com você, com o outro garoto, com os Maulers pra proteger a minha pesquisa, eu vou fazer.
+	E05_Scene110_Br060_0221	Se eu tiver que acabar com você, com o outro garoto, com os Maulers pra proteger a minha pesquisa, eu vou fazer.
+	E05_Scene110_Br060_0350	Hiles aperta um botão perto do cós. Um visor se acende no peito dela.
+	E05_Scene110_Br060_0360	De que adianta a sua pesquisa se você estiver morta?
+	E05_Scene110_Br060_0370	Eu serei a prova definitiva dela.
+	E05_Scene110_Br070_0400	Você não precisa fazer isso! Suas aulas--
+	E05_Scene110_Br070_0410	Eu <i>odeio</i> dar aula. Odeio esses laboratórios básicos. Odeio conversa fiada na sala dos professores. Eu não <i>suporto</i> os alunos... mas acho que isso é óbvio.
+	E05_Scene110_Br070_0420	Eu precisava de <i>alguma coisa</i> pra me sustentar enquanto terminava meu trabalho de verdade.
+	E05_Scene110_Br070_0430	Agora eu posso largar. Posso largar <i>tudo isso.</i>
+	E05_Scene110_Br080_0170	Provavelmente teria deixado a vida de alguns garotos mais fácil se eu tivesse conseguido.
+	E05_Scene110_Br080_0430	A história vai lembrar de você como uma maníaca.
+	E05_Scene110_Br080_0440	Esse seu Dr. Sei-Lá-O-Quê provavelmente nem vai notar.
+	E05_Scene110_Br080_0450	Você não está mudando nada.
+	E05_Scene110_Br080_0460	Você é só mais uma vilã revoltada.
+	E05_Scene110_Br090_0120	Você quer que eu sinta pena de você?
+	E05_Scene110_Br090_0130	Eu já sei que você não consegue.
+	E05_Scene110_Br090_0160	Você nunca perdeu nada.
+	E05_Scene110_Br090_0170	Na verdade, eu já perdi <i>muita</i> coisa.
+	E05_Scene110_Br090_0180	Minha família. A chance de ter uma vida normal.
+	E05_Scene110_Br090_0190	Sei.
+	E05_Scene110_Br090_0200	O que foi que você perdeu?
+	E05_Scene110_Br100_0440	Mas como você pode aproveitar a sua pesquisa se você--
+	E05_Scene110_Br100_0450	Eu gostei de <i>fazer</i> a pesquisa, e ela está <i>pronta</i>.
+	E05_Scene110_Br110_0170	O que foi que você perdeu?
+	E05_Scene110_Br120_0430	Não acho que isso vai acabar do jeito que você quer.
+	E05_Scene110_Br120_0440	O Invencível provavelmente está interceptando as suas plantas agora mesmo.
+	E05_Scene110_Br120_0470	E eu não vou deixar você me machucar, nem machucar mais ninguém.
+	E05_Scene110_Br120_0480	Não <I>qualquer um</I>. Só você.
+	E05_Scene110_Br120_0490	Ela estica a mão pro detonador.
+	E05_Scene110_Br120_0540	Eu vou me defender.
+	E05_Scene110_Br120_0560	Levar você comigo é a--
+	E05_Scene110_Br120_0590	. . .
+	E05_Scene110_Br120_0600	O Invencível volta.
+	E05_Scene110_Br120_0610	O que... aconteceu?
+	E05_Scene110_Br120_0620	Ela tinha outra bomba.
+	E05_Scene110_Br120_0630	Eu desarmei.
+	E05_Scene110_Br120_0660	Você está bem?
+	E05_Scene110_Br120_0670	Não se preocupe comigo.
+	E05_Scene110_Br120_0680	O que aconteceu com os Maulers?
+	E05_Scene110_Br120_0690	Alcancei eles. Peguei as plantas.
+	E05_Scene110_Br120_0691	O Robô está aqui. Ele chamou a polícia. Eles já devem estar a caminho da cadeia.
+	E05_Scene110_Br120_0692	O Robô se aproxima de mim com cautela. O Invencível nos dá espaço pra conversar.
+	E05_Scene110_Br120_0700	Eve Atômica, você está bem?
+	E05_Scene110_Br130_0360	Você é professora. O seu trabalho agora é importante.
+	E05_Scene110_Br130_0370	Que ironia, vindo de você. Você dormiu em todas as minhas aulas.
+	E05_Scene110_Br130_0430	Faça o que quiser. Eu não me importo.
+	E05_Scene110_Br130_0440	Você é só uma mulher-bomba com tecnologia de laboratório do ensino médio.
+	E05_Scene110_Br130_0450	Não tem nada de especial em você.
+	E05_Scene110_Br140_0440	Pra quem não gosta de dar aula, você se esforçava bastante. Sua pesquisa deve ter sido--
+	E05_Scene110_Br140_0450	Eu sei o que você está fazendo, e não vai funcionar comigo.
+	E05_Scene110_Br140_0460	É uma droga quando as pessoas não dão valor ao seu potencial.
+	E05_Scene110_Br140_0470	A mão dela treme enquanto ela estica o braço pro detonador.
+	E05_Scene110_Br140_0480	Você não precisa fazer isso.
+	E05_Scene110_Br140_0490	Está integrado cirurgicamente ao meu sistema circulatório.
+	E05_Scene110_Br140_0500	Não tem mais volta.
+	E05_Scene110_Br140_0510	Deixa eu ajudar.
+	E05_Scene110_Br140_0520	Eu não <i>quero</i> a sua ajuda.
+	E05_Scene110_Br150_0540	Eu vou desarmar a bomba.
+	E05_Scene110_Br150_0550	Agora eu sei exatamente o que fazer.
+	E05_Scene110_Br160_0570	Eu não quero isso!
+	E05_Scene110_Br160_0580	Ela desaba aos meus pés.
+	E05_Scene110_Br180_0630	Ela usou nela mesma.
+	E05_Scene110_Br180_0640	Eu--
+	E05_Scene110_Br180_0641	Isso é terrível.
+	E05_Scene110_Br180_0642	Eu—
+	E05_Scene110_UseanRPGactionaboutt010_0010	Deve ter doído perder tanta coisa.
+	E05_Scene120_Br010_0010	. . .
+	E05_Scene120_Br010_0020	Acho que estou em choque.
+	E05_Scene120_Br010_0030	Ela era uma professora sua?
+	E05_Scene120_Br010_0031	E do Invencível também-- Ela dava aula de química.
+	E05_Scene120_Br010_0032	Eu entendo, isso foi muito pessoal pra você.
+	E05_Scene120_Br010_0070	Você demonstrou bastante autocontrole ao capturar a Hiles viva.
+	E05_Scene120_Br020_0020	Vou ficar bem assim que eu destruir a pesquisa dela.
+	E05_Scene120_Br020_0021	Ela estava mesmo determinada a acabar com a gente. Mas os Maulers-- eles só queriam acesso à pesquisa dela e aos projetos do antigo emprego militar dela.
+	E05_Scene120_Br020_0022	Eu apreendi a pesquisa dela.
+	E05_Scene120_Br020_0030	Vou garantir que não caia em mãos erradas.
+	E05_Scene120_Br020_0031	Não vai destruir? Pra onde está levando?
+	E05_Scene120_Br020_0032	. . .
+	E05_Scene120_Br020_0033	Certo. Você não vai me contar. É assim que a gente trabalha agora.
+	E05_Scene120_Br020_0034	Isso será resolvido.
+	E05_Scene120_Br030_0020	Ainda bem que pegamos os Maulers.
+	E05_Scene120_Br030_0031	O importante é que vocês derrotaram os Maulers.
+	E05_Scene120_Br030_0032	Foi realmente impressionante. Vai dar muito trabalho contê-los, mas eles <i>serão</i> contidos.
+	E05_Scene120_Br040_0019	O Invencível volta.
+	E05_Scene120_Br040_0020	Tudo certo por aqui?
+	E05_Scene120_Br040_0030	Eu o puxo de lado, longe dos ouvidos do Robô.
+	E05_Scene120_Br040_0040	Eu realmente não sei.
+	E05_Scene120_Br040_0050	Você trabalharia pro governo algum dia?
+	E05_Scene120_Br040_0060	Não vejo por que não?
+	E05_Scene120_Br040_0070	Meu pai tem que trabalhar com eles às vezes. Ele tem... opiniões.
+	E05_Scene120_Br040_0080	Mas, como protetores da Terra, isso meio que não faz parte do pacote?
+	E05_Scene120_Br040_0090	Seu pai?
+	E05_Scene120_Br040_0100	Omni-Man.
+	E05_Scene120_Br040_0110	Ah, claro.
+	E05_Scene120_Br040_0130	Está brincando comigo? Você realmente não vê a semelhança?
+	E05_Scene120_Br040_0140	. . .
+	E05_Scene120_Br040_0150	Melhor não entrar nesse assunto agora. Enfim...
+	E05_Scene120_Br040_0160	Acho que isso é reconfortante.
+	E05_Scene120_Br040_0170	Que bom que pude ajudar.
+	E05_Scene120_Br040_0180	Voltamos para perto do Robô.
+	E05_Scene120_Br050_0030	Nossa...
+	E05_Scene120_Br050_0040	Eu realmente não sei.
+	E05_Scene120_Br060_0040	Sim, tudo bem.
+	E05_Scene120_Br070_0030	Foi realmente impressionante. Vai dar muito trabalho contê-los.
+	E05_Scene120_Br070_0031	Acho que eles não ligavam de verdade pras nossas identidades. Foi a Hiles que mandou eles fazerem isso.
+	E05_Scene120_Br070_0080	Vocês já fizeram mais do que o suficiente hoje. Eu cuido daqui pra frente.
+	E05_Scene120_Br070_0090	Na verdade, Robô, antes de eu ir, queria saber se posso falar com você sobre a Universa.
+	E05_Scene120_Br070_0100	Talvez. O que você gostaria de discutir?
+	E05_Scene120_Br080_0090	O Invencível volta.
+	E05_Scene120_Br080_0100	Você demonstrou seu comprometimento com a Equipe Jovem através das suas ações hoje, Eve Atômica.
+	E05_Scene120_Br080_0110	Obrigado a você também, Invencível.
+	E05_Scene120_Br080_0120	Não precisa me agradecer! Eu só estava seguindo a liderança da Eve-- hã, da Eve Atômica.
+	E05_Scene120_Br080_0130	Tentem não demorar. Quanto antes sairmos, mais cedo as equipes de limpeza podem começar.
+	E05_Scene120_Br080_0140	Ele decola.
+	E05_Scene120_Br080_0150	Isso foi... bem pesado. Você vai ficar bem??
+	E05_Scene120_Br080_0151	Vou sim. Talvez eu precise de um tempo.
+	E05_Scene120_Br080_0160	Checo meu celular. Nenhuma mensagem do Rex.
+	E05_Scene120_Br080_0170	Acho que não consigo ir direto pra casa depois disso.
+	E05_Scene120_Br080_0180	Quer ir comer alguma coisa?
+	E05_Scene120_Br080_0190	Desculpa. É péssima hora, mas eu tenho um encontro com a Amber.
+	E05_Scene120_Br080_0191	Sinto muito mesmo por não poder ficar. Isso parece meio... errado.
+	E05_Scene120_Br080_0192	Tudo bem.
+	E05_Scene120_Br080_0200	Tenho que ir me recompor e me preparar pra parecer... namorável.
+	E05_Scene120_Br080_0210	Ah, que legal, eu não sabia que você estava saindo com alguém.
+	E05_Scene120_Br080_0230	Eu meio que já estou atrasado.
+	E05_Scene120_Br080_0240	Ai, caramba.
+	E05_Scene120_Br080_0250	Tchau!
+	E05_Scene120_Br080_0260	Desculpa! Tchau!
+	E05_Scene120_Br080_0270	Ele já foi embora.
+	E05_Scene120_Br080_0280	Sigo meu caminho sozinha pra me distrair.
+	E05_Scene120_Br090_0110	Omni-Man?
+	E05_Scene120_Br090_0120	O famoso defensor da Terra...
+	E05_Scene120_Br090_0192	Eu vou ficar bem.
+	E05_Scene120_Br100_0160	Checo meu celular. Nenhuma mensagem.
+	E05_Scene120_Br100_0190	Vou ligar pra um dos meus outros amigos que entendem de trauma intenso.
+	E05_Scene120_Br100_0191	Eu...
+	E05_Scene120_Br100_0192	Tô brincando. Vai lá.
+	E05_Scene120_Br110_0180	Quer dar uma volta voando por aí?
+	E05_Scene120_Br120_0160	Não acredito que você não me contou isso antes.
+	E05_Scene120_Br120_0170	Você não perguntou.
+	E05_Scene120_Br130_0210	Quanto tempo você tem?
+	E05_Scene120_Br130_0220	Menos quinze minutos.
+	E05_Scene140_Br010_0020	Mando mensagem pro Rex nos encontrarmos e vou direto pra lanchonete. É o nosso lugar. Tenho certeza de que ele chega logo.
+	E05_Scene140_Br010_0030	Sento numa cabine e peço um café.
+	E05_Scene140_Br010_0040	Fico pensando nas coisas enquanto espero.
+	E05_Scene140_Br010_0050	Talvez a Hiles pudesse ter mudado.
+	E05_Scene140_Br010_0060	Com apoio suficiente, talvez ela pudesse ter sido reabilitada...
+	E05_Scene140_Br010_0070	Eu fiz a minha escolha.
+	E05_Scene140_Br010_0080	Ela teve o que mereceu.
+	E05_Scene140_Br010_0090	Nada.
+	E05_Scene140_Br010_0120	. . .
+	E05_Scene140_Br010_0130	Onde <i>está</i> o Rex? Já faz um tempão.
+	E05_Scene140_Br010_0140	De repente, a garçonete está parada bem na minha frente. Ela limpa a garganta.
+	E05_Scene140_Br010_0150	Ah, hã...
+	E05_Scene140_Br010_0160	Estou esperando o meu namorado...
+	E05_Scene140_Br010_0180	Dou uma olhada pra porta. Nem sinal do Rex.
+	E05_Scene140_Br010_0190	Já vou fazer o pedido.
+	E05_Scene140_Br010_0200	Ela bufa e vai embora.
+	E05_Scene140_Br010_0220	Mando uma mensagem pro Rex.
+	E05_Scene140_Br010_0230	já tô aqui na lanchonete
+	E05_Scene140_Br010_0240	Logo aparece uma notificação de "lida" perto da minha mensagem... mas ele continua sem responder.
+	E05_Scene140_Br010_0250	Que diabos?
+	E05_Scene140_Br010_0260	Será que ele está ocupado?
+	E05_Scene140_Br010_0270	Ele podia pelo menos dar um toque...
+	E05_Scene140_Br010_0280	A garçonete está por perto, concentrada em limpar o balcão.
+	E05_Scene140_Br010_0290	Pode me dar outro refil?
+	E05_Scene140_Br010_0300	Ela me ignora e vai pra cozinha.
+	E05_Scene140_Br010_0310	. . .
+	E05_Scene140_Br020_0050	Será que a Hiles consegue mudar?
+	E05_Scene140_Br020_0060	Com apoio suficiente, talvez ela possa ser reabilitada.
+	E05_Scene140_Br020_0070	Está nas mãos dela.
+	E05_Scene140_Br020_0080	Eu dei mais tempo pra ela. Quase não quero saber o que ela vai fazer com ele.
+	E05_Scene140_Br030_0050	A Hiles odiava os alunos dela.
+	E05_Scene140_Br030_0051	Por que ela fingia amar dar aula? Por que fingia <i>tanto</i>?
+	E05_Scene140_Br030_0052	É assim que <i>eu</i> aguento a escola.
+	E05_Scene140_Br030_0053	Não acredito que ela fez a gente passar por tudo aquilo pra impressionar um cara qualquer num laboratório.
+	E05_Scene140_Br030_0080	Devia ter só cumprido tabela.
+	E05_Scene140_Br040_0050	Pegamos os Maulers.
+	E05_Scene140_Br040_0070	É uma sensação muito boa.
+	E05_Scene140_Br040_0080	Aqueles caras são tão inteligentes quanto são durões.
+	E05_Scene140_Br070_0070	Ela fez a escolha dela.
+	E05_Scene140_Br070_0080	Ela teve a chance dela, e usou pra atacar literalmente crianças.
+	E05_Scene140_Br080_0070	Será que ela ao menos quer?
+	E05_Scene140_Br080_0080	Ela tem que conviver com o fracasso dela agora, mesmo que não queira.
+	E05_Scene140_Br090_0080	Eu também nunca gostei dela.
+	E05_Scene140_Br090_0081	E daí? Desde quando a gente precisa gostar um do outro? Estamos todos lá só pra cumprir uma obrigação.
+	E05_Scene140_Br100_0160	Estou esperando um amigo...
+	E05_Scene140_Br110_0160	Não consigo me decidir...
+	E05_Scene140_Br110_0170	Doce... salgado... Esses cardápios são gigantes!
+	E05_Scene140_Br120_0160	Pode completar meu café, por favor?
+	E05_Scene140_Br120_0170	Ela franze os lábios e enche minha caneca de novo.
+	E05_Scene140_Br130_0230	quer q eu peça pra vc?
+	E05_Scene140_Br140_0230	chega q horas?
+	E05_Scene140_Br150_0260	Será que ele está em apuros?
+	E05_Scene140_Br150_0270	Mas ele não olharia o celular se estivesse <i>realmente</i> em apuros...
+	E05_Scene140_Br150_0280	. . .
+	E05_Scene140_Br150_0300	Mandar outra mensagem.
+	E05_Scene140_Br150_0350	Mando outra mensagem pro Rex:
+	E05_Scene140_Br150_0360	alôôôôô?
+	E05_Scene140_Br150_0370	Nenhuma resposta chega.
+	E05_Scene140_Br160_0260	Será que ele ainda está bravo?
+	E05_Scene140_Br160_0270	Não vou pedir desculpa por precisar de um tempo pra mim...
+	E05_Scene140_Br170_0260	Vou dar um tempinho pra ele.
+	E05_Scene140_Br170_0270	Estou bem aqui. Tenho café.
+	E05_Scene140_Br180_0290	Com licença?
+	E05_Scene140_Br190_0290	Vou fazer meu próprio café então...
+	E05_Scene140_Br190_0300	Espremo um pouco de ketchup na minha caneca vazia e me preparo pra usar meus poderes-- discretamente.
+	E05_Scene140_Br190_0310	A garçonete volta... e olha pra minha caneca com cara de nojo.
+	E05_Scene140_Br190_0320	Ótimo. Agora eu sou a cliente esquisita que bebe ketchup.
+	E05_Scene140_Br190_0330	Hã, outro refil?
+	E05_Scene140_Br190_0340	Ela leva a caneca e me traz um café fresquinho.
+	E05_Scene140_Br200_0300	Esperar mais um pouco.
+	E05_Scene140_Br200_0310	Dois olhares irritados da garçonete e ainda nenhuma notícia do Rex.
+	E05_Scene140_Br200_0380	. . .
+	E05_Scene140_Br200_0390	Ouço murmúrios vindos de trás do balcão.
+	E05_Scene140_Br200_0400	A garçonete cochicha pro colega de trabalho, que olha pra mim e faz uma careta.
+	E05_Scene140_Br200_0410	Isso é tão constrangedor.
+	E05_Scene140_Br200_0450	Certo. Chega disso.
+	E05_Scene140_Br200_0460	Ele não vem.
+	E05_Scene140_Br200_0470	Tanto faz.
+	E05_Scene140_Br210_0360	vc tá me ignorando??
+	E05_Scene140_Br220_0360	preciso do meu namorado agora
+	E05_Scene140_Br230_0360	eu bem q precisava de um amigo agora
+	E05_Scene140_Br240_0330	Ops?
+	E05_Scene140_Br250_0330	. . .
+	E05_Scene140_Br260_0410	Vou encarar de volta.
+	E05_Scene140_Br260_0420	Ela se cala na hora e o colega dela vem me oferecer outro refil.
+	E05_Scene140_Br260_0430	Obrigada...
+	E05_Scene140_Br260_0440	Fico encarando o abismo líquido.
+	E05_Scene140_Br270_0460	Ele não é a minha única opção.
+	E05_Scene140_Br270_0480	Vou falar com...
+	E05_Scene140_Br270_0490	Kate.
+	E05_Scene140_Br270_0500	Ela tem estado mais amigável ultimamente...
+	E05_Scene140_Br270_0510	Do jeito da Kate de ser.
+	E05_Scene140_Br270_0520	Ela foi compreensiva sobre a Hiles mais cedo.
+	E05_Scene140_Br280_0460	Vou chamar outra pessoa!
+	E05_Scene140_Br280_0470	Não é como se eu <i>precisasse</i> dele.
+	E05_Scene140_Br290_0490	William.
+	E05_Scene140_Br290_0500	Eu devia ver como ele está-- essa semana também não deve ter sido fácil pra ele.
+	E05_Scene140_Br290_0510	Mando uma mensagem pra ele.
+	E05_Scene140_Br290_0520	Oi, Eve Wilkins!
+	E05_Scene140_Br290_0530	...Você queria mandar msg pro William, né? Não pro Mark?
+	E05_Scene140_Br290_0540	só passando pra saber como vc tá
+	E05_Scene140_Br290_0550	as coisas na escola têm sido... intensas
+	E05_Scene140_Br290_0560	Nem me diga
+	E05_Scene140_Br290_0570	pensei q vc talvez precisasse de companhia?
+	E05_Scene140_Br290_0580	awn, que amor
+	E05_Scene140_Br300_0490	Sério mesmo que não tem ninguém com quem eu possa conversar...?
+	E05_Scene140_Br300_0500	Dou um gole no meu café e ignoro o espaço vazio na minha frente.
+	E05_Scene140_Br300_0510	A garçonete pergunta se preciso de mais alguma coisa.
+	E05_Scene140_Br300_0520	Umas férias bem longas.
+	E05_Scene140_Br300_0530	Ela batuca no bloquinho de notas, impaciente.
+	E05_Scene140_Br300_0540	Outro refil.
+	E05_Scene140_Br300_0550	Ela revira os olhos antes de encher a xícara de novo.
+	E05_Scene140_Br300_0560	Mesmo com o café quente, eu sinto tanto frio.
+	E05_Scene140_Br300_0570	Saio assim que termino a caneca e pago a conta.
+	E05_Scene140_Br310_0500	Somos da mesma equipe.
+	E05_Scene140_Br310_0510	E ela me ajudou mesmo a vasculhar o parque outro dia.
+	E05_Scene140_Br320_0520	Ela talvez entenda o quão pesado foi o dia de hoje.
+	E05_Scene140_Br330_0530	Mando mensagem pra ela.
+	E05_Scene140_Br330_0540	Fica como não lida.
+	E05_Scene140_Br340_0520	Um namorado confiável.
+	E05_Scene140_Br350_0520	Um abraço.
+	E05_Scene140_Br360_0520	Uma vida normal.
+	E05_Scene140_Br370_0540	sim
+	E05_Scene140_Br370_0550	procurando companhia. tô na lanchonete
+	E05_Scene140_Br380_0540	quer me encontrar na lanchonete?
+	E05_Scene140_Br380_0560	Sério? Eu adoraria
+	E05_Scene140_Br380_0590	. . .
+	E05_Scene140_Br380_0600	Os três pontinhos ficam dançando ali por uma eternidade.
+	E05_Scene140_Br380_0610	É que eu meio que tenho um encontro...
+	E05_Scene140_Br380_0620	Na verdade, já tô no encontro agora
+	E05_Scene140_Br380_0630	Acho que devia guardar o celular
+	E05_Scene140_Br380_0640	Fica pra próxima?
+	E05_Scene140_Br380_0650	claro
+	E05_Scene140_Br380_0670	Até mais, Eve Wilkins!
+	E05_Scene140_Br390_0540	O prato mais gorduroso que vocês tiverem.
+	E05_Scene140_Br390_0550	Ela parece satisfeita por eu finalmente ter pedido alguma coisa.
+	E05_Scene140_Br390_0560	Fico mexendo a comida no prato quase tanto quanto como.
+	E05_Scene140_Br390_0570	Depois de transformar meus ovos numa cena de crime, eu vou embora.
+	E05_Scene140_Br400_0540	Só a conta.
+	E05_Scene140_Br400_0550	Ela parece aliviada.
+	E05_Scene140_Br400_0560	Pago e saio o mais rápido possível.
+	E05_Scene140_Br410_0650	aproveita!
+	E05_Scene140_Br420_0650	desculpa incomodar
+	E05_Scene140_Br420_0661	MDS você não tá incomodando nada.
+	E05_Scene150_Br010_0020	Não sobrou nada pra fazer além de ir pra casa e encarar meus pais.
+	E05_Scene150_Br010_0030	Me preparo na porta da cozinha. Sei que eles vão estar me esperando.
+	E05_Scene150_Br010_0040	Olha só quem finalmente chegou em casa!
+	E05_Scene150_Br010_0050	Sério, Sam! Você podia ter pelo menos ligado!
+	E05_Scene150_Br010_0060	Pra dizer o quê?
+	E05_Scene150_Br010_0070	Ah, sei lá-- que teve uma maldita <i>ameaça de bomba</i> na sua escola hoje?!
+	E05_Scene150_Br010_0080	Nós só precisamos saber que você está segura, querida.
+	E05_Scene150_Br010_0090	É sábado! Eu nem estava na aula. Além do mais...
+	E05_Scene150_Br010_0150	Eu estava segura hoje.
+	E05_Scene150_Br010_0160	Besteira! Você não está segura desde que tinha <i>pelo menos</i> doze anos.
+	E05_Scene150_Br010_0190	E onde estava a Equipe Jovem hoje?
+	E05_Scene150_Br010_0230	É. Nós tínhamos um acordo, e você quebrou!
+	E05_Scene150_Br010_0240	Eles não estudam na minha escola!
+	E05_Scene150_Br010_0260	Eu não estou gostando disso, Sam.
+	E05_Scene150_Br010_0270	Coisas demais têm simplesmente "acontecido" do nada ultimamente.
+	E05_Scene150_Br010_0280	Você está me chamando de mentirosa?
+	E05_Scene150_Br010_0290	Eu não saio por aí procurando coisas pra esconder de vocês.
+	E05_Scene150_Br010_0300	É difícil conversar com vocês.
+	E05_Scene150_Br010_0310	Vocês já pensaram em <I>não</I> gritar quando eu chego em casa?
+	E05_Scene150_Br010_0320	Eu não estou gritando!
+	E05_Scene150_Br010_0330	Ele só está <I>falando</I>, querida. Nós ficamos preocupados.
+	E05_Scene150_Br010_0470	Acho que consigo entender o ponto de vocês.
+	E05_Scene150_Br010_0480	Uma ligação de vez em quando não custaria nada.
+	E05_Scene150_Br010_0500	Vou tentar melhorar nisso.
+	E05_Scene150_Br010_0510	É tudo o que pedimos, querida.
+	E05_Scene150_Br010_0520	Será que é mesmo?
+	E05_Scene150_Br010_0530	Parece pedir bem pouco, em troca de casa e comida...
+	E05_Scene150_Br010_0540	O direito de ir e vir a hora que bem entende...
+	E05_Scene150_Br010_0550	Sem falar no sarcasmo sem fim.
+	E05_Scene150_Br010_0560	É assim que você agradece por querermos te manter segura?!
+	E05_Scene150_Br010_0570	É só nisso que vocês pensam?!
+	E05_Scene150_Br010_0580	Tem muito mais em jogo do que eu e a minha tal segurança.
+	E05_Scene150_Br010_0590	Se a vida de um jovem está em perigo, e meus poderes significam que eu posso ajudar...
+	E05_Scene150_Br010_0600	Eu tenho que ajudar!
+	E05_Scene150_Br010_0620	Não, Samantha!
+	E05_Scene150_Br010_0630	Você não está nos contando nenhuma novidade!
+	E05_Scene150_Br010_0640	Eu entendo que você sempre quer ajudar, querida. Não é isso.
+	E05_Scene150_Br010_0650	Mas nós simplesmente não achamos que precisa ser sempre você.
+	E05_Scene150_Br010_0660	Vamos concordar em discordar.
+	E05_Scene150_Br010_0670	Eu me viro pra ir embora.
+	E05_Scene150_Br010_0680	Não vire as costas pra mim.
+	E05_Scene150_Br010_0690	Sam!
+	E05_Scene150_Br010_0700	Deixo a porta bater atrás de mim ao sair.
+	E05_Scene150_Br020_0060	Já estou em casa.
+	E05_Scene150_Br020_0070	É só isso que você tem a dizer em sua defesa?
+	E05_Scene150_Br020_0120	Acho que o que seu pai está tentando dizer é que--
+	E05_Scene150_Br020_0130	Nós não devíamos ter que descobrir pelo jornal que uma <i>bomba</i> explodiu na sua escola!!!!
+	E05_Scene150_Br020_0520	E... bem...
+	E05_Scene150_Br020_0530	Sim?
+	E05_Scene150_Br030_0060	Que bom ver vocês também.
+	E05_Scene150_Br030_0070	Eu juro, Samantha... se você tivesse se machucado, eu teria--
+	E05_Scene150_Br030_0080	Teria o quê?!
+	E05_Scene150_Br040_0070	Ah, sei lá-- que uma maldita <i>bomba</i> explodiu do lado de fora da sua escola hoje?
+	E05_Scene150_Br050_0080	Está ameaçando cometer maus-tratos infantis?
+	E05_Scene150_Br050_0090	Não!
+	E05_Scene150_Br050_0100	Como você pode sequer--
+	E05_Scene150_Br050_0110	Sua ingrata--
+	E05_Scene150_Br060_0130	Nós não devíamos ter que descobrir pelo jornal quando tem uma <i>ameaça de bomba</i> na sua escola!!!!!
+	E05_Scene150_Br070_0150	Não é nada com que eu não possa lidar.
+	E05_Scene150_Br070_0160	Eu fiquei segura, não fiquei?
+	E05_Scene150_Br070_0170	Mas e se não tivesse ficado?
+	E05_Scene150_Br070_0180	Mas... eu fiquei?
+	E05_Scene150_Br080_0150	Por que vocês não confiam em mim?
+	E05_Scene150_Br080_0160	Você é jovem. Não sabe como o mundo é.
+	E05_Scene150_Br080_0170	Não sou tão jovem assim.
+	E05_Scene150_Br080_0180	Você é uma sabe-tudo. Isso não é a mesma coisa que saber o que é bom pra você.
+	E05_Scene150_Br080_0190	Bom, eu sei desviar de uma bomba, e isso já basta por hoje.
+	E05_Scene150_Br080_0200	Eve, não fale assim com o seu pai.
+	E05_Scene150_Br080_0210	Tem uma coisa que eu gostaria de saber.
+	E05_Scene150_Br080_0220	Onde estava a Equipe Jovem hoje?
+	E05_Scene150_Br090_0160	Eu desarmei a bomba, não desarmei?
+	E05_Scene150_Br100_0170	Eu sei mais sobre isso do que você.
+	E05_Scene150_Br110_0240	Eu não <i>planejei</i> nada do que aconteceu hoje.
+	E05_Scene150_Br110_0250	Era pra isso fazer a gente se sentir melhor?
+	E05_Scene150_Br120_0190	Bom, eu sei desarmar uma bomba, e isso já basta por hoje.
+	E05_Scene150_Br130_0280	Não foi do nada. Eu estava investigando.
+	E05_Scene150_Br130_0290	E ainda bem que eu fiz isso.
+	E05_Scene150_Br130_0300	Se eu não tivesse parado aquela professora hoje, o trabalho dela podia ter machucado muito mais gente.
+	E05_Scene150_Br130_0420	Vamos tentar manter as coisas em perspectiva.
+	E05_Scene150_Br130_0430	Tudo o que a gente precisava era de uma ligação.
+	E05_Scene150_Br130_0440	Talvez fosse só disso que <I>vocês</I> precisavam--
+	E05_Scene150_Br130_0450	Adam—
+	E05_Scene150_Br140_0300	Às vezes eu preciso de um tempo pra pensar.
+	E05_Scene150_Br140_0310	Eu não volto sempre pra casa quando estou pronta?
+	E05_Scene150_Br140_0320	Você sabe que não são essas as regras.
+	E05_Scene150_Br140_0330	Ele tem razão, Sam.
+	E05_Scene150_Br150_0300	Eu só acabo me distraindo e nem sempre consigo dar notícias.
+	E05_Scene150_Br150_0310	Não faço de propósito.
+	E05_Scene150_Br150_0320	Pelo que eu vejo, você também não está se esforçando muito pra não fazer isso.
+	E05_Scene150_Br150_0330	Eu sei que você se distrai, querida-- mas nós realmente precisamos que você tente.
+	E05_Scene150_Br160_0470	Não posso prometer nada.
+	E05_Scene150_Br160_0480	Inacreditável! A gente pede uma coisa simples pra você!
+	E05_Scene150_Br160_0490	Eu vou tentar, tá bom?
+	E05_Scene150_Br180_0570	Não é sobre mim!
+	E05_Scene150_Br180_0580	Você entende isso?
+	E05_Scene150_Br190_0570	Não é sobre você!
+	E05_Scene150_Br190_0580	Você já parou pra pensar em todos os outros pais preocupados que existem por aí?
+	E05_Scene150_Br190_0590	Os filhos deles são problema deles. Você é minha.
+	E05_Scene150_Br190_0600	Estou cansada de você me usar como desculpa.
+	E05_Scene150_Br190_0610	Olhe pro mundo lá fora desta casa!
+	E05_Scene150_Br200_0660	Você é tão egoísta!
+	E05_Scene150_Br200_0670	Não é egoísmo querer cuidar da minha filha!
+	E05_Scene150_Br200_0680	Não devia ser, mas de algum jeito você consegue.
+	E05_Scene150_Br210_0660	Eu desisto.
+	E05_Scene150_ParentsFreakOut_BP_AE_DefaultDialogue_Player_C_27	Tudo bem.
+	E05_Scene150_ParentsFreakOut_BP_AE_DefaultDialogue_Player_C_28	Isso parece um pouco egoísta.
+	E05_Scene150_ParentsFreakOut_BP_AE_DefaultDialogue_Player_C_29	Não dá pra continuar tendo essa conversa.
+	E05_Scene160_Br010_0020	Com o dia pra trás, vou pra casa, cansada.
+	E05_Scene160_Br010_0030	Entro de fininho no silêncio do meu quarto pela janela, sem ser notada.
+	E05_Scene160_Br010_0040	Os acontecimentos do dia passam pela minha cabeça.
+	E05_Scene160_Br010_0050	Não acredito que a Hiles fez qualquer coisa daquilo.
+	E05_Scene160_Br010_0060	Eu não sabia que ela odiava a gente.
+	E05_Scene160_Br010_0070	As aulas dela eram chatas. Eu achava ela entediante. Não sabia que era recíproco.
+	E05_Scene160_Br010_0080	Acho que ela estava só fingindo aquela empolgação toda pra ganhar tempo.
+	E05_Scene160_Br010_0090	Qual era o nome do antigo chefe dela? Aquele que ela estava tentando impressionar? Steven? David? Algum cara com dois primeiros nomes...
+	E05_Scene160_Br010_0100	Aposto que ele nem é tão especial assim.
+	E05_Scene160_Br010_0101	Será que todos os funcionários dele pensam como a Hiles?
+	E05_Scene160_Br010_0102	Tomara que não, e que seja por isso que ele demitiu ela.
+	E05_Scene160_Br010_0110	Fico me perguntando o que ele acharia de tudo isso.
+	E05_Scene160_Br010_0120	Me deito na cama e caio num sono agitado.
+	E05_Scene160_Br010_0130	Continua...
+	E05_Scene160_Br020_0030	Está silencioso no meu quarto. Finalmente. Estou exausta.
+	E05_Scene160_Br020_0060	Nunca imaginei que ela fosse uma assassina.
+	E05_Scene160_Br020_0070	Ela sempre agiu de um jeito tão <i>amigável</i>.
+	E05_Scene160_Br030_0060	Eu não esperava que ela fosse metade bomba cibernética.
+	E05_Scene160_Br030_0070	Nem quando fui falar com ela... nem depois de analisar as pistas com o Mark.
+	E05_Scene160_Br030_0080	E foi tudo por nada. O Robô confiscou os planos dela.
+	E05_Scene160_Br030_0111	A Hiles mostrou pra todo mundo o erro que <i>isso</i> seria.
+	E05_Scene160_Br030_0112	Preciso parar de pensar nisso e pelo menos <i>tentar</i> descansar um pouco.
+	E05_Scene160_Br040_0110	Quem se importa com o que ele acharia?
+	E05_Scene800_Br010_0020	Vou pro shopping.
+	E05_Scene800_Br010_0050	Fiel à palavra dele, o Arte Marcial <i>engosmou</i> alguns civis... embora isso não pareça atrasá-los muito.
+	E05_Scene800_Br010_0060	Eve Atômica, você chegou! Equipe, começa a gravar!
+	E05_Scene800_Br010_0070	Qual é a dessas câmeras?
+	E05_Scene800_Br010_0080	Estamos gravando um vídeo promocional pros Poderez™!
+	E05_Scene800_Br010_0090	Ele aponta pra uma van transbordando de tranqueira.
+	E05_Scene800_Br010_0100	Ver você aqui vai alavancar as vendas. Acena pra câmera!
+	E05_Scene800_Br010_0110	Nem pensar! Vou confiscar tudo isso antes que alguém morra.
+	E05_Scene800_Br010_0130	Não seja assim! Você vai mudar de ideia assim que vir os Poderez™ em ação!
+	E05_Scene800_Br020_0020	Vou pro shopping.
+	E05_Scene800_Br020_0050	Fiel à palavra dele, o Arte Marcial está vendendo as porcarias dele na traseira de uma van.
+	E05_Scene800_Br020_0060	Parece que alguns civis foram <i>engosmados</i>-- não que isso esteja atrasando muito eles.
+	E05_Scene800_Br030_0050	O relatório do Robô dizia que alguém estava vendendo "substâncias suspeitas" na traseira de uma van.
+	E05_Scene800_Br030_0060	Eve Atômica, você chegou!
+	E05_Scene800_Br030_0070	Qual é, Eve Atômica! Preciso de você pro vídeo promocional!
+	E05_Scene800_Br030_0100	Eu <i>não</i> vou recomendar isso.
+	E05_Scene800_Br040_0070	O que <i>é</i> tudo isso?
+	E05_Scene800_Br040_0080	Meu nome é Arte Marcial.
+	E05_Scene800_Br050_0050	Estou confiscando tudo isso.
+	E05_Scene800_Br050_0060	De jeito nenhum! Eu investi <i>muito</i> dinheiro nisso aqui!
+	E05_Scene800_Br050_0080	Ele começa a correr em direção à van.
+	E05_Scene800_Br050_0090	Eu envolvo o Arte Marcial e a van em cola e mando mensagem pro Robô vir buscá-lo.
+	E05_Scene800_Br050_0100	A Equipe Jovem vai rir muito disso...
+	E05_Scene800_Br050_0110	Mando uma foto dos Poderez™ do Arte Marcial no chat do grupo e decido o que fazer em seguida.
+	E05_Scene800_Br060_0040	Tudo... está ficando escuro...
+	E05_Scene800_Br060_0070	Você perdeu.
+	E05_Scene800_Br060_0080	Tentar novamente?
+	E05_Scene800_Br070_0050	Ele realmente... me venceu...
+	E05_Scene800_Br080_0070	Hã, quem é você mesmo?
+	E05_Scene800_Br080_0071	Tivemos uma batalha <i>épica</i>, lembra? Meu número de inscritos foi às alturas depois daquela luta!
+	E05_Scene800_Br080_0072	Argh, lembrei agora... O cara streamer.
+	E05_Scene800_Br080_0080	Estou vendendo poderes iguais aos seus!
+	E05_Scene800_Br080_0090	É só usar e <i>BUM</i>, qualquer um pode fazer os ataques característicos da Eve Atômica!
+	E05_Scene800_Br080_0100	<i>Gosma</i>™, <i>Zoco</i>™, <i>Dardoz</i>™... Minha linha de produtos é Poderez™!
+	E05_Scene800_Br090_0080	Sair.
+	E05_Scene800_CombatRestart010_0010	Vou acabar com o seu negócio.
+	E05_Scene800_CombatRestart010_0020	Apoie os pequenos negócios!
+	E05_Scene800_ENEMYATTACKSEVE010_0010	Pega o meu melhor ângulo, equipe!
+	E05_Scene800_ENEMYATTACKSEVE030_0010	Os Poderez™ não são brincadeira!
+	E05_Scene800_ENEMYHITSEVE020_0030	Talvez o <i>Zoco</i> funcione... um pouco.
+	E05_Scene800_ENEMYHITSEVE030_0010	O <i>Zoco</i> vai mudar o jogo!
+	E05_Scene800_ENEMYMISSESEVE010_0010	A gente conserta isso na edição!
+	E05_Scene800_EveCriticalHealth020_0010	Talvez meu próximo produto seja o <i>Ezcudo</i>...
+	E05_Scene800_EVEGLUESENEMY010_0010	Como é sentir a versão original?
+	E05_Scene800_EVEGLUESENEMY020_0030	Ao contrário da sua, a <i>Gosma</i> é solúvel em água.
+	E05_Scene800_EVEGLUESENEMY030_0010	A gente devia vender cola em bastão AtomArt...
+	E05_Scene800_EVEHITSENEMY010_0010	O <i>Zoco</i> nem se compara.
+	E05_Scene800_EVEHITSENEMY020_0010	Isso não vai ajudar as vendas.
+	E05_Scene800_EVEHITSENEMY030_0010	Nosso vídeo vai ficar <i>irado</i>!
+	E05_Scene800_EVEHITSENEMY040_0010	Eu... preciso socar mais força no <i>Zoco</i>.
+	E05_Scene800_EVEMISSESENEMY010_0010	Mais rápido do que parece...
+	E05_Scene800_MartialArtCriticalHe020_0010	Essa collab está me dando mais inspiração pros Poderez™!
+	E05_Scene800_MartialArtHalfHealth010_0010	Até parece!
+	E05_Scene800_MartialArtHalfHealth020_0020	Estão vendo, fãs? Com os Poderez™, vocês vão ficar tão fortes quanto a Eve Atômica!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_117	É tão forte quanto o seu!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_118	Quer brincar de <i>Dardoz</i>?
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_123	<i>Dardoz</i> do Art!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_126	Eu aprendi a arremessar ontem!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_128	<i>Dardoz</i> voam das prateleiras!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_129	Na mosca!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_133	Devia ter ensaiado...
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_134	Bota <i>isso</i> no seu vídeo promocional!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_140	Droga!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_141	Sem palavrão no vídeo promocional!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_19	Que tal sentir o <i>Zoco</i> original?
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_24	Com certeza não.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_25	Recomenda... os Poderez™... e... você ganha uma parte... do... lucro!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_26	Cuidado! Eu tenho que ficar bonito pro vídeo promocional.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_27	Use o código <i>ATOMART</i> pra ganhar 15% de desconto na sua próxima compra!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_29	Uma estrela. Não faria Arte de novo.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_35	Aí você está pedindo demais.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_41	Você acaba de ser <i>Zocada</i>!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_42	Dá pra ver!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_43	Seu melhor <i>Ezcudo</i> era ter ficado em casa.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_51	Tem mais dinheiro nas almofadas do meu sofá.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_55	Esse vídeo promocional vai <i>viralizar</i>!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_56	Collab? Nós <i>não</i> somos parceiros.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_57	Sua foto na ficha policial vai viralizar primeiro.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_7	Eu não preciso de um <i>produto</i> pra fazer isso!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_78	Lembra de <i>sorrir</i> pra câmera, beleza?
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_79	Pra ser sincero, ainda não fiz nenhuma venda...
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_8	Opa! Um novo Poderez™!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_80	<i>Você</i> não vai estar sorrindo no fim disso...
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_83	Não vou deixar você lucrar em cima de mim!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_92	Eu mesmo fiz essa <i>Gosma</i>!
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_93	Eu masquei <i>muito</i> chiclete pra fazer isso.
+	E05_Scene800_MiniFight_BP_AE_DefaultDialogue_NPC_C_94	<i>Gruda</i> comigo!
+	E05_Scene810_AtomEveHalfHealth010_0010	Sem o seu reforço, isso vai ser moleza.
+	E05_Scene810_AtomEveHalfHealth020_0010	Eu... ainda não morri...
+	E05_Scene810_AtomEveHalfHealth040_0010	A Equipe Jovem precisa de padrões mais altos.
+	E05_Scene810_AtomEveHealth75010_0010	Com esses poderes, você podia fazer mais do que brincar de heroína.
+	E05_Scene810_AtomEveHealth75010_0020	Não estou procurando conselho de carreira.
+	E05_Scene810_Br020_0030	Você me derrotou... mas ainda não sabe nem da metade.
+	E05_Scene810_Br020_0040	Então começa a falar.
+	E05_Scene810_Br020_0050	Só me dá um minuto pra... recuperar o fôlego.
+	E05_Scene810_Br030_0031	Já terminei aqui. Tenho um serviço pra concluir.
+	E05_Scene810_Br030_0032	Você perdeu.
+	E05_Scene810_Br030_0033	Não consigo... me levantar...
+	E05_Scene810_Br030_0040	Tentar novamente?
+	E05_Scene810_Br040_0031	Da próxima vez, cuide da sua própria vida.
+	E05_Scene810_Br040_0033	Será que é o fim...?
+	E05_Scene810_Br040_0040	Sair.
+	E05_Scene810_CombatRestart030_0020	Vai ser moleza.
+	E05_Scene810_EVEATTACKSENEMY010_0020	Essa é pelo Todd!
+	E05_Scene810_EVEATTACKSENEMY010_0030	Não vou deixar você machucar mais ninguém.
+	E05_Scene810_EVECOUNTEREDBYENEMY010_0010	Preciso cuidar da minha distância...
+	E05_Scene810_EVECOUNTEREDBYENEMY020_0010	Facilitando as coisas pra mim?
+	E05_Scene810_EVECOUNTEREDBYENEMY030_0010	Você é mais rápido que o último clone.
+	E05_Scene810_EVECOUNTEREDBYENEMY030_0020	Eu sou o original.
+	E05_Scene810_EVECOUNTEREDBYENEMY040_0010	Ele é esperto... preciso pensar numa estratégia.
+	E05_Scene810_EVEGLUESENEMY010_0010	Quero ver a Hiles tirar você dessa...
+	E05_Scene810_EVEGLUESMAULER020_0010	Essa merda de novo não!
+	E05_Scene810_EVEHITSMAULER020_0010	Esse serviço dá mais dor de cabeça do que vale a pena...
+	E05_Scene810_EVEHITSMAULER030_0010	Devia ter escolhido outro projeto.
+	E05_Scene810_EVEMISSESMAULER020_0010	Quase... mas não deu.
+	E05_Scene810_EVEMISSESMAULER030_0010	Tem que ser mais rápida do que isso.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_12	Você ajudou a matar um <i>garoto</i>.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_13	Jogando a culpa pros outros, Eve Atômica?
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_16	Eu derrotei o seu clone. Eu consigo derrotar <i>você</i>.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_56	Você ajudou a mutilar um <i>garoto</i>.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_57	Isso foi tudo coisa da Hiles.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_78	Eu nunca <i>preciso</i> de reforço.
+	E05_Scene810_Fight_Mauler_BP_AE_DefaultDialogue_NPC_C_81	Chegar perto demais é perigoso...
+	E05_Scene810_MAULERATTACKSEVE010_0010	Hora de acabar com isso.
+	E05_Scene810_MAULERATTACKSEVE020_0010	A ciência não vive numa bolha.
+	E05_Scene810_MAULERATTACKSEVE030_0010	Estou cansado de ficar de babá.
+	E05_Scene810_MAULERATTACKSEVE040_0010	Serviço é serviço...
+	E05_Scene810_MaulerCriticalHealth020_0010	Nunca... mais ajudo aquela maníaca...
+	E05_Scene810_MaulerCriticalHealth030_0010	Pode ir se despedindo, garota.
+	E05_Scene810_MaulerHalfHealth040_0010	Você é claramente inteligente. Esse trabalho não está abaixo do seu nível?
+	E05_Scene810_MaulerHealth10010_0020	Vou garantir isso.
+	E05_Scene810_MaulerHealth90010_0020	Como se a gente fosse trabalhar por <i>dinheiro</i>!
+	E05_Scene810_MaulerHealthThird-UP010_0010	Tudo isso pelo pagamento da Hiles?
+	E05_Scene810_MaulerHealthThird-UP030_0010	O que <i>foi</i> que a Hiles ofereceu pra vocês?
+	E05_Scene810_MaulerHealthThird-UP030_0020	Projetos de armas, segredos corporativos, inteligência de defesa. <i>Tudo</i> o que ela tinha.
+	E05_Scene810_MAULERHITSEVE020_0010	O clone era mais forte.
+	E05_Scene810_MAULERMISSESEVE010_0010	A Hiles contratou <i>você</i>?
+	E05_Scene810_MAULERMISSESEVE030_0010	A Hiles devia pedir reembolso.
+	E05_Scene810_Turn1010_0020	Desista antes que isso fique sangrento.
+	E959841943B14E90814B75A654EB5031	A Hiles morreu, mas pelo menos prendemos os Mauler... Queria poder conversar com alguém sobre o que acabou de acontecer. Pena que o Mark está ocupado.
+	F29A5D7B44B6812AF05C01BD26D1C2AD	Segui o relatório do Robô e encontrei um cara, o Arte Marcial, tentando vender versões piratas dos meus poderes na traseira da van dele. Se eu pegar ele fazendo isso de novo, vou dar um Zoco bem na Gosma dele.
+	FF8FD9F4448314AF13B54A907CD2A093	Recebi uma enxurrada de mensagens do "Arte Marcial" enquanto tentava fazer minhas inscrições para a faculdade — ele estava tentando vender os experimentos científicos dele como versões piratas dos meus poderes. Se eu pegar ele fazendo isso de novo, vou dar um Zoco bem na Gosma dele.

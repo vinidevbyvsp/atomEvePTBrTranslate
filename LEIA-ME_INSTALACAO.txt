@@ -1,0 +1,26 @@
+====================================================================
+ Invencível Apresenta: Eve Atômica — Tradução PT-BR (Mod por Fãs)
+====================================================================
+
+Idioma substituído: Inglês (English -> Português do Brasil)
+Compatível com: PC (Epic Games Store / Steam)
+
+COMO INSTALAR:
+1. Abra a pasta onde o jogo está instalado:
+   - Epic Games: Biblioteca -> "..." em Atom Eve -> Gerenciar -> ícone da pasta em Instalação.
+   - Steam: Clique direito no jogo -> Gerenciar -> Explorar arquivos locais.
+2. Entre na pasta:
+   AtomEve\Content\Paks\
+3. Crie uma nova pasta chamada exatamente:
+   ~mods
+   (Caminho final: ...\AtomEve\Content\Paks\~mods\)
+4. Copie o arquivo "AtomEve_PTBR_P.pak" para dentro da pasta ~mods.
+5. Abra o jogo. Certifique-se de que o idioma nas Opções está em "Português (Brasil)"
+   (antigo "English").
+
+COMO DESINSTALAR:
+- Basta apagar o arquivo "AtomEve_PTBR_P.pak" da pasta ~mods.
+
+NOTAS:
+- Este mod não altera os arquivos originais do jogo nem grava dados pessoais.
+- Tradução feita com base na adaptação oficial brasileira da série Invencível.

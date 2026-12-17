@@ -1,0 +1,9 @@
+# Arquivos binários e pacotes de release (publicar na aba Releases do GitHub)
+*.pak
+*.zip
+release/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
